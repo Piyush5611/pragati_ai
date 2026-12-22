@@ -13,19 +13,61 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Maitri AI — AI-Powered WhatsApp Marketing & Automation Platform",
+  metadataBase: new URL("https://pragatiai.kalaakchar.in"),
+  title: {
+    default: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
+    template: "%s | Pragati AI",
+  },
   description:
-    "Turn every WhatsApp conversation into business growth. Manage, automate, and scale your WhatsApp marketing campaigns and customer communication with Maitri AI.",
+    "Turn every WhatsApp conversation into business growth. Manage, automate, and scale your WhatsApp marketing campaigns, AI chatbots, and customer communication with Pragati AI.",
+  keywords: [
+    "Pragati AI",
+    "WhatsApp Marketing",
+    "WhatsApp Automation",
+    "WhatsApp Business API",
+    "AI Chatbot for WhatsApp",
+    "Bulk WhatsApp Campaigns",
+    "WhatsApp CRM",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   icons: {
     icon: "/images/maitri-icon.png",
     apple: "/images/maitri-icon.png",
   },
   openGraph: {
-    title: "Maitri AI — AI-Powered WhatsApp Marketing & Automation Platform",
+    title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
     description:
-      "From marketing campaigns to AI-powered customer conversations, manage, automate and scale your WhatsApp communication with Maitri AI.",
+      "From marketing campaigns to AI-powered customer conversations, manage, automate and scale your WhatsApp communication with Pragati AI.",
     type: "website",
-    url: "https://maitriai.example.com/",
+    url: "https://pragatiai.kalaakchar.in/",
+    siteName: "Pragati AI",
+    images: [
+      {
+        url: "/images/maitri-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Pragati AI — WhatsApp Marketing & Automation Platform",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
+    description:
+      "Automate WhatsApp marketing campaigns, AI chatbots, and customer engagement with Pragati AI.",
+    images: ["/images/maitri-logo.png"],
   },
 };
 
