@@ -937,20 +937,6 @@ export const HomePage: React.FC = () => {
           <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
             {/* Left Side: Premium Sticky Vertical Tabs */}
             <div className="relative lg:col-span-4 lg:sticky lg:top-[18vh] rounded-3xl border border-[#DCE6F7] bg-gradient-to-b from-white to-[#F8FAFF] p-3.5 shadow-[0_20px_50px_-15px_rgba(15,23,42,0.1)] space-y-1.5">
-              {/* Animated Multi-Node Workflow Pipeline to Right Cards */}
-              <svg
-                aria-hidden="true"
-                className="pointer-events-none hidden lg:block absolute -right-10 top-1/2 -translate-y-1/2 h-40 w-10"
-                viewBox="0 0 40 160"
-                fill="none"
-              >
-                <path d="M0 80 C 18 80, 18 30, 40 30" stroke="#16A34A" strokeOpacity="0.35" strokeWidth="2" className="animate-dash-flow" />
-                <circle r="3" fill="#25D366"><animateMotion dur="1.8s" repeatCount="indefinite" path="M0 80 C 18 80, 18 30, 40 30" /></circle>
-                <path d="M0 80 H40" stroke="#25D366" strokeOpacity="0.45" strokeWidth="2" className="animate-dash-flow" />
-                <circle r="3.5" fill="#25D366"><animateMotion dur="1.4s" repeatCount="indefinite" begin="0.3s" path="M0 80 H40" /></circle>
-                <path d="M0 80 C 18 80, 18 130, 40 130" stroke="#16A34A" strokeOpacity="0.35" strokeWidth="2" className="animate-dash-flow" />
-                <circle r="3" fill="#16A34A"><animateMotion dur="2s" repeatCount="indefinite" begin="0.6s" path="M0 80 C 18 80, 18 130, 40 130" /></circle>
-              </svg>
               {featureTabs.map((tab, idx) => {
                 const Icon = tab.icon;
                 const isActive = activeFeature === tab.key;
@@ -1631,6 +1617,168 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* Powerful Features 2x2 Bento Grid (Below 3 Simple Steps) */}
+      <section className="py-20 bg-white">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-xl text-center mb-12">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0B1226] leading-[1.18]">
+              Meet Your AI Team for <span className="text-[#25D366]">WhatsApp</span> Marketing
+            </h2>
+            <p className="mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+              Designed to simplify your WhatsApp workflow, our powerful features help you manage campaigns and leads effortlessly and efficiently.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* Card 1: Simple Campaign Management */}
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 flex flex-col items-center justify-center">
+                <div className="w-[78%] rounded-2xl bg-white/80 p-3 shadow-xs border border-white flex items-center justify-between opacity-70 -mb-3">
+                  <div className="flex items-center gap-2 text-[11px] text-[#64748B] font-medium">
+                    <span className="h-3.5 w-3.5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center text-[9px]">✓</span>
+                    <span>Audience Sync</span>
+                  </div>
+                  <span className="rounded-md bg-[#F1F5F9] px-2 py-0.5 text-[9px] text-[#64748B]">Feb 20</span>
+                </div>
+                <div className="z-10 w-[90%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2 text-xs font-bold text-[#0B1226]">
+                      <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#25D366] text-white text-[10px]">✓</span>
+                      <span>WhatsApp Broadcast</span>
+                    </div>
+                    <span className="rounded-md bg-[#F1F5F9] px-2 py-0.5 text-[10px] text-[#64748B]">Feb 20</span>
+                  </div>
+                  <div className="mt-1.5 text-[11px] text-[#64748B]">Campaigns</div>
+                  <div className="mt-2.5 inline-flex items-center gap-1.5 rounded-md bg-[#FEF2F2] px-2 py-0.5 text-[10px] font-semibold text-[#DC2626]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#DC2626]" />
+                    High Priority
+                  </div>
+                </div>
+                <div className="w-[76%] rounded-2xl bg-white/80 p-2.5 shadow-xs border border-white flex items-center justify-center opacity-70 -mt-2">
+                  <span className="text-[10px] text-[#64748B] font-medium">• Normal</span>
+                </div>
+              </div>
+              <div className="mt-6 text-center">
+                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  <strong className="font-bold text-[#0B1226]">Simple Campaign Management</strong> Effortlessly create, organize, and prioritize WhatsApp broadcasts with an intuitive interface.
+                </p>
+              </div>
+            </div>
+
+            {/* Card 2: Smart Scheduling */}
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 overflow-hidden flex items-end justify-center">
+                <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
+                  <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
+                  <div className="text-[9px] text-[#64748B]">Thu, 20 February</div>
+                  <div className="text-[11px] font-bold text-[#0B1226]">Good morning, Rona 🔥</div>
+                  <div className="mt-2 grid grid-cols-3 gap-1 text-center">
+                    <div className="rounded-lg bg-[#F8FAFC] p-1.5"><div className="text-[10px] font-bold">10</div></div>
+                    <div className="rounded-lg bg-[#F8FAFC] p-1.5"><div className="text-[10px] font-bold">0</div></div>
+                    <div className="rounded-lg bg-[#F8FAFC] p-1.5"><div className="text-[10px] font-bold">4</div></div>
+                  </div>
+                  <div className="mt-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5 text-[9px] font-medium text-[#1E293B]">
+                      <span className="h-2.5 w-2.5 rounded-full bg-[#25D366]" />
+                      <span className="truncate">Campaign Review</span>
+                    </div>
+                    <div className="flex items-center gap-1.5 text-[9px] text-[#64748B]">
+                      <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
+                      <span className="truncate">Follow-up Flow</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute right-2 top-8 rounded-xl bg-white px-3 py-2 shadow-md border border-[#E2E8F0] flex items-center gap-2">
+                  <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#F0FDF4] text-[#16A34A] text-xs">⏱</span>
+                  <div>
+                    <div className="text-[8px] text-[#64748B]">Scheduled this week</div>
+                    <div className="text-[11px] font-bold text-[#0B1226]">12:09:07</div>
+                  </div>
+                </div>
+              </div>
+              <div className="mt-6 text-center">
+                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  <strong className="font-bold text-[#0B1226]">Smart Scheduling</strong> Set due dates, recurring campaigns, and get automated reminders to stay on track.
+                </p>
+              </div>
+            </div>
+
+            {/* Card 3: Seamless Collaboration */}
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 overflow-hidden flex items-end justify-center">
+                <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
+                  <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
+                  <div className="text-[11px] font-bold text-[#0B1226]">My inbox</div>
+                  <div className="mt-2 space-y-2">
+                    <div className="rounded-lg bg-[#F8FAFC] p-2">
+                      <div className="flex items-center gap-1.5 text-[9px] font-bold text-[#0B1226]">
+                        <span className="h-2.5 w-2.5 rounded-full bg-[#25D366]" />
+                        <span>VIP Lead Inquiry</span>
+                      </div>
+                      <div className="mt-0.5 text-[8px] text-[#64748B]">Assigned to Priya</div>
+                    </div>
+                    <div className="rounded-lg bg-[#F8FAFC] p-2">
+                      <div className="flex items-center gap-1.5 text-[9px] font-bold text-[#0B1226]">
+                        <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
+                        <span>Order #MT7842</span>
+                      </div>
+                      <div className="mt-0.5 text-[8px] text-[#64748B]">Assigned to Rahul</div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute right-3 top-10 rounded-full bg-white px-2.5 py-1.5 shadow-md border border-[#E2E8F0] flex items-center -space-x-1.5">
+                  <img src="/images/indian-1.jpg" alt="Team 1" className="h-6 w-6 rounded-full object-cover ring-2 ring-white" />
+                  <img src="/images/indian-2.jpg" alt="Team 2" className="h-6 w-6 rounded-full object-cover ring-2 ring-white" />
+                  <img src="/images/indian-3.jpg" alt="Team 3" className="h-6 w-6 rounded-full object-cover ring-2 ring-white" />
+                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#DCFCE7] text-[10px] font-bold text-[#16A34A] ring-2 ring-white">✓</span>
+                </div>
+              </div>
+              <div className="mt-6 text-center">
+                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  <strong className="font-bold text-[#0B1226]">Seamless Collaboration</strong> Assign chats, share progress, and communicate effortlessly with your team.
+                </p>
+              </div>
+            </div>
+
+            {/* Card 4: Real-Time Notifications */}
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 flex items-center justify-center">
+                <div className="w-[88%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#F0FDF4] text-[#16A34A] text-xs font-bold">
+                      🔔
+                    </span>
+                    <div>
+                      <div className="text-[9px] text-[#64748B]">Goals</div>
+                      <div className="text-xs font-bold text-[#0B1226]">Live Campaign Alerts</div>
+                    </div>
+                  </div>
+                  <div className="mt-3 grid grid-cols-3 gap-2">
+                    <div className="rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]">
+                      <div className="text-[9px] text-[#64748B]">Sent</div>
+                      <div className="text-sm font-extrabold text-[#0B1226]">10K</div>
+                    </div>
+                    <div className="rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]">
+                      <div className="text-[9px] text-[#64748B]">Saved</div>
+                      <div className="text-sm font-extrabold text-[#0B1226]">10h</div>
+                    </div>
+                    <div className="rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]">
+                      <div className="text-[9px] text-[#64748B]">Flows</div>
+                      <div className="text-sm font-extrabold text-[#16A34A]">5</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="mt-6 text-center">
+                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  <strong className="font-bold text-[#0B1226]">Real-Time Notifications</strong> Stay informed with instant alerts on campaign updates, replies, and team activities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Industry Solutions */}
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -1943,7 +2091,7 @@ export const HomePage: React.FC = () => {
 
       {/* Final CTA */}
       <section className="py-20 bg-white">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-[#101B35] px-6 py-14 text-center text-white shadow-xl sm:px-12">
             <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
               Ready to Make Every WhatsApp Conversation Count?
@@ -1967,3 +2115,6 @@ export const HomePage: React.FC = () => {
     </>
   );
 };
+
+export default HomePage;
+
