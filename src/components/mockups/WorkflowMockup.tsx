@@ -23,7 +23,7 @@ const steps = [
     title: 'Automated Welcome',
     subtitle: 'Instant greeting & qualification',
     icon: Sparkles,
-    detail: 'Maitri AI replies immediately with a personalized welcome message.',
+    detail: 'Pragati AI replies immediately with a personalized welcome message.',
   },
   {
     id: 3,

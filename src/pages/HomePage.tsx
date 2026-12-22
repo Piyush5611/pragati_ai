@@ -194,19 +194,19 @@ const industries = [
 
 const faqs = [
   {
-    q: 'What is Maitri AI?',
-    a: 'Maitri AI is an AI-powered WhatsApp Marketing & Customer Communication Platform designed to help businesses manage campaigns, automate follow-ups, and handle customer conversations from one unified workspace.',
+    q: 'What is Pragati AI?',
+    a: 'Pragati AI is an AI-powered WhatsApp Marketing & Customer Communication Platform designed to help businesses manage campaigns, automate follow-ups, and handle customer conversations from one unified workspace.',
   },
   {
-    q: 'What can I do with Maitri AI?',
+    q: 'What can I do with Pragati AI?',
     a: 'You can run WhatsApp marketing campaigns, build AI-powered chatbots, automate customer follow-ups, organize and segment contacts, schedule broadcasts, and track campaign engagement.',
   },
   {
     q: 'Can I send WhatsApp bulk campaigns?',
-    a: 'Yes. Maitri AI lets you create, preview, schedule, and send targeted WhatsApp campaigns to segmented contact groups.',
+    a: 'Yes. Pragati AI lets you create, preview, schedule, and send targeted WhatsApp campaigns to segmented contact groups.',
   },
   {
-    q: 'Does Maitri AI support AI chatbots?',
+    q: 'Does Pragati AI support AI chatbots?',
     a: 'Yes. You can use AI-powered chatbots to answer frequently asked questions, handle common customer queries 24/7, and route complex conversations to human agents.',
   },
   {
@@ -218,7 +218,7 @@ const faqs = [
     a: 'Yes. The built-in campaign scheduler lets you plan broadcasts in advance and manage upcoming campaigns from a calendar view.',
   },
   {
-    q: 'Does Maitri AI provide campaign analytics?',
+    q: 'Does Pragati AI provide campaign analytics?',
     a: 'Yes. You can monitor delivery, read, and response metrics to understand campaign performance and improve future results.',
   },
   {
@@ -226,8 +226,8 @@ const faqs = [
     a: 'Yes, official WhatsApp Business API access is used for compliant business messaging at scale. Our team can guide you through the onboarding requirements.',
   },
   {
-    q: 'Which businesses can use Maitri AI?',
-    a: 'Maitri AI is built for businesses across E-commerce, Real Estate, Education, Healthcare, Travel & Hospitality, Restaurants, Marketing Agencies, and Professional Services.',
+    q: 'Which businesses can use Pragati AI?',
+    a: 'Pragati AI is built for businesses across E-commerce, Real Estate, Education, Healthcare, Travel & Hospitality, Restaurants, Marketing Agencies, and Professional Services.',
   },
 ];
 
@@ -310,7 +310,7 @@ export const HomePage: React.FC = () => {
       time: '06:20 PM',
       replies: [
         { text: 'YES, book for tomorrow! 📅', time: '06:21 PM' },
-        { text: 'Excited to try Maitri AI! 🚀', time: '06:22 PM' },
+        { text: 'Excited to try Pragati AI! 🚀', time: '06:22 PM' },
         { text: 'Confirmed! Our specialist will connect with you at 11 AM tomorrow.', time: '06:22 PM' },
         { text: 'What is the pricing?', time: '06:23 PM' },
       ],
@@ -538,7 +538,7 @@ export const HomePage: React.FC = () => {
 
           {/* Subtitle */}
           <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-[15px] text-[#475569] leading-relaxed">
-            Maitri AI is a complete WhatsApp marketing &amp; customer communication platform
+            Pragati AI is a complete WhatsApp marketing &amp; customer communication platform
             with AI, automation and powerful campaign tools to help you generate more leads,
             conversions and revenue — on autopilot.
           </p>
@@ -569,7 +569,7 @@ export const HomePage: React.FC = () => {
           <div className="mx-auto mt-8 max-w-4xl">
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
               {[
-                '1. Campaign Sent (Maitri AI)',
+                '1. Campaign Sent (Pragati AI)',
                 '2. Customer Views Product',
                 '3. AI Agent Replies',
                 '4. Added to Cart',
@@ -691,11 +691,11 @@ export const HomePage: React.FC = () => {
                       <div className="flex items-center gap-2">
                         <span className="text-sm font-bold text-[#54656F]">←</span>
                         <div className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#E2E8F0] bg-white p-0.5 shadow-2xs">
-                          <img src="/images/maitri-logo.png" alt="Maitri Store" className="h-full w-full object-contain" />
+                          <img src="/images/Pragati-logo.png" alt="Pragati Store" className="h-full w-full object-contain" />
                         </div>
                         <div>
                           <div className="flex items-center gap-1 text-[11px] font-bold leading-none">
-                            <span>Maitri Store</span>
+                            <span>Pragati Store</span>
                             <CheckCircle2 className="h-3 w-3 text-[#1D9BF0] fill-[#1D9BF0] stroke-white" />
                           </div>
                           <div className="text-[9px] text-[#667781] mt-0.5">Business Account</div>
@@ -710,9 +710,9 @@ export const HomePage: React.FC = () => {
                         This business uses a secure service from Meta to manage this chat. Tap to learn more.
                       </div>
                       <div className="mx-auto w-full rounded-2xl bg-white p-3 text-center shadow-2xs shrink-0">
-                        <img src="/images/maitri-logo.png" alt="Maitri Store" className="mx-auto h-6 w-auto object-contain" />
+                        <img src="/images/Pragati-logo.png" alt="Pragati Store" className="mx-auto h-6 w-auto object-contain" />
                         <div className="mt-1.5 flex items-center justify-center gap-1 text-[11px] font-bold text-[#0B1226]">
-                          <span>Maitri Store</span>
+                          <span>Pragati Store</span>
                           <CheckCircle2 className="h-3 w-3 text-[#1D9BF0] fill-[#1D9BF0] stroke-white" />
                         </div>
                         <div className="text-[9px] text-[#667781]">Business account</div>
@@ -779,7 +779,7 @@ export const HomePage: React.FC = () => {
                           )}
                           {aiSubStep >= 1 && (
                             <div className="animate-fade-in-up max-w-[88%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 text-[10px] text-[#111B21] shadow-2xs">
-                              <p className="text-[8px] font-bold text-[#16A34A]">🤖 Maitri AI Agent</p>
+                              <p className="text-[8px] font-bold text-[#16A34A]">🤖 Pragati AI Agent</p>
                               <p className="mt-0.5">Yes! Size L is in stock. Free express delivery in 2 days!</p>
                               <div className="mt-0.5 text-right text-[8px] text-[#667781]">11:43 AM</div>
                             </div>
@@ -799,7 +799,7 @@ export const HomePage: React.FC = () => {
                           )}
                           {aiSubStep >= 3 && (
                             <div className="animate-fade-in-up max-w-[88%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 text-[10px] text-[#111B21] shadow-2xs">
-                              <p className="text-[8px] font-bold text-[#16A34A]">🤖 Maitri AI Agent</p>
+                              <p className="text-[8px] font-bold text-[#16A34A]">🤖 Pragati AI Agent</p>
                               <p className="mt-0.5">7-day easy exchange &amp; free return pickup included!</p>
                               <div className="mt-0.5 text-right text-[8px] text-[#667781]">11:43 AM</div>
                             </div>
@@ -927,7 +927,7 @@ export const HomePage: React.FC = () => {
             <SectionHeader
               eyebrow="One Unified Platform"
               title="One Platform. Complete WhatsApp Marketing & Automation."
-              description="Explore how Maitri AI brings together broadcasts, AI chatbots, follow-up workflows, and analytics."
+              description="Explore how Pragati AI brings together broadcasts, AI chatbots, follow-up workflows, and analytics."
             />
           </Reveal>
 
@@ -1783,7 +1783,7 @@ export const HomePage: React.FC = () => {
           <SectionHeader
             eyebrow="FAQ"
             title="Frequently Asked Questions"
-            description="Everything you need to know about Maitri AI."
+            description="Everything you need to know about Pragati AI."
           />
 
           <div className="mt-10 space-y-3">
@@ -1827,7 +1827,7 @@ export const HomePage: React.FC = () => {
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base text-slate-300">
               Bring your marketing and customer communication together with
-              Maitri AI.
+              Pragati AI.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button variant="primary" size="lg" to="/contact">

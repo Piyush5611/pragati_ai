@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/images/maitri-icon.png",
-    apple: "/images/maitri-icon.png",
+    icon: "/images/Pragati-icon.png",
+    apple: "/images/Pragati-icon.png",
   },
   openGraph: {
     title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     siteName: "Pragati AI",
     images: [
       {
-        url: "/images/maitri-logo.png",
+        url: "/images/Pragati-logo.png",
         width: 1200,
         height: 630,
         alt: "Pragati AI — WhatsApp Marketing & Automation Platform",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
     description:
       "Automate WhatsApp marketing campaigns, AI chatbots, and customer engagement with Pragati AI.",
-    images: ["/images/maitri-logo.png"],
+    images: ["/images/Pragati-logo.png"],
   },
 };
 

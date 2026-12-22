@@ -11,7 +11,7 @@ export const ChatbotMockup: React.FC = () => {
             <Bot className="h-5 w-5 text-white" />
           </div>
           <div>
-            <div className="text-sm font-bold">Maitri AI Assistant</div>
+            <div className="text-sm font-bold">Pragati AI Assistant</div>
             <div className="text-[11px] text-slate-300 flex items-center gap-1">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               Automated Support Active

@@ -15,8 +15,8 @@ export const Logo: React.FC<LogoProps> = ({ variant = 'dark', className = '' }) 
       } ${className}`}
     >
       <img
-        src="/images/maitri-logo.png"
-        alt="Maitri AI"
+        src="/images/Pragati-logo.png"
+        alt="Pragati AI"
         className="h-11 sm:h-12 w-auto object-contain"
       />
     </div>

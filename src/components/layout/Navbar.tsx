@@ -212,7 +212,7 @@ export const Navbar: React.FC = () => {
         }`}
     >
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" aria-label="Maitri AI Home">
+        <Link href="/" aria-label="Pragati AI Home">
           <Logo />
         </Link>
 

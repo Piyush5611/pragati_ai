@@ -86,8 +86,8 @@ export const SolutionsPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Solutions — Maitri AI"
-        description="Discover how E-commerce, Real Estate, Education, Healthcare, Hospitality, and Marketing Agencies use Maitri AI for WhatsApp marketing and automation."
+        title="Solutions — Pragati AI"
+        description="Discover how E-commerce, Real Estate, Education, Healthcare, Hospitality, and Marketing Agencies use Pragati AI for WhatsApp marketing and automation."
       />
 
       <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">
@@ -95,7 +95,7 @@ export const SolutionsPage: React.FC = () => {
           <SectionHeader
             eyebrow="Industry Solutions"
             title="Built for Businesses Across Every Industry"
-            description="See how teams use Maitri AI to automate WhatsApp communication and turn conversations into measurable growth."
+            description="See how teams use Pragati AI to automate WhatsApp communication and turn conversations into measurable growth."
           />
         </div>
       </section>

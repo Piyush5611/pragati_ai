@@ -61,8 +61,8 @@ export const IntegrationsPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Integrations — Maitri AI"
-        description="Explore Maitri AI's planned and configurable integrations directory for CRM, e-commerce, support, and automation."
+        title="Integrations — Pragati AI"
+        description="Explore Pragati AI's planned and configurable integrations directory for CRM, e-commerce, support, and automation."
       />
 
       <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">

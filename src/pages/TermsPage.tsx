@@ -5,8 +5,8 @@ export const TermsPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Terms & Conditions — Maitri AI"
-        description="Terms and Conditions placeholder for Maitri AI."
+        title="Terms & Conditions — Pragati AI"
+        description="Terms and Conditions placeholder for Pragati AI."
       />
       <section className="py-16 lg:py-20 bg-white">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-6">
@@ -14,7 +14,7 @@ export const TermsPage: React.FC = () => {
             Terms & Conditions
           </h1>
           <p className="text-sm text-[#64748B]">
-            This is a placeholder Terms & Conditions page for the Maitri AI
+            This is a placeholder Terms & Conditions page for the Pragati AI
             marketing website. Replace this content with your finalized legal
             terms before production launch.
           </p>
@@ -23,7 +23,7 @@ export const TermsPage: React.FC = () => {
               1. Platform Usage
             </h2>
             <p className="text-[#64748B]">
-              Terms governing acceptable use of the Maitri AI platform and
+              Terms governing acceptable use of the Pragati AI platform and
               compliance with messaging policies will be documented here.
             </p>
             <h2 className="font-display text-lg font-bold text-[#101B35]">

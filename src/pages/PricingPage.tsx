@@ -52,8 +52,8 @@ export const PricingPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Pricing — Maitri AI"
-        description="Explore Maitri AI pricing plans for WhatsApp marketing, AI chatbots, and automated follow-ups."
+        title="Pricing — Pragati AI"
+        description="Explore Pragati AI pricing plans for WhatsApp marketing, AI chatbots, and automated follow-ups."
       />
 
       <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">

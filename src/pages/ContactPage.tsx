@@ -34,8 +34,8 @@ export const ContactPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Contact Us — Maitri AI"
-        description="Get in touch with Maitri AI to book a demo, ask questions, or discuss your WhatsApp marketing and automation needs."
+        title="Contact Us — Pragati AI"
+        description="Get in touch with Pragati AI to book a demo, ask questions, or discuss your WhatsApp marketing and automation needs."
       />
 
       <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">
@@ -53,18 +53,18 @@ export const ContactPage: React.FC = () => {
           {/* Contact Info Placeholders */}
           <div className="lg:col-span-5 space-y-6">
             <h2 className="font-display text-2xl font-bold text-[#101B35]">
-              Connect With Maitri AI
+              Connect With Pragati AI
             </h2>
             <p className="text-sm text-[#64748B] leading-relaxed">
               Share your requirements and our team will help you explore how
-              Maitri AI fits your business workflows.
+              Pragati AI fits your business workflows.
             </p>
             <div className="space-y-4 pt-2">
               {[
                 {
                   icon: Mail,
                   label: 'Email (Placeholder)',
-                  value: 'hello@maitriai.example.com',
+                  value: 'hello@pragatiai.example.com',
                 },
                 {
                   icon: Phone,

@@ -57,7 +57,7 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Brand column */}
           <div className="lg:col-span-4 space-y-4">
-            <Link href="/" aria-label="Maitri AI Home">
+            <Link href="/" aria-label="Pragati AI Home">
               <Logo variant="light" />
             </Link>
             <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="mt-12 border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} Maitri AI. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Pragati AI. All rights reserved.</p>
           <p>WhatsApp Marketing & AI Customer Communication Platform</p>
         </div>
       </div>

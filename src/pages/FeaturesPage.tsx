@@ -89,8 +89,8 @@ export const FeaturesPage: React.FC = () => {
   return (
     <>
       <PageMeta
-        title="Features — Maitri AI"
-        description="Explore Maitri AI features: WhatsApp bulk campaigns, AI chatbots, automated follow-ups, contact segmentation, scheduling, and analytics."
+        title="Features — Pragati AI"
+        description="Explore Pragati AI features: WhatsApp bulk campaigns, AI chatbots, automated follow-ups, contact segmentation, scheduling, and analytics."
       />
 
       <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">
@@ -98,7 +98,7 @@ export const FeaturesPage: React.FC = () => {
           <SectionHeader
             eyebrow="Platform Features"
             title="Everything You Need for WhatsApp Marketing & Automation"
-            description="From bulk broadcasts to AI-powered conversations and analytics, Maitri AI unifies your customer communication."
+            description="From bulk broadcasts to AI-powered conversations and analytics, Pragati AI unifies your customer communication."
           />
           <div className="mt-8 flex justify-center gap-3">
             <Button variant="primary" size="lg" to="/contact">

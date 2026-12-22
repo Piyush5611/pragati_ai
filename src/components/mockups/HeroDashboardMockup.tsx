@@ -25,7 +25,7 @@ export const HeroDashboardMockup: React.FC = () => {
           <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
           <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
           <span className="ml-2 text-xs font-semibold text-[#101B35]">
-            Maitri AI Workspace
+            Pragati AI Workspace
           </span>
         </div>
         <div className="flex items-center gap-1 rounded-lg bg-white p-0.5 border border-[#E5EAF2]">
@@ -186,7 +186,7 @@ export const HeroDashboardMockup: React.FC = () => {
                 <div className="ml-auto max-w-[85%] rounded-xl rounded-tr-none bg-[#16A34A] p-3 text-white">
                   <div className="flex items-center gap-1 text-[10px] text-blue-100 mb-1">
                     <Bot className="h-3 w-3" />
-                    Maitri AI Assistant
+                    Pragati AI Assistant
                   </div>
                   Yes! We offer guided product walkthroughs. Would you like to
                   pick a time slot or speak with a specialist?
