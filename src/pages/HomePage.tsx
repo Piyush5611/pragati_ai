@@ -414,7 +414,7 @@ export const HomePage: React.FC = () => {
         fill="none"
       >
         <path d="M445 105 C 430 45, 515 20, 615 32" stroke="#86EFAC" strokeWidth="2" className="animate-dash-flow" />
-        <g transform="translate(618, 12) rotate(-18)">
+        <g transform="translate(612, 6) rotate(40)">
           <polygon points="0,18 34,0 24,30 16,20" fill="#4ADE80" />
           <polygon points="16,20 34,0 20,25" fill="#16A34A" />
         </g>
@@ -430,7 +430,7 @@ export const HomePage: React.FC = () => {
     ),
     []
   );
-    featureTabs.find((t) => t.key === activeFeature) || featureTabs[0];
+  featureTabs.find((t) => t.key === activeFeature) || featureTabs[0];
 
   const renderActiveMockup = () => {
     switch (activeFeature) {
@@ -582,21 +582,19 @@ export const HomePage: React.FC = () => {
                     key={label}
                     type="button"
                     onClick={() => setPhoneStep(idx)}
-                    className={`relative overflow-hidden rounded-full px-3.5 pt-1.5 pb-2 text-xs font-semibold transition-all duration-300 cursor-pointer ${
-                      isActive
-                        ? 'bg-[#25D366] text-white shadow-md shadow-[#25D366]/30 scale-105'
-                        : isDone
+                    className={`relative overflow-hidden rounded-full px-3.5 pt-1.5 pb-2 text-xs font-semibold transition-all duration-300 cursor-pointer ${isActive
+                      ? 'bg-[#25D366] text-white shadow-md shadow-[#25D366]/30 scale-105'
+                      : isDone
                         ? 'bg-[#DCFCE7] text-[#15803D] border border-[#BBF7D0]'
                         : 'bg-white/85 text-[#475569] border border-[#E2E8F0] hover:bg-white'
-                    }`}
+                      }`}
                   >
                     <span>{label}</span>
                     <span className="absolute bottom-0 left-0 right-0 h-[3px] bg-black/10">
                       <span
                         key={`${idx}-${phoneStep}`}
-                        className={`block h-full ${
-                          isActive ? 'bg-white animate-step-fill' : isDone ? 'w-full bg-[#16A34A]' : 'w-0'
-                        }`}
+                        className={`block h-full ${isActive ? 'bg-white animate-step-fill' : isDone ? 'w-full bg-[#16A34A]' : 'w-0'
+                          }`}
                       />
                     </span>
                   </button>
@@ -951,11 +949,10 @@ export const HomePage: React.FC = () => {
                         block: 'center',
                       });
                     }}
-                    className={`group relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-3.5 py-3 text-left text-sm transition-colors duration-200 cursor-pointer border ${
-                      isActive
-                        ? 'bg-[#F0FDF4] border-[#BBF7D0] text-[#0B1226] shadow-xs'
-                        : 'bg-transparent border-transparent text-[#475569] hover:bg-white hover:border-[#E2E8F0]'
-                    }`}
+                    className={`group relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-3.5 py-3 text-left text-sm transition-colors duration-200 cursor-pointer border ${isActive
+                      ? 'bg-[#F0FDF4] border-[#BBF7D0] text-[#0B1226] shadow-xs'
+                      : 'bg-transparent border-transparent text-[#475569] hover:bg-white hover:border-[#E2E8F0]'
+                      }`}
                   >
                     {isActive && (
                       <span
@@ -965,11 +962,10 @@ export const HomePage: React.FC = () => {
                     )}
                     <div className="flex items-center gap-3 min-w-0">
                       <span
-                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 ${
-                          isActive
-                            ? 'bg-[#16A34A] text-white shadow-xs'
-                            : 'bg-[#F1F5F9] text-[#64748B] group-hover:bg-[#F0FDF4] group-hover:text-[#16A34A]'
-                        }`}
+                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 ${isActive
+                          ? 'bg-[#16A34A] text-white shadow-xs'
+                          : 'bg-[#F1F5F9] text-[#64748B] group-hover:bg-[#F0FDF4] group-hover:text-[#16A34A]'
+                          }`}
                       >
                         <Icon className="h-4 w-4" />
                       </span>
@@ -981,18 +977,16 @@ export const HomePage: React.FC = () => {
                           <span className="font-display font-bold truncate">{tab.label}</span>
                         </div>
                         <div
-                          className={`text-[11px] truncate mt-0.5 ${
-                            isActive ? 'text-[#475569]' : 'text-[#64748B]'
-                          }`}
+                          className={`text-[11px] truncate mt-0.5 ${isActive ? 'text-[#475569]' : 'text-[#64748B]'
+                            }`}
                         >
                           {tab.eyebrow}
                         </div>
                       </div>
                     </div>
                     <ArrowRight
-                      className={`h-4 w-4 shrink-0 transition-colors duration-200 ${
-                        isActive ? 'text-[#16A34A]' : 'text-slate-300 group-hover:text-[#16A34A]'
-                      }`}
+                      className={`h-4 w-4 shrink-0 transition-colors duration-200 ${isActive ? 'text-[#16A34A]' : 'text-slate-300 group-hover:text-[#16A34A]'
+                        }`}
                     />
                   </button>
                 );
@@ -1018,11 +1012,10 @@ export const HomePage: React.FC = () => {
                     ref={(el) => {
                       featureRefs.current[tab.key] = el;
                     }}
-                    className={`rounded-3xl border bg-white p-6 sm:p-9 transition-all duration-500 ease-out ${
-                      isActiveCard
-                        ? 'scale-100 opacity-100 border-[#16A34A]/45 ring-2 ring-[#16A34A]/20 shadow-[0_25px_60px_-15px_rgba(23,105,255,0.22)]'
-                        : 'scale-[0.97] opacity-80 border-[#E5EAF2] shadow-[0_10px_40px_-15px_rgba(15,23,42,0.06)] hover:opacity-100 hover:scale-[0.99]'
-                    }`}
+                    className={`rounded-3xl border bg-white p-6 sm:p-9 transition-all duration-500 ease-out ${isActiveCard
+                      ? 'scale-100 opacity-100 border-[#16A34A]/45 ring-2 ring-[#16A34A]/20 shadow-[0_25px_60px_-15px_rgba(23,105,255,0.22)]'
+                      : 'scale-[0.97] opacity-80 border-[#E5EAF2] shadow-[0_10px_40px_-15px_rgba(15,23,42,0.06)] hover:opacity-100 hover:scale-[0.99]'
+                      }`}
                   >
                     <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
                       <div className="lg:col-span-5 space-y-4">
@@ -1071,7 +1064,7 @@ export const HomePage: React.FC = () => {
               <span className="inline-block rounded-md bg-[#DCFCE7] px-2.5 py-0.5 text-[#16A34A]">
                 Growth
               </span>
-              .
+
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[#475569] leading-relaxed">
               Reach the right audience, send personalized WhatsApp campaigns, automate customer engagement, and track business growth — all from one platform.
@@ -1089,8 +1082,8 @@ export const HomePage: React.FC = () => {
                 </span>
                 <span className="animate-float-right -translate-y-3 flex h-11 w-11 items-center justify-center rounded-xl bg-white shadow-[0_10px_25px_rgba(15,23,42,0.08)] border border-[#F1F5F9]">
                   <svg className="h-6 w-6" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                    <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"/>
-                    <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"/>
+                    <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z" />
+                    <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z" />
                   </svg>
                 </span>
                 <span className="translate-y-4 flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-[0_10px_25px_rgba(15,23,42,0.08)] border border-[#F1F5F9]">
@@ -1210,8 +1203,8 @@ export const HomePage: React.FC = () => {
                       </div>
                     </div>
                     <svg className="h-5 w-5 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"/>
-                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"/>
+                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z" />
+                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z" />
                     </svg>
                   </>
                 )}
@@ -1244,8 +1237,8 @@ export const HomePage: React.FC = () => {
                       </div>
                     </div>
                     <svg className="h-5 w-5 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"/>
-                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"/>
+                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z" />
+                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z" />
                     </svg>
                   </>
                 )}
@@ -1311,8 +1304,8 @@ export const HomePage: React.FC = () => {
                       </div>
                     </div>
                     <svg className="h-5 w-5 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"/>
-                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"/>
+                      <path fill="#25D366" d="M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z" />
+                      <path fill="#FFFFFF" d="M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z" />
                     </svg>
                   </>
                 )}
@@ -1779,271 +1772,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Industry Solutions */}
-      <section className="py-20 bg-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <SectionHeader
-              eyebrow="Industry Solutions"
-              title="Built for Businesses Across Every Industry."
-              description="Tailor WhatsApp marketing and AI automation workflows to fit your industry's customer journey."
-            />
-          </Reveal>
 
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {industries.map((ind, idx) => {
-              const Icon = ind.icon;
-              return (
-                <Reveal key={ind.name} delay={idx * 0.04}>
-                  <Link
-                    href="/solutions"
-                    className="group flex h-full flex-col rounded-2xl border border-[#E5EAF2] bg-white p-5 shadow-2xs transition-all duration-200 hover:-translate-y-1 hover:border-[#16A34A]/40 hover:shadow-md"
-                  >
-                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#F0FDF4] text-[#16A34A] group-hover:bg-[#16A34A] group-hover:text-white transition-colors">
-                      <Icon className="h-5 w-5" />
-                    </div>
-                    <h3 className="font-display text-base font-bold text-[#101B35]">
-                      {ind.name}
-                    </h3>
-                    <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                      {ind.description}
-                    </p>
-                  </Link>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Integrations */}
-      <section className="py-20 bg-[#F0FDF4]/60">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <Reveal>
-            <SectionHeader
-              eyebrow="Integrations"
-              title="Connect Your Business Communication Ecosystem."
-              description="Designed to fit alongside your existing CRM, e-commerce, and productivity tools. Integration availability varies by plan and roadmap."
-            />
-          </Reveal>
-          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-6">
-            {[
-              'CRM Placeholder',
-              'E-commerce Placeholder',
-              'Helpdesk Placeholder',
-              'Payments Placeholder',
-              'Forms Placeholder',
-              'Webhooks Placeholder',
-            ].map((item) => (
-              <div
-                key={item}
-                className="flex h-20 flex-col items-center justify-center gap-1.5 rounded-2xl border border-[#E5EAF2] bg-white p-3 text-xs font-semibold text-[#101B35]"
-              >
-                <Layers className="h-4 w-4 text-[#16A34A]" />
-                <span>{item}</span>
-              </div>
-            ))}
-          </div>
-          <div className="mt-8">
-            <Button variant="outline" to="/integrations">
-              Explore Integrations Directory
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Maitri AI */}
-      <section className="py-20 bg-[#101B35] text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <span className="inline-flex items-center rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-blue-200 mb-4">
-              Why Maitri AI?
-            </span>
-            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-              More Than Bulk Messaging. A Complete Communication Platform.
-            </h2>
-            <p className="mt-4 text-slate-300 text-base leading-relaxed">
-              Maitri AI brings together campaigns, AI conversations, and
-              audience management so your team can focus on building customer
-              relationships.
-            </p>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                title: 'Unified WhatsApp Marketing',
-                desc: 'Manage broadcasts, templates, and audience segments from one place.',
-              },
-              {
-                title: 'Smarter Customer Communication',
-                desc: 'Keep every conversation organized with shared context and labels.',
-              },
-              {
-                title: 'Automated Follow-ups',
-                desc: 'Reduce manual effort with scheduled reminders and trigger flows.',
-              },
-              {
-                title: 'AI-Powered Conversations',
-                desc: 'Answer common questions instantly and route complex queries to agents.',
-              },
-              {
-                title: 'Organized Audience Management',
-                desc: 'Group contacts by interest, stage, or campaign history.',
-              },
-              {
-                title: 'Actionable Campaign Insights',
-                desc: 'Review delivery, read, and reply metrics to refine your messaging.',
-              },
-            ].map((benefit) => (
-              <div
-                key={benefit.title}
-                className="rounded-2xl border border-white/10 bg-white/5 p-6"
-              >
-                <h3 className="font-display text-lg font-bold text-white">
-                  {benefit.title}
-                </h3>
-                <p className="mt-2 text-sm text-slate-300 leading-relaxed">
-                  {benefit.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing Preview */}
-      <section className="py-20 bg-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <SectionHeader
-              eyebrow="Pricing"
-              title="Simple Plans. Smarter Communication."
-              description="Illustrative pricing placeholders below. Contact our team for tailored plan details."
-            />
-          </Reveal>
-
-          <div className="mt-8 flex items-center justify-center gap-3">
-            <span
-              className={`text-sm font-medium ${!yearly ? 'text-[#101B35]' : 'text-[#64748B]'
-                }`}
-            >
-              Monthly
-            </span>
-            <button
-              type="button"
-              role="switch"
-              aria-checked={yearly}
-              onClick={() => setYearly(!yearly)}
-              className="relative inline-flex h-7 w-12 items-center rounded-full bg-[#16A34A] transition-colors cursor-pointer"
-            >
-              <span
-                className={`inline-block h-5 w-5 transform rounded-full bg-white transition-transform ${yearly ? 'translate-x-6' : 'translate-x-1'
-                  }`}
-              />
-            </button>
-            <span
-              className={`text-sm font-medium ${yearly ? 'text-[#101B35]' : 'text-[#64748B]'
-                }`}
-            >
-              Yearly{' '}
-              <span className="ml-1 rounded-full bg-[#F0FDF4] px-2 py-0.5 text-xs font-semibold text-[#16A34A]">
-                Illustrative
-              </span>
-            </span>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
-            {[
-              {
-                name: 'Starter',
-                price: yearly ? '$29' : '$39',
-                desc: 'For growing teams starting with WhatsApp campaigns.',
-                features: [
-                  'WhatsApp Campaign Builder',
-                  'Contact & Group Management',
-                  'Basic Campaign Analytics',
-                  'Standard Support',
-                ],
-                featured: false,
-              },
-              {
-                name: 'Growth',
-                price: yearly ? '$79' : '$99',
-                desc: 'For businesses automating conversations and follow-ups.',
-                features: [
-                  'Everything in Starter',
-                  'AI Chatbot & FAQ Automation',
-                  'Automated Follow-up Workflows',
-                  'Campaign Scheduling',
-                ],
-                featured: true,
-              },
-              {
-                name: 'Enterprise',
-                price: 'Custom',
-                desc: 'For high-volume teams with custom workflow needs.',
-                features: [
-                  'Everything in Growth',
-                  'Custom Team Onboarding',
-                  'Dedicated Account Support',
-                  'Custom Integration Planning',
-                ],
-                featured: false,
-              },
-            ].map((plan) => (
-              <div
-                key={plan.name}
-                className={`flex flex-col justify-between rounded-2xl border p-7 ${plan.featured
-                  ? 'border-[#16A34A] bg-[#F0FDF4]/50 shadow-lg shadow-[#16A34A]/10'
-                  : 'border-[#E5EAF2] bg-white'
-                  }`}
-              >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <h3 className="font-display text-xl font-bold text-[#101B35]">
-                      {plan.name}
-                    </h3>
-                    {plan.featured && (
-                      <span className="rounded-full bg-[#16A34A] px-2.5 py-0.5 text-xs font-semibold text-white">
-                        Popular
-                      </span>
-                    )}
-                  </div>
-                  <div className="mt-4 flex items-baseline gap-1">
-                    <span className="font-display text-4xl font-extrabold text-[#101B35]">
-                      {plan.price}
-                    </span>
-                    {plan.price !== 'Custom' && (
-                      <span className="text-sm text-[#64748B]">
-                        /mo (placeholder)
-                      </span>
-                    )}
-                  </div>
-                  <p className="mt-2 text-sm text-[#64748B]">{plan.desc}</p>
-                  <ul className="mt-6 space-y-3 text-sm text-[#111827]">
-                    {plan.features.map((f) => (
-                      <li key={f} className="flex items-center gap-2.5">
-                        <Check className="h-4 w-4 shrink-0 text-[#16A34A]" />
-                        <span>{f}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="mt-8">
-                  <Button
-                    variant={plan.featured ? 'primary' : 'outline'}
-                    to="/pricing"
-                    className="w-full"
-                  >
-                    {plan.price === 'Custom' ? 'Contact Sales' : 'Get Started'}
-                  </Button>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* FAQ */}
       <section
