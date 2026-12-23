@@ -39,33 +39,33 @@ interface DropdownItem {
 const platformItems: DropdownItem[] = [
   {
     label: 'WhatsApp Campaigns',
-    description: 'Broadcast targeted messages at scale',
+    description: 'Create and broadcast Marketing campaigns.',
     to: '/features#campaigns',
-    icon: <Send className="h-4 w-4 text-[#1769FF]" />,
+    icon: <Send className="h-4 w-4 text-[#16A34A]" />,
   },
   {
-    label: 'AI Chatbot',
-    description: 'Instant, automated customer replies',
+    label: 'AI Chatbot & Agent',
+    description: 'Answer queries and automate customer conversations.',
     to: '/features#chatbot',
-    icon: <Bot className="h-4 w-4 text-[#1769FF]" />,
+    icon: <Bot className="h-4 w-4 text-[#16A34A]" />,
   },
   {
-    label: 'Automated Follow-ups',
-    description: 'No-code drip & trigger workflows',
+    label: 'Marketing Automation',
+    description: 'Automate replies, messages and follow-ups.',
     to: '/features#automation',
-    icon: <Workflow className="h-4 w-4 text-[#1769FF]" />,
+    icon: <Workflow className="h-4 w-4 text-[#16A34A]" />,
   },
   {
-    label: 'Contact Management',
-    description: 'Organize, segment, and label leads',
+    label: 'Contact & Lead Management',
+    description: 'Organize contacts and manage potential leads.',
     to: '/features#contacts',
-    icon: <Users className="h-4 w-4 text-[#1769FF]" />,
+    icon: <Users className="h-4 w-4 text-[#16A34A]" />,
   },
   {
-    label: 'Campaign Analytics',
-    description: 'Track delivery, reads, and replies',
+    label: 'Analytics & Reporting',
+    description: 'Track campaign delivery and customer engagement.',
     to: '/features#analytics',
-    icon: <BarChart3 className="h-4 w-4 text-[#1769FF]" />,
+    icon: <BarChart3 className="h-4 w-4 text-[#16A34A]" />,
   },
 ];
 
