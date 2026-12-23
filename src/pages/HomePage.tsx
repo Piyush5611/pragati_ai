@@ -490,8 +490,8 @@ export const HomePage: React.FC = () => {
 
           {/* Dual Pill CTAs */}
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
-            <Link
-              href="/contact"
+            <a
+              href="https://app.pragatiai.kalaakchar.in/register"
               className="group relative overflow-hidden inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#25D366] to-[#16A34A] py-2.5 pl-6 pr-2.5 text-sm font-semibold text-white shadow-[0_10px_25px_-5px_rgba(37,211,102,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:brightness-105 hover:shadow-[0_14px_30px_-5px_rgba(37,211,102,0.6)]"
             >
               <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer" />
@@ -499,7 +499,7 @@ export const HomePage: React.FC = () => {
               <span className="relative flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#16A34A] transition-transform group-hover:translate-x-0.5">
                 <ArrowRight className="h-3.5 w-3.5" />
               </span>
-            </Link>
+            </a>
 
             <button
               type="button"
@@ -1807,7 +1807,7 @@ export const HomePage: React.FC = () => {
               Pragati AI.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-              <Button variant="primary" size="lg" to="/contact">
+              <Button variant="primary" size="lg" href="https://app.pragatiai.kalaakchar.in/register">
                 Get Started
                 <ArrowRight className="h-4 w-4" />
               </Button>

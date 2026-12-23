@@ -260,7 +260,7 @@ export const Navbar: React.FC = () => {
               <Button variant="outline" size="sm" onClick={openDemoModal}>
                 Book a Demo
               </Button>
-              <Button variant="primary" size="sm" to="/contact">
+              <Button variant="primary" size="sm" href="https://app.pragatiai.kalaakchar.in/register">
                 Get Started
               </Button>
             </div>
@@ -383,7 +383,7 @@ export const Navbar: React.FC = () => {
               >
                 Book a Demo
               </Button>
-              <Button variant="primary" to="/contact" className="w-full">
+              <Button variant="primary" href="https://app.pragatiai.kalaakchar.in/register" className="w-full">
                 Get Started
               </Button>
             </div>

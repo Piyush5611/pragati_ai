@@ -101,7 +101,7 @@ export const FeaturesPage: React.FC = () => {
             description="From bulk broadcasts to AI-powered conversations and analytics, Pragati AI unifies your customer communication."
           />
           <div className="mt-8 flex justify-center gap-3">
-            <Button variant="primary" size="lg" to="/contact">
+            <Button variant="primary" size="lg" href="https://app.pragatiai.kalaakchar.in/register">
               Get Started
               <ArrowRight className="h-4 w-4" />
             </Button>
