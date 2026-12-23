@@ -9,27 +9,30 @@ const fredoka = Fredoka({ subsets: ['latin'], weight: ['600'] });
 
 const footerSections = [
   {
-    title: 'Platform',
+    title: 'PLATFORM',
     links: [
-      { label: 'WhatsApp Campaigns', to: '/features#campaigns' },
+      { label: 'WhatsApp Business API', to: '/features#whatsapp-api' },
+      { label: 'Broadcast Campaigns', to: '/features#campaigns' },
       { label: 'AI Chatbot', to: '/features#chatbot' },
-      { label: 'Automation', to: '/features#automation' },
-      { label: 'Contact Management', to: '/features#contacts' },
-      { label: 'Analytics', to: '/features#analytics' },
+      { label: 'AI Agent', to: '/features#automation' },
+      { label: 'Smart Lead Detection', to: '/features#contacts' },
+      { label: 'Analytics & Reporting', to: '/features#analytics' },
     ],
   },
   {
-    title: 'Solutions',
+    title: 'SOLUTIONS',
     links: [
-      { label: 'E-commerce', to: '/solutions#ecommerce' },
+      { label: 'E-commerce & D2C', to: '/solutions#ecommerce' },
       { label: 'Real Estate', to: '/solutions#real-estate' },
       { label: 'Education', to: '/solutions#education' },
       { label: 'Healthcare', to: '/solutions#healthcare' },
-      { label: 'Agencies', to: '/solutions#agencies' },
+      { label: 'Marketing Agencies', to: '/solutions#agencies' },
+      { label: 'Restaurants & Cafes', to: '/solutions#restaurants' },
+      { label: 'Automobile', to: '/solutions#automobile' },
     ],
   },
   {
-    title: 'Company',
+    title: 'COMPANY',
     links: [
       { label: 'About Us', to: '/about' },
       { label: 'Contact Us', to: '/contact' },
@@ -37,7 +40,7 @@ const footerSections = [
     ],
   },
   {
-    title: 'Resources',
+    title: 'RESOURCES',
     links: [
       { label: 'Blog', to: '/about' },
       { label: 'FAQs', to: '/#faq' },
@@ -45,10 +48,11 @@ const footerSections = [
     ],
   },
   {
-    title: 'Legal',
+    title: 'LEGAL',
     links: [
       { label: 'Privacy Policy', to: '/privacy-policy' },
       { label: 'Terms & Conditions', to: '/terms-and-conditions' },
+      { label: 'Refund Policy', to: '/terms-and-conditions#plans-billing-rates' },
     ],
   },
 ];
@@ -64,7 +68,8 @@ export const Footer: React.FC = () => {
               <Logo variant="light" />
             </Link>
             <p className="site-footer-tagline">
-              AI-Powered WhatsApp Marketing & Automation Platform. Every Conversation. An Opportunity to Grow.
+              WhatsApp Business Messaging &amp; Automation Platform. Connect with customers,
+              automate conversations and grow your business with smarter WhatsApp communication.
             </p>
             <div className="site-footer-socials">
               {['LinkedIn', 'X / Twitter', 'YouTube'].map((social) => (
@@ -107,7 +112,7 @@ export const Footer: React.FC = () => {
 
         <div className="site-footer-bottom">
           <p>© {new Date().getFullYear()} Pragati AI. All rights reserved.</p>
-          <p>WhatsApp Marketing & AI Customer Communication Platform</p>
+          <p>WhatsApp Business Messaging &amp; Automation Platform.</p>
         </div>
       </div>
 
