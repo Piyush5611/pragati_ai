@@ -199,40 +199,36 @@ const industries = [
 
 const faqs = [
   {
-    q: 'What is Pragati AI?',
-    a: 'Pragati AI is an AI-powered WhatsApp Marketing & Customer Communication Platform designed to help businesses manage campaigns, automate follow-ups, and handle customer conversations from one unified workspace.',
+    q: 'What is Pragati AI and how does it work?',
+    a: 'Pragati AI is an AI-powered WhatsApp Marketing Platform that automates bulk campaigns, customer conversations, lead detection, and business communication from one dashboard.',
   },
   {
-    q: 'What can I do with Pragati AI?',
-    a: 'You can run WhatsApp marketing campaigns, build AI-powered chatbots, automate customer follow-ups, organize and segment contacts, schedule broadcasts, and track campaign engagement.',
+    q: 'Can I send bulk WhatsApp messages to my customers?',
+    a: 'Yes. You can create WhatsApp broadcast campaigns, personalize messages, select your target audience and send campaigns to your selected contacts.',
   },
   {
-    q: 'Can I send WhatsApp bulk campaigns?',
-    a: 'Yes. Pragati AI lets you create, preview, schedule, and send targeted WhatsApp campaigns to segmented contact groups.',
+    q: 'Can I connect multiple WhatsApp Business numbers?',
+    a: 'Yes. Pragati AI supports multiple WhatsApp Business API connections, allowing you to manage different business numbers from one centralized platform.',
   },
   {
-    q: 'Does Pragati AI support AI chatbots?',
-    a: 'Yes. You can use AI-powered chatbots to answer frequently asked questions, handle common customer queries 24/7, and route complex conversations to human agents.',
+    q: 'Can I automate replies to incoming WhatsApp messages?',
+    a: 'Yes. Set keyword-based auto-replies for words like PRICE, OFFER or MENU to automatically respond when customers send matching messages.',
   },
   {
-    q: 'Can I automate customer follow-ups?',
-    a: 'Yes. You can set up automated follow-up workflows triggered by customer inquiries or campaign interactions so no lead is missed.',
+    q: 'How does the AI Agent help my business?',
+    a: 'The AI Agent can answer customer questions, share product information, recommend relevant products and qualify potential leads using your business information and configured instructions.',
   },
   {
-    q: 'Can I schedule campaigns?',
-    a: 'Yes. The built-in campaign scheduler lets you plan broadcasts in advance and manage upcoming campaigns from a calendar view.',
+    q: 'Can Pragati AI automatically identify potential leads?',
+    a: 'Yes. You can define specific keywords to identify potential leads from incoming WhatsApp messages, capture relevant inquiries and assign them to your sales team.',
   },
   {
-    q: 'Does Pragati AI provide campaign analytics?',
-    a: 'Yes. You can monitor delivery, read, and response metrics to understand campaign performance and improve future results.',
+    q: 'Can I schedule WhatsApp campaigns in advance?',
+    a: 'Yes. You can prepare campaigns ahead of time, select your preferred delivery schedule and monitor campaign performance through reports.',
   },
   {
-    q: 'Is WhatsApp Business API required?',
-    a: 'Yes, official WhatsApp Business API access is used for compliant business messaging at scale. Our team can guide you through the onboarding requirements.',
-  },
-  {
-    q: 'Which businesses can use Pragati AI?',
-    a: 'Pragati AI is built for businesses across E-commerce, Real Estate, Education, Healthcare, Travel & Hospitality, Restaurants, Marketing Agencies, and Professional Services.',
+    q: 'Can I track the performance of my WhatsApp campaigns?',
+    a: 'Yes. Pragati AI provides campaign reports to help you monitor message delivery, read status and customer engagement.',
   },
 ];
 
@@ -1764,7 +1760,7 @@ export const HomePage: React.FC = () => {
           <SectionHeader
             eyebrow="FAQ"
             title="Frequently Asked Questions"
-            description="Everything you need to know about Pragati AI."
+            description="Find answers about Pragati AI, its features, pricing, WhatsApp integration and automation."
           />
 
           <div className="mt-10 space-y-3">
