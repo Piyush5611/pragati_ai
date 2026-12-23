@@ -23,6 +23,7 @@ import {
   Home,
   UtensilsCrossed,
   Car,
+  LogIn,
 } from 'lucide-react';
 import { Logo } from '../ui/Logo';
 import { BookDemoModal, openDemoModal } from '../ui/BookDemoModal';
@@ -264,20 +265,11 @@ export const Navbar: React.FC = () => {
               </Button>
             </div>
 
-            {/* Mobile & Tablet Right Actions: Get a Demo + Menu Button */}
+            {/* Mobile & Tablet Right Actions: Get a Demo */}
             <div className="lg:hidden flex items-center gap-2">
               <Button variant="primary" size="sm" onClick={openDemoModal}>
                 Get a Demo
               </Button>
-              <button
-                type="button"
-                onClick={() => setMobileOpen(!mobileOpen)}
-                aria-label="Toggle navigation menu"
-                aria-expanded={mobileOpen}
-                className="inline-flex items-center justify-center rounded-xl border border-[#E5EAF2] p-2 text-[#101B35] hover:bg-[#F0FDF4] cursor-pointer"
-              >
-                {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-              </button>
             </div>
         </div>
 
@@ -409,7 +401,7 @@ export const Navbar: React.FC = () => {
             { label: 'Features', href: '/features', icon: Send },
             { label: 'Solutions', href: '/solutions', icon: Briefcase },
             { label: 'Pricing', href: '/pricing', icon: BarChart3 },
-            { label: 'Contact', href: '/contact', icon: HelpCircle },
+            { label: 'Login', href: '/contact', icon: LogIn },
           ].map((item) => {
             const Icon = item.icon;
             const active = pathname === item.href;
