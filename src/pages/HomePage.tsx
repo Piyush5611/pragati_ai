@@ -1573,7 +1573,7 @@ export const HomePage: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Simple Campaign Management */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
               <div className="relative h-80 flex flex-col items-center justify-center">
                 <div className="w-[78%] rounded-2xl bg-white/80 p-3 shadow-xs border border-white flex items-center justify-between opacity-70 -mb-3">
                   <div className="flex items-center gap-2 text-[11px] text-[#64748B] font-medium">
@@ -1616,7 +1616,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 2: Smart Scheduling */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
               <div className="relative h-80 overflow-hidden flex items-end justify-center">
                 <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
                   <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
@@ -1662,7 +1662,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 3: Seamless Collaboration */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
               <div className="relative h-80 overflow-hidden flex items-end justify-center">
                 <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
                   <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
@@ -1707,7 +1707,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 4: Real-Time Notifications */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
               <div className="relative h-80 flex items-center justify-center">
                 <div className="w-[88%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]">
                   <div className="flex items-center gap-2.5">
