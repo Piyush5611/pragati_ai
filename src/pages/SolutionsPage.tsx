@@ -6,6 +6,8 @@ import {
   HeartPulse,
   Plane,
   Briefcase,
+  UtensilsCrossed,
+  Car,
   Check,
   ArrowRight,
 } from 'lucide-react';
@@ -56,6 +58,28 @@ const solutions = [
       'Appointment booking and reminder messages',
       'Clinic hours and department FAQ automation',
       'Post-visit follow-up communication',
+    ],
+  },
+  {
+    id: 'restaurants',
+    title: 'Restaurants & Cafes',
+    icon: UtensilsCrossed,
+    desc: 'Drive repeat orders, automate table reservations, and share daily specials directly on WhatsApp.',
+    useCases: [
+      'Instant table booking and reservation confirmations',
+      'Digital menu sharing and direct WhatsApp ordering',
+      'Weekend offers, loyalty rewards & feedback broadcasts',
+    ],
+  },
+  {
+    id: 'automobile',
+    title: 'Automobile & Dealerships',
+    icon: Car,
+    desc: 'Convert showroom leads faster with automated test-drive bookings, service reminders, and brochures.',
+    useCases: [
+      'Instant AI replies for vehicle pricing and EMI inquiries',
+      'Automated test-drive scheduling and showroom reminders',
+      'Periodic servicing, insurance renewal & spare-part alerts',
     ],
   },
   {

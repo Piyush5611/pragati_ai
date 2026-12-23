@@ -581,7 +581,7 @@ const ChatbotMockup = ()=>{
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "text-sm font-bold",
-                                        children: "Maitri AI Assistant"
+                                        children: "Pragati AI Assistant"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/mockups/ChatbotMockup.tsx",
                                         lineNumber: 14,
@@ -1165,7 +1165,7 @@ const steps = [
         title: 'Automated Welcome',
         subtitle: 'Instant greeting & qualification',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__["Sparkles"],
-        detail: 'Maitri AI replies immediately with a personalized welcome message.'
+        detail: 'Pragati AI replies immediately with a personalized welcome message.'
     },
     {
         id: 3,
@@ -1449,7 +1449,9 @@ const SectionHeader = ({ eyebrow, title, description, align = 'center', classNam
 
 __turbopack_context__.s([
     "HomePage",
-    ()=>HomePage
+    ()=>HomePage,
+    "default",
+    ()=>__TURBOPACK__default__export__
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
@@ -1469,13 +1471,13 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$utensils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Utensils$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/utensils.mjs [app-ssr] (ecmascript) <export default as Utensils>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$briefcase$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Briefcase$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/briefcase.mjs [app-ssr] (ecmascript) <export default as Briefcase>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$award$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Award$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/award.mjs [app-ssr] (ecmascript) <export default as Award>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/layers.mjs [app-ssr] (ecmascript) <export default as Layers>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/sparkles.mjs [app-ssr] (ecmascript) <export default as Sparkles>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$workflow$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Workflow$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/workflow.mjs [app-ssr] (ecmascript) <export default as Workflow>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$users$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Users$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/users.mjs [app-ssr] (ecmascript) <export default as Users>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Calendar$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/calendar.mjs [app-ssr] (ecmascript) <export default as Calendar>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$square$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageSquare$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/message-square.mjs [app-ssr] (ecmascript) <export default as MessageSquare>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/Button.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$BookDemoModal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/BookDemoModal.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Reveal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/Reveal.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/SectionHeader.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$CampaignMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/mockups/CampaignMockup.tsx [app-ssr] (ecmascript)");
@@ -1485,6 +1487,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$SchedulerMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/mockups/SchedulerMockup.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$AnalyticsMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/mockups/AnalyticsMockup.tsx [app-ssr] (ecmascript)");
 'use client';
+;
 ;
 ;
 ;
@@ -1624,19 +1627,19 @@ const industries = [
 ];
 const faqs = [
     {
-        q: 'What is Maitri AI?',
-        a: 'Maitri AI is an AI-powered WhatsApp Marketing & Customer Communication Platform designed to help businesses manage campaigns, automate follow-ups, and handle customer conversations from one unified workspace.'
+        q: 'What is Pragati AI?',
+        a: 'Pragati AI is an AI-powered WhatsApp Marketing & Customer Communication Platform designed to help businesses manage campaigns, automate follow-ups, and handle customer conversations from one unified workspace.'
     },
     {
-        q: 'What can I do with Maitri AI?',
+        q: 'What can I do with Pragati AI?',
         a: 'You can run WhatsApp marketing campaigns, build AI-powered chatbots, automate customer follow-ups, organize and segment contacts, schedule broadcasts, and track campaign engagement.'
     },
     {
         q: 'Can I send WhatsApp bulk campaigns?',
-        a: 'Yes. Maitri AI lets you create, preview, schedule, and send targeted WhatsApp campaigns to segmented contact groups.'
+        a: 'Yes. Pragati AI lets you create, preview, schedule, and send targeted WhatsApp campaigns to segmented contact groups.'
     },
     {
-        q: 'Does Maitri AI support AI chatbots?',
+        q: 'Does Pragati AI support AI chatbots?',
         a: 'Yes. You can use AI-powered chatbots to answer frequently asked questions, handle common customer queries 24/7, and route complex conversations to human agents.'
     },
     {
@@ -1648,7 +1651,7 @@ const faqs = [
         a: 'Yes. The built-in campaign scheduler lets you plan broadcasts in advance and manage upcoming campaigns from a calendar view.'
     },
     {
-        q: 'Does Maitri AI provide campaign analytics?',
+        q: 'Does Pragati AI provide campaign analytics?',
         a: 'Yes. You can monitor delivery, read, and response metrics to understand campaign performance and improve future results.'
     },
     {
@@ -1656,8 +1659,8 @@ const faqs = [
         a: 'Yes, official WhatsApp Business API access is used for compliant business messaging at scale. Our team can guide you through the onboarding requirements.'
     },
     {
-        q: 'Which businesses can use Maitri AI?',
-        a: 'Maitri AI is built for businesses across E-commerce, Real Estate, Education, Healthcare, Travel & Hospitality, Restaurants, Marketing Agencies, and Professional Services.'
+        q: 'Which businesses can use Pragati AI?',
+        a: 'Pragati AI is built for businesses across E-commerce, Real Estate, Education, Healthcare, Travel & Hospitality, Restaurants, Marketing Agencies, and Professional Services.'
     }
 ];
 const HomePage = ()=>{
@@ -1789,7 +1792,7 @@ const HomePage = ()=>{
                     time: '06:21 PM'
                 },
                 {
-                    text: 'Excited to try Maitri AI! 🚀',
+                    text: 'Excited to try Pragati AI! 🚀',
                     time: '06:22 PM'
                 },
                 {
@@ -1907,18 +1910,18 @@ const HomePage = ()=>{
                     className: "animate-dash-flow"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 416,
+                    lineNumber: 417,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
-                    transform: "translate(618, 12) rotate(-18)",
+                    transform: "translate(612, 6) rotate(40)",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("polygon", {
                             points: "0,18 34,0 24,30 16,20",
                             fill: "#4ADE80"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 418,
+                            lineNumber: 419,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("polygon", {
@@ -1926,13 +1929,13 @@ const HomePage = ()=>{
                             fill: "#16A34A"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 419,
+                            lineNumber: 420,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 417,
+                    lineNumber: 418,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -1941,19 +1944,16 @@ const HomePage = ()=>{
                     strokeWidth: "1.5"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 421,
+                    lineNumber: 422,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                     r: "2.5",
                     fill: "#22C55E",
-                    style: {
-                        offsetPath: "path('M588 224 C 685 224, 705 82, 800 82')",
-                        animation: 'flowDot 2s linear infinite'
-                    }
+                    className: "flow-dot-1"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 422,
+                    lineNumber: 423,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -1962,19 +1962,16 @@ const HomePage = ()=>{
                     strokeWidth: "1.5"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 423,
+                    lineNumber: 424,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                     r: "2.5",
                     fill: "#22C55E",
-                    style: {
-                        offsetPath: "path('M588 224 C 685 224, 705 154, 800 154')",
-                        animation: 'flowDot 2.2s linear 0.4s infinite'
-                    }
+                    className: "flow-dot-2"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 424,
+                    lineNumber: 425,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -1983,19 +1980,16 @@ const HomePage = ()=>{
                     strokeWidth: "1.5"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 425,
+                    lineNumber: 426,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                     r: "2.5",
                     fill: "#22C55E",
-                    style: {
-                        offsetPath: "path('M588 224 C 665 224, 695 259, 760 259')",
-                        animation: 'flowDot 1.8s linear 0.2s infinite'
-                    }
+                    className: "flow-dot-3"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 426,
+                    lineNumber: 427,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -2004,25 +1998,22 @@ const HomePage = ()=>{
                     strokeWidth: "1.5"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 427,
+                    lineNumber: 428,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                     r: "2.5",
                     fill: "#22C55E",
-                    style: {
-                        offsetPath: "path('M588 224 C 685 224, 705 364, 800 364')",
-                        animation: 'flowDot 2.4s linear 0.6s infinite'
-                    }
+                    className: "flow-dot-4"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 428,
+                    lineNumber: 429,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/HomePage.tsx",
-            lineNumber: 410,
+            lineNumber: 411,
             columnNumber: 7
         }, ("TURBOPACK compile-time value", void 0)), []);
     featureTabs.find((t)=>t.key === activeFeature) || featureTabs[0];
@@ -2031,37 +2022,37 @@ const HomePage = ()=>{
             case 'campaigns':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$CampaignMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CampaignMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 438,
+                    lineNumber: 439,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
             case 'chatbot':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$ChatbotMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ChatbotMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 440,
+                    lineNumber: 441,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
             case 'automation':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$WorkflowMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["WorkflowMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 442,
+                    lineNumber: 443,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
             case 'contacts':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$ContactsMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ContactsMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 444,
+                    lineNumber: 445,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
             case 'scheduler':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$SchedulerMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SchedulerMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 446,
+                    lineNumber: 447,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
             case 'analytics':
                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$AnalyticsMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnalyticsMockup"], {}, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 448,
+                    lineNumber: 449,
                     columnNumber: 16
                 }, ("TURBOPACK compile-time value", void 0));
         }
@@ -2073,71 +2064,10 @@ const HomePage = ()=>{
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         "aria-hidden": "true",
-                        className: "pointer-events-none absolute inset-0 opacity-[0.07]",
-                        style: {
-                            backgroundImage: 'radial-gradient(#16A34A 1px, transparent 1px)',
-                            backgroundSize: '24px 24px'
-                        }
+                        className: "pointer-events-none absolute inset-0 opacity-[0.07] bg-dot-grid"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 457,
-                        columnNumber: 9
-                    }, ("TURBOPACK compile-time value", void 0)),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("style", {
-                        children: `
-          @keyframes floatSlow {
-            0%, 100% { transform: translateY(0px) rotate(-2deg); }
-            50% { transform: translateY(-8px) rotate(-2deg); }
-          }
-          @keyframes floatSlowRight {
-            0%, 100% { transform: translateY(0px) rotate(2deg); }
-            50% { transform: translateY(-8px) rotate(2deg); }
-          }
-          @keyframes dashFlow {
-            to { stroke-dashoffset: -32; }
-          }
-          @keyframes flowDot {
-            0% { offset-distance: 0%; }
-            100% { offset-distance: 100%; }
-          }
-          @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-          }
-          @keyframes stepFill {
-            from { width: 0%; }
-            to { width: 100%; }
-          }
-          @keyframes auroraSweep {
-            0%, 100% { transform: translate(-50%, 0) scale(1); opacity: 0.45; }
-            50% { transform: translate(-45%, -18px) scale(1.08); opacity: 0.75; }
-          }
-          @keyframes shimmerSweep {
-            0% { transform: translateX(-120%) skewX(-20deg); }
-            100% { transform: translateX(220%) skewX(-20deg); }
-          }
-          @keyframes marqueeRTL {
-            0% { transform: translateX(0%); }
-            100% { transform: translateX(-50%); }
-          }
-          .animate-float-left { animation: floatSlow 5s ease-in-out infinite; }
-          .animate-float-left-delayed { animation: floatSlow 6s ease-in-out 1.2s infinite; }
-          .animate-float-right { animation: floatSlowRight 5.5s ease-in-out 0.6s infinite; }
-          .animate-float-right-delayed { animation: floatSlowRight 6.2s ease-in-out 1.8s infinite; }
-          .animate-dash-flow { stroke-dasharray: 6 10; animation: dashFlow 1.8s linear infinite; }
-          .animate-fade-in-up { animation: fadeInUp 0.35s ease-out forwards; }
-          .animate-step-fill { animation: stepFill 2.4s linear forwards; }
-          .animate-tab-fill { animation: stepFill 3.5s linear forwards; }
-          .animate-aurora { animation: auroraSweep 8s ease-in-out infinite; }
-          .animate-shimmer { animation: shimmerSweep 2.8s ease-in-out infinite; }
-          .animate-marquee-rtl { display: flex; width: max-content; animation: marqueeRTL 22s linear infinite; }
-          .animate-marquee-rtl:hover { animation-play-state: paused; }
-          .no-scrollbar::-webkit-scrollbar { display: none; }
-          .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        `
-                    }, void 0, false, {
-                        fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 465,
+                        lineNumber: 458,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2145,7 +2075,7 @@ const HomePage = ()=>{
                         className: "pointer-events-none absolute -left-32 top-44 h-[420px] w-[420px] rounded-full bg-[#25D366]/15 blur-[120px]"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 518,
+                        lineNumber: 464,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2153,7 +2083,7 @@ const HomePage = ()=>{
                         className: "pointer-events-none absolute -right-32 top-36 h-[440px] w-[440px] rounded-full bg-[#16A34A]/15 blur-[120px]"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 519,
+                        lineNumber: 465,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2161,7 +2091,7 @@ const HomePage = ()=>{
                         className: "pointer-events-none absolute left-1/2 bottom-20 h-[380px] w-[760px] rounded-full bg-gradient-to-r from-[#25D366]/20 via-[#16A34A]/20 to-[#25D366]/15 blur-[120px] animate-aurora"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 520,
+                        lineNumber: 466,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2183,7 +2113,7 @@ const HomePage = ()=>{
                                                 fill: "#25D366"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 526,
+                                                lineNumber: 472,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -2191,26 +2121,26 @@ const HomePage = ()=>{
                                                 fill: "#FFFFFF"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 527,
+                                                lineNumber: 473,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 525,
+                                        lineNumber: 471,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         children: "AI-Powered WhatsApp Marketing & Automation Platform"
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 529,
+                                        lineNumber: 475,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 524,
+                                lineNumber: 470,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -2219,7 +2149,7 @@ const HomePage = ()=>{
                                     "Grow, Engage & Automate",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 535,
+                                        lineNumber: 481,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     "Your Business on ",
@@ -2228,21 +2158,21 @@ const HomePage = ()=>{
                                         children: "WhatsApp"
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 536,
+                                        lineNumber: 482,
                                         columnNumber: 30
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 533,
+                                lineNumber: 479,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "mx-auto mt-4 max-w-2xl text-sm sm:text-[15px] text-[#475569] leading-relaxed",
-                                children: "Maitri AI is a complete WhatsApp marketing & customer communication platform with AI, automation and powerful campaign tools to help you generate more leads, conversions and revenue — on autopilot."
+                                children: "Pragati AI is a complete WhatsApp marketing & customer communication platform with AI, automation and powerful campaign tools to help you generate more leads, conversions and revenue — on autopilot."
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 540,
+                                lineNumber: 486,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2257,7 +2187,7 @@ const HomePage = ()=>{
                                                 className: "pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 552,
+                                                lineNumber: 498,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2265,7 +2195,7 @@ const HomePage = ()=>{
                                                 children: "Start Free Trial"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 553,
+                                                lineNumber: 499,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2274,48 +2204,49 @@ const HomePage = ()=>{
                                                     className: "h-3.5 w-3.5"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 555,
+                                                    lineNumber: 501,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 554,
+                                                lineNumber: 500,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 548,
+                                        lineNumber: 494,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0)),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/contact",
-                                        className: "inline-flex items-center gap-2.5 rounded-full border border-[#CBD5E1] bg-white/90 px-6 py-2.5 text-sm font-semibold text-[#0B1226] shadow-sm transition-all hover:bg-white hover:border-[#94A3B8]",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        type: "button",
+                                        onClick: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$BookDemoModal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["openDemoModal"],
+                                        className: "inline-flex items-center gap-2.5 rounded-full border border-[#CBD5E1] bg-white/90 px-6 py-2.5 text-sm font-semibold text-[#0B1226] shadow-sm transition-all hover:bg-white hover:border-[#94A3B8] cursor-pointer",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "Book a Demo"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 563,
+                                                lineNumber: 510,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Calendar$3e$__["Calendar"], {
                                                 className: "h-4 w-4 text-[#475569]"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 564,
+                                                lineNumber: 511,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 559,
+                                        lineNumber: 505,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 547,
+                                lineNumber: 493,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2324,7 +2255,7 @@ const HomePage = ()=>{
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "flex flex-wrap items-center justify-center gap-2 sm:gap-3",
                                         children: [
-                                            '1. Campaign Sent (Maitri AI)',
+                                            '1. Campaign Sent (Pragati AI)',
                                             '2. Customer Views Product',
                                             '3. AI Agent Replies',
                                             '4. Added to Cart',
@@ -2341,7 +2272,7 @@ const HomePage = ()=>{
                                                         children: label
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 593,
+                                                        lineNumber: 539,
                                                         columnNumber: 21
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2350,24 +2281,24 @@ const HomePage = ()=>{
                                                             className: `block h-full ${isActive ? 'bg-white animate-step-fill' : isDone ? 'w-full bg-[#16A34A]' : 'w-0'}`
                                                         }, `${idx}-${phoneStep}`, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 595,
+                                                            lineNumber: 541,
                                                             columnNumber: 23
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 594,
+                                                        lineNumber: 540,
                                                         columnNumber: 21
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, label, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 581,
+                                                lineNumber: 528,
                                                 columnNumber: 19
                                             }, ("TURBOPACK compile-time value", void 0));
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 570,
+                                        lineNumber: 517,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2377,26 +2308,26 @@ const HomePage = ()=>{
                                                 className: "h-6 w-0.5 bg-gradient-to-b from-[#25D366] to-[#16A34A] animate-pulse"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 607,
+                                                lineNumber: 552,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "h-2 w-2 rounded-full bg-[#16A34A] animate-ping"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 608,
+                                                lineNumber: 553,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 606,
+                                        lineNumber: 551,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 569,
+                                lineNumber: 516,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2416,7 +2347,7 @@ const HomePage = ()=>{
                                                 className: "animate-dash-flow"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 615,
+                                                lineNumber: 560,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -2428,12 +2359,12 @@ const HomePage = ()=>{
                                                     path: "M270 110 C 350 110, 360 175, 415 185"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 616,
+                                                    lineNumber: 561,
                                                     columnNumber: 44
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 616,
+                                                lineNumber: 561,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -2444,7 +2375,7 @@ const HomePage = ()=>{
                                                 className: "animate-dash-flow"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 617,
+                                                lineNumber: 562,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -2457,12 +2388,12 @@ const HomePage = ()=>{
                                                     path: "M265 290 C 340 290, 360 245, 415 235"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 618,
+                                                    lineNumber: 563,
                                                     columnNumber: 44
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 618,
+                                                lineNumber: 563,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -2473,7 +2404,7 @@ const HomePage = ()=>{
                                                 className: "animate-dash-flow"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 619,
+                                                lineNumber: 564,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -2486,12 +2417,12 @@ const HomePage = ()=>{
                                                     path: "M585 185 C 640 175, 650 115, 730 115"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 620,
+                                                    lineNumber: 565,
                                                     columnNumber: 44
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 620,
+                                                lineNumber: 565,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -2502,7 +2433,7 @@ const HomePage = ()=>{
                                                 className: "animate-dash-flow"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 621,
+                                                lineNumber: 566,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -2515,18 +2446,18 @@ const HomePage = ()=>{
                                                     path: "M585 235 C 640 245, 650 295, 730 295"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 622,
+                                                    lineNumber: 567,
                                                     columnNumber: 44
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 622,
+                                                lineNumber: 567,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 614,
+                                        lineNumber: 559,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2547,25 +2478,25 @@ const HomePage = ()=>{
                                                                             className: "h-3.5 w-3.5"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 630,
+                                                                            lineNumber: 575,
                                                                             columnNumber: 119
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 630,
+                                                                        lineNumber: 575,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                         children: "Bulk Campaigns"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 631,
+                                                                        lineNumber: 576,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 629,
+                                                                lineNumber: 574,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2578,7 +2509,7 @@ const HomePage = ()=>{
                                                                                 children: liveStats.messages.toLocaleString()
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 635,
+                                                                                lineNumber: 580,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2589,7 +2520,7 @@ const HomePage = ()=>{
                                                                                         children: "Messages Sent"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 637,
+                                                                                        lineNumber: 582,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2597,19 +2528,19 @@ const HomePage = ()=>{
                                                                                         children: "↑ +45%"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 638,
+                                                                                        lineNumber: 583,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 636,
+                                                                                lineNumber: 581,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 634,
+                                                                        lineNumber: 579,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -2629,12 +2560,12 @@ const HomePage = ()=>{
                                                                                     values: "M2 34C10 34 14 24 22 24C30 24 34 28 42 18C48 11 54 6 62 4;M2 30C10 26 14 32 22 20C30 14 34 24 42 14C48 8 54 12 62 6;M2 34C10 34 14 24 22 24C30 24 34 28 42 18C48 11 54 6 62 4"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 643,
+                                                                                    lineNumber: 588,
                                                                                     columnNumber: 25
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 642,
+                                                                                lineNumber: 587,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -2649,30 +2580,30 @@ const HomePage = ()=>{
                                                                                     values: "4;6;4"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 645,
+                                                                                    lineNumber: 590,
                                                                                     columnNumber: 67
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 645,
+                                                                                lineNumber: 590,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 641,
+                                                                        lineNumber: 586,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 633,
+                                                                lineNumber: 578,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 628,
+                                                        lineNumber: 573,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2690,25 +2621,25 @@ const HomePage = ()=>{
                                                                                     className: "h-3.5 w-3.5"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 653,
+                                                                                    lineNumber: 598,
                                                                                     columnNumber: 121
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 653,
+                                                                                lineNumber: 598,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                 children: "AI Agent"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 654,
+                                                                                lineNumber: 599,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 652,
+                                                                        lineNumber: 597,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2721,33 +2652,33 @@ const HomePage = ()=>{
                                                                                         className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#16A34A] opacity-75"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 657,
+                                                                                        lineNumber: 602,
                                                                                         columnNumber: 67
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                         className: "relative inline-flex rounded-full h-1.5 w-1.5 bg-[#16A34A]"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 657,
+                                                                                        lineNumber: 602,
                                                                                         columnNumber: 172
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 657,
+                                                                                lineNumber: 602,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             "Active"
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 656,
+                                                                        lineNumber: 601,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 651,
+                                                                lineNumber: 596,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2758,7 +2689,7 @@ const HomePage = ()=>{
                                                                         children: "WhatsApp AI replying"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 662,
+                                                                        lineNumber: 607,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2768,51 +2699,45 @@ const HomePage = ()=>{
                                                                                 className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 664,
+                                                                                lineNumber: 609,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                style: {
-                                                                                    animationDelay: '0.15s'
-                                                                                }
+                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 665,
+                                                                                lineNumber: 610,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                style: {
-                                                                                    animationDelay: '0.3s'
-                                                                                }
+                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 666,
+                                                                                lineNumber: 611,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 663,
+                                                                        lineNumber: 608,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 661,
+                                                                lineNumber: 606,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 650,
+                                                        lineNumber: 595,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 627,
+                                                lineNumber: 572,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2820,13 +2745,10 @@ const HomePage = ()=>{
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         "aria-hidden": "true",
-                                                        className: "pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[330px] w-[330px] rounded-full border border-[#16A34A]/20 animate-ping",
-                                                        style: {
-                                                            animationDuration: '3.5s'
-                                                        }
+                                                        className: "pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[330px] w-[330px] rounded-full border border-[#16A34A]/20 animate-ping anim-duration-3500"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 674,
+                                                        lineNumber: 619,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2834,67 +2756,60 @@ const HomePage = ()=>{
                                                         className: "pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[390px] w-[390px] rounded-full border border-[#25D366]/15 animate-pulse"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 675,
+                                                        lineNumber: 620,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "hidden lg:flex items-center gap-1.5 absolute -left-24 top-6 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#15803D] shadow-lg animate-bounce",
-                                                        style: {
-                                                            animationDuration: '3.2s'
-                                                        },
+                                                        className: "hidden lg:flex items-center gap-1.5 absolute -left-24 top-6 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#15803D] shadow-lg animate-bounce anim-duration-3200",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 className: "h-2 w-2 rounded-full bg-[#25D366]"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 677,
+                                                                lineNumber: 622,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "✓✓ Auto-Reply Sent"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 677,
+                                                                lineNumber: 622,
                                                                 columnNumber: 73
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 676,
+                                                        lineNumber: 621,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "hidden lg:flex items-center gap-1.5 absolute -right-24 bottom-12 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#16A34A] shadow-lg animate-bounce",
-                                                        style: {
-                                                            animationDuration: '3.8s',
-                                                            animationDelay: '0.8s'
-                                                        },
+                                                        className: "hidden lg:flex items-center gap-1.5 absolute -right-24 bottom-12 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#16A34A] shadow-lg animate-bounce anim-duration-3800 anim-delay-800",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__["Sparkles"], {
                                                                 className: "h-3 w-3 text-[#F59E0B]"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 680,
+                                                                lineNumber: 625,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Workflow Triggered"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 680,
+                                                                lineNumber: 625,
                                                                 columnNumber: 66
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 679,
+                                                        lineNumber: 624,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__["Sparkles"], {
                                                         className: "hidden lg:block absolute -right-4 top-6 h-6 w-6 text-[#16A34A] fill-[#16A34A] animate-pulse"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 682,
+                                                        lineNumber: 627,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2907,14 +2822,14 @@ const HomePage = ()=>{
                                                                         children: "9:41"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 686,
+                                                                        lineNumber: 631,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "h-4 w-20 rounded-full bg-[#0F172A]"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 687,
+                                                                        lineNumber: 632,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2924,26 +2839,26 @@ const HomePage = ()=>{
                                                                                 className: "inline-block h-2 w-2.5 rounded-xs bg-[#0F172A]"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 688,
+                                                                                lineNumber: 633,
                                                                                 columnNumber: 62
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                 className: "inline-block h-2 w-3.5 rounded-xs border border-[#0F172A] bg-[#0F172A]"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 688,
+                                                                                lineNumber: 633,
                                                                                 columnNumber: 129
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 688,
+                                                                        lineNumber: 633,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 685,
+                                                                lineNumber: 630,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2960,23 +2875,23 @@ const HomePage = ()=>{
                                                                                         children: "←"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 694,
+                                                                                        lineNumber: 639,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                                         className: "flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#E2E8F0] bg-white p-0.5 shadow-2xs",
                                                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                            src: "/images/maitri-logo.png",
-                                                                                            alt: "Maitri Store",
+                                                                                            src: "/images/Pragati-logo.png",
+                                                                                            alt: "Pragati Store",
                                                                                             className: "h-full w-full object-contain"
                                                                                         }, void 0, false, {
                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                            lineNumber: 696,
+                                                                                            lineNumber: 641,
                                                                                             columnNumber: 27
                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 695,
+                                                                                        lineNumber: 640,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2985,23 +2900,23 @@ const HomePage = ()=>{
                                                                                                 className: "flex items-center gap-1 text-[11px] font-bold leading-none",
                                                                                                 children: [
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                        children: "Maitri Store"
+                                                                                                        children: "Pragati Store"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 700,
+                                                                                                        lineNumber: 645,
                                                                                                         columnNumber: 29
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckCircle2$3e$__["CheckCircle2"], {
                                                                                                         className: "h-3 w-3 text-[#1D9BF0] fill-[#1D9BF0] stroke-white"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 701,
+                                                                                                        lineNumber: 646,
                                                                                                         columnNumber: 29
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 ]
                                                                                             }, void 0, true, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 699,
+                                                                                                lineNumber: 644,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3009,19 +2924,19 @@ const HomePage = ()=>{
                                                                                                 children: "Business Account"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 703,
+                                                                                                lineNumber: 648,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 698,
+                                                                                        lineNumber: 643,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 693,
+                                                                                lineNumber: 638,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3029,13 +2944,13 @@ const HomePage = ()=>{
                                                                                 children: "⋮"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 706,
+                                                                                lineNumber: 651,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 692,
+                                                                        lineNumber: 637,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3047,7 +2962,7 @@ const HomePage = ()=>{
                                                                                 children: "Today"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 710,
+                                                                                lineNumber: 655,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3055,42 +2970,42 @@ const HomePage = ()=>{
                                                                                 children: "This business uses a secure service from Meta to manage this chat. Tap to learn more."
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 711,
+                                                                                lineNumber: 656,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                                 className: "mx-auto w-full rounded-2xl bg-white p-3 text-center shadow-2xs shrink-0",
                                                                                 children: [
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                        src: "/images/maitri-logo.png",
-                                                                                        alt: "Maitri Store",
+                                                                                        src: "/images/Pragati-logo.png",
+                                                                                        alt: "Pragati Store",
                                                                                         className: "mx-auto h-6 w-auto object-contain"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 715,
+                                                                                        lineNumber: 660,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                                         className: "mt-1.5 flex items-center justify-center gap-1 text-[11px] font-bold text-[#0B1226]",
                                                                                         children: [
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                children: "Maitri Store"
+                                                                                                children: "Pragati Store"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 717,
+                                                                                                lineNumber: 662,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckCircle2$3e$__["CheckCircle2"], {
                                                                                                 className: "h-3 w-3 text-[#1D9BF0] fill-[#1D9BF0] stroke-white"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 718,
+                                                                                                lineNumber: 663,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 716,
+                                                                                        lineNumber: 661,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3098,7 +3013,7 @@ const HomePage = ()=>{
                                                                                         children: "Business account"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 720,
+                                                                                        lineNumber: 665,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3106,13 +3021,13 @@ const HomePage = ()=>{
                                                                                         children: "Manage messages"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 721,
+                                                                                        lineNumber: 666,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 714,
+                                                                                lineNumber: 659,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3126,12 +3041,12 @@ const HomePage = ()=>{
                                                                                             className: "h-full w-full object-cover"
                                                                                         }, void 0, false, {
                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                            lineNumber: 726,
+                                                                                            lineNumber: 671,
                                                                                             columnNumber: 27
                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 725,
+                                                                                        lineNumber: 670,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3142,7 +3057,7 @@ const HomePage = ()=>{
                                                                                                 children: "Hi Piyush! 👋"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 729,
+                                                                                                lineNumber: 674,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3150,7 +3065,7 @@ const HomePage = ()=>{
                                                                                                 children: "Our Christmas Sale is live! Tap below to shop directly on WhatsApp."
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 730,
+                                                                                                lineNumber: 675,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3158,13 +3073,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:42 AM"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 731,
+                                                                                                lineNumber: 676,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 728,
+                                                                                        lineNumber: 673,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3175,7 +3090,7 @@ const HomePage = ()=>{
                                                                                                 children: "Shop Now"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 734,
+                                                                                                lineNumber: 679,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3187,25 +3102,25 @@ const HomePage = ()=>{
                                                                                                         children: "👆"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 736,
+                                                                                                        lineNumber: 681,
                                                                                                         columnNumber: 63
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 ]
                                                                                             }, void 0, true, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 735,
+                                                                                                lineNumber: 680,
                                                                                                 columnNumber: 27
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 733,
+                                                                                        lineNumber: 678,
                                                                                         columnNumber: 25
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 724,
+                                                                                lineNumber: 669,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             phoneStep >= 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3220,13 +3135,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:42 AM ✓✓"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 744,
+                                                                                                lineNumber: 689,
                                                                                                 columnNumber: 43
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 743,
+                                                                                        lineNumber: 688,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3243,12 +3158,12 @@ const HomePage = ()=>{
                                                                                                             className: "h-full w-full object-cover"
                                                                                                         }, void 0, false, {
                                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                            lineNumber: 748,
+                                                                                                            lineNumber: 693,
                                                                                                             columnNumber: 93
                                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 748,
+                                                                                                        lineNumber: 693,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3256,7 +3171,7 @@ const HomePage = ()=>{
                                                                                                         children: "Knit Polo"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 749,
+                                                                                                        lineNumber: 694,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3264,7 +3179,7 @@ const HomePage = ()=>{
                                                                                                         children: "₹2,999"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 750,
+                                                                                                        lineNumber: 695,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3275,13 +3190,13 @@ const HomePage = ()=>{
                                                                                                         ]
                                                                                                     }, void 0, true, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 751,
+                                                                                                        lineNumber: 696,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 ]
                                                                                             }, void 0, true, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 747,
+                                                                                                lineNumber: 692,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3295,12 +3210,12 @@ const HomePage = ()=>{
                                                                                                             className: "h-full w-full object-cover"
                                                                                                         }, void 0, false, {
                                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                            lineNumber: 754,
+                                                                                                            lineNumber: 699,
                                                                                                             columnNumber: 93
                                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 754,
+                                                                                                        lineNumber: 699,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3308,7 +3223,7 @@ const HomePage = ()=>{
                                                                                                         children: "Yellow Tee"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 755,
+                                                                                                        lineNumber: 700,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3316,7 +3231,7 @@ const HomePage = ()=>{
                                                                                                         children: "₹1,299"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 756,
+                                                                                                        lineNumber: 701,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3324,13 +3239,13 @@ const HomePage = ()=>{
                                                                                                         children: "View"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 757,
+                                                                                                        lineNumber: 702,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 ]
                                                                                             }, void 0, true, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 753,
+                                                                                                lineNumber: 698,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3344,12 +3259,12 @@ const HomePage = ()=>{
                                                                                                             className: "h-full w-full object-contain p-0.5"
                                                                                                         }, void 0, false, {
                                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                            lineNumber: 760,
+                                                                                                            lineNumber: 705,
                                                                                                             columnNumber: 93
                                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 760,
+                                                                                                        lineNumber: 705,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3357,7 +3272,7 @@ const HomePage = ()=>{
                                                                                                         children: "Headphones"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 761,
+                                                                                                        lineNumber: 706,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3365,7 +3280,7 @@ const HomePage = ()=>{
                                                                                                         children: "₹4,999"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 762,
+                                                                                                        lineNumber: 707,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3373,25 +3288,25 @@ const HomePage = ()=>{
                                                                                                         children: "View"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 763,
+                                                                                                        lineNumber: 708,
                                                                                                         columnNumber: 31
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 ]
                                                                                             }, void 0, true, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 759,
+                                                                                                lineNumber: 704,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 746,
+                                                                                        lineNumber: 691,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 742,
+                                                                                lineNumber: 687,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             phoneStep >= 2 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3405,7 +3320,7 @@ const HomePage = ()=>{
                                                                                                 children: "Is Size L in stock & delivery time?"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 772,
+                                                                                                lineNumber: 717,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3413,13 +3328,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:43 AM ✓✓"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 773,
+                                                                                                lineNumber: 718,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 771,
+                                                                                        lineNumber: 716,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     aiSubStep === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3429,33 +3344,27 @@ const HomePage = ()=>{
                                                                                                 className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 777,
+                                                                                                lineNumber: 722,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                                style: {
-                                                                                                    animationDelay: '0.15s'
-                                                                                                }
+                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 778,
+                                                                                                lineNumber: 723,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                                style: {
-                                                                                                    animationDelay: '0.3s'
-                                                                                                }
+                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 779,
+                                                                                                lineNumber: 724,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 776,
+                                                                                        lineNumber: 721,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     aiSubStep >= 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3463,10 +3372,10 @@ const HomePage = ()=>{
                                                                                         children: [
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                                                 className: "text-[8px] font-bold text-[#16A34A]",
-                                                                                                children: "🤖 Maitri AI Agent"
+                                                                                                children: "🤖 Pragati AI Agent"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 784,
+                                                                                                lineNumber: 729,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3474,7 +3383,7 @@ const HomePage = ()=>{
                                                                                                 children: "Yes! Size L is in stock. Free express delivery in 2 days!"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 785,
+                                                                                                lineNumber: 730,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3482,13 +3391,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:43 AM"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 786,
+                                                                                                lineNumber: 731,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 783,
+                                                                                        lineNumber: 728,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     aiSubStep >= 2 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3499,7 +3408,7 @@ const HomePage = ()=>{
                                                                                                 children: "Any return policy if size doesn't fit?"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 791,
+                                                                                                lineNumber: 736,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3507,13 +3416,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:43 AM ✓✓"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 792,
+                                                                                                lineNumber: 737,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 790,
+                                                                                        lineNumber: 735,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     aiSubStep === 2 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3523,33 +3432,27 @@ const HomePage = ()=>{
                                                                                                 className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 797,
+                                                                                                lineNumber: 742,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                                style: {
-                                                                                                    animationDelay: '0.15s'
-                                                                                                }
+                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 798,
+                                                                                                lineNumber: 743,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce",
-                                                                                                style: {
-                                                                                                    animationDelay: '0.3s'
-                                                                                                }
+                                                                                                className: "h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 799,
+                                                                                                lineNumber: 744,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 796,
+                                                                                        lineNumber: 741,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     aiSubStep >= 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3557,10 +3460,10 @@ const HomePage = ()=>{
                                                                                         children: [
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                                                 className: "text-[8px] font-bold text-[#16A34A]",
-                                                                                                children: "🤖 Maitri AI Agent"
+                                                                                                children: "🤖 Pragati AI Agent"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 804,
+                                                                                                lineNumber: 749,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3568,7 +3471,7 @@ const HomePage = ()=>{
                                                                                                 children: "7-day easy exchange & free return pickup included!"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 805,
+                                                                                                lineNumber: 750,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3576,19 +3479,19 @@ const HomePage = ()=>{
                                                                                                 children: "11:43 AM"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 806,
+                                                                                                lineNumber: 751,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 803,
+                                                                                        lineNumber: 748,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 770,
+                                                                                lineNumber: 715,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             phoneStep >= 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3602,7 +3505,7 @@ const HomePage = ()=>{
                                                                                                 children: "Great! Add Size L to my cart 🛒"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 815,
+                                                                                                lineNumber: 760,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3610,13 +3513,13 @@ const HomePage = ()=>{
                                                                                                 children: "11:44 AM ✓✓"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 816,
+                                                                                                lineNumber: 761,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 814,
+                                                                                        lineNumber: 759,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3632,12 +3535,12 @@ const HomePage = ()=>{
                                                                                                         className: "h-full w-full object-cover"
                                                                                                     }, void 0, false, {
                                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                        lineNumber: 820,
+                                                                                                        lineNumber: 765,
                                                                                                         columnNumber: 105
                                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                                 }, void 0, false, {
                                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                    lineNumber: 820,
+                                                                                                    lineNumber: 765,
                                                                                                     columnNumber: 31
                                                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3648,7 +3551,7 @@ const HomePage = ()=>{
                                                                                                             children: "🛒 Added to Cart (1)"
                                                                                                         }, void 0, false, {
                                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                            lineNumber: 822,
+                                                                                                            lineNumber: 767,
                                                                                                             columnNumber: 33
                                                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3656,13 +3559,13 @@ const HomePage = ()=>{
                                                                                                             children: "Knit Polo (L) • ₹2,999"
                                                                                                         }, void 0, false, {
                                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                            lineNumber: 823,
+                                                                                                            lineNumber: 768,
                                                                                                             columnNumber: 33
                                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                                     ]
                                                                                                 }, void 0, true, {
                                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                    lineNumber: 821,
+                                                                                                    lineNumber: 766,
                                                                                                     columnNumber: 31
                                                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3673,30 +3576,30 @@ const HomePage = ()=>{
                                                                                                     ]
                                                                                                 }, void 0, true, {
                                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                    lineNumber: 825,
+                                                                                                    lineNumber: 770,
                                                                                                     columnNumber: 31
                                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                                             ]
                                                                                         }, void 0, true, {
                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                            lineNumber: 819,
+                                                                                            lineNumber: 764,
                                                                                             columnNumber: 29
                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 818,
+                                                                                        lineNumber: 763,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 813,
+                                                                                lineNumber: 758,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 709,
+                                                                        lineNumber: 654,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     phoneStep >= 4 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3706,34 +3609,28 @@ const HomePage = ()=>{
                                                                                 className: "absolute left-6 top-16 h-2 w-2 rounded-full bg-[#25D366] animate-ping"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 834,
+                                                                                lineNumber: 779,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                 className: "absolute right-8 top-20 h-2 w-2 rounded-full bg-[#16A34A] animate-bounce"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 835,
+                                                                                lineNumber: 780,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "absolute left-10 bottom-16 h-2 w-2 rounded-full bg-[#F59E0B] animate-bounce",
-                                                                                style: {
-                                                                                    animationDelay: '0.3s'
-                                                                                }
+                                                                                className: "absolute left-10 bottom-16 h-2 w-2 rounded-full bg-[#F59E0B] animate-bounce anim-delay-300"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 836,
+                                                                                lineNumber: 781,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "absolute right-7 bottom-14 h-2 w-2 rounded-full bg-[#25D366] animate-ping",
-                                                                                style: {
-                                                                                    animationDelay: '0.5s'
-                                                                                }
+                                                                                className: "absolute right-7 bottom-14 h-2 w-2 rounded-full bg-[#25D366] animate-ping anim-delay-500"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 837,
+                                                                                lineNumber: 782,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3743,14 +3640,14 @@ const HomePage = ()=>{
                                                                                         className: "absolute h-20 w-20 rounded-full bg-[#25D366]/20 animate-ping"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 839,
+                                                                                        lineNumber: 784,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                         className: "absolute h-16 w-16 rounded-full bg-[#25D366]/15 animate-pulse"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 840,
+                                                                                        lineNumber: 785,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3759,18 +3656,18 @@ const HomePage = ()=>{
                                                                                             className: "h-6 w-6 stroke-[3]"
                                                                                         }, void 0, false, {
                                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                            lineNumber: 841,
+                                                                                            lineNumber: 786,
                                                                                             columnNumber: 163
                                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 841,
+                                                                                        lineNumber: 786,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 838,
+                                                                                lineNumber: 783,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3778,7 +3675,7 @@ const HomePage = ()=>{
                                                                                 children: "Payment Successful!"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 843,
+                                                                                lineNumber: 788,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3790,14 +3687,14 @@ const HomePage = ()=>{
                                                                                         children: "#MT7842"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 844,
+                                                                                        lineNumber: 789,
                                                                                         columnNumber: 81
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     " confirmed"
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 844,
+                                                                                lineNumber: 789,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3809,7 +3706,7 @@ const HomePage = ()=>{
                                                                                         className: "h-9 w-9 rounded-lg object-cover shrink-0"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 846,
+                                                                                        lineNumber: 791,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3820,7 +3717,7 @@ const HomePage = ()=>{
                                                                                                 children: "Knit Polo (Size L)"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 848,
+                                                                                                lineNumber: 793,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3828,25 +3725,25 @@ const HomePage = ()=>{
                                                                                                 children: "₹2,999 • Paid"
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 849,
+                                                                                                lineNumber: 794,
                                                                                                 columnNumber: 29
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 847,
+                                                                                        lineNumber: 792,
                                                                                         columnNumber: 27
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 845,
+                                                                                lineNumber: 790,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 833,
+                                                                        lineNumber: 778,
                                                                         columnNumber: 23
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3857,7 +3754,7 @@ const HomePage = ()=>{
                                                                                 children: "Message"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 856,
+                                                                                lineNumber: 801,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3866,36 +3763,36 @@ const HomePage = ()=>{
                                                                                     className: "h-3.5 w-3.5"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 857,
+                                                                                    lineNumber: 802,
                                                                                     columnNumber: 128
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 857,
+                                                                                lineNumber: 802,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 855,
+                                                                        lineNumber: 800,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 691,
+                                                                lineNumber: 636,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 684,
+                                                        lineNumber: 629,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 673,
+                                                lineNumber: 618,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3913,25 +3810,25 @@ const HomePage = ()=>{
                                                                             className: "h-3.5 w-3.5"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 867,
+                                                                            lineNumber: 812,
                                                                             columnNumber: 119
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 867,
+                                                                        lineNumber: 812,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                         children: "Lead to Conversion"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 868,
+                                                                        lineNumber: 813,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 866,
+                                                                lineNumber: 811,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3947,7 +3844,7 @@ const HomePage = ()=>{
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 872,
+                                                                                lineNumber: 817,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3955,13 +3852,13 @@ const HomePage = ()=>{
                                                                                 children: "Higher Conversions"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 873,
+                                                                                lineNumber: 818,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 871,
+                                                                        lineNumber: 816,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3971,27 +3868,21 @@ const HomePage = ()=>{
                                                                                 className: "w-1.5 rounded-t bg-[#86EFAC] h-3 animate-pulse"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 876,
+                                                                                lineNumber: 821,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "w-1.5 rounded-t bg-[#4ADE80] h-5 animate-pulse",
-                                                                                style: {
-                                                                                    animationDelay: '0.2s'
-                                                                                }
+                                                                                className: "w-1.5 rounded-t bg-[#4ADE80] h-5 animate-pulse anim-delay-200"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 877,
+                                                                                lineNumber: 822,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "w-1.5 rounded-t bg-[#16A34A] h-7 animate-pulse",
-                                                                                style: {
-                                                                                    animationDelay: '0.4s'
-                                                                                }
+                                                                                className: "w-1.5 rounded-t bg-[#16A34A] h-7 animate-pulse anim-delay-400"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 878,
+                                                                                lineNumber: 823,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3999,25 +3890,25 @@ const HomePage = ()=>{
                                                                                 children: "↑ +62%"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 879,
+                                                                                lineNumber: 824,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 875,
+                                                                        lineNumber: 820,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 870,
+                                                                lineNumber: 815,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 865,
+                                                        lineNumber: 810,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4032,25 +3923,25 @@ const HomePage = ()=>{
                                                                             className: "h-3.5 w-3.5"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 886,
+                                                                            lineNumber: 831,
                                                                             columnNumber: 119
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 886,
+                                                                        lineNumber: 831,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                         children: "Automated Follow-ups"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 887,
+                                                                        lineNumber: 832,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 885,
+                                                                lineNumber: 830,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4063,7 +3954,7 @@ const HomePage = ()=>{
                                                                                 children: liveStats.followups.toLocaleString()
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 891,
+                                                                                lineNumber: 836,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4071,13 +3962,13 @@ const HomePage = ()=>{
                                                                                 children: "Follow-ups Sent"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 892,
+                                                                                lineNumber: 837,
                                                                                 columnNumber: 23
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 890,
+                                                                        lineNumber: 835,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4085,49 +3976,49 @@ const HomePage = ()=>{
                                                                         children: "↑ +37%"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 894,
+                                                                        lineNumber: 839,
                                                                         columnNumber: 21
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 889,
+                                                                lineNumber: 834,
                                                                 columnNumber: 19
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 884,
+                                                        lineNumber: 829,
                                                         columnNumber: 17
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 864,
+                                                lineNumber: 809,
                                                 columnNumber: 15
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 625,
+                                        lineNumber: 570,
                                         columnNumber: 13
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 613,
+                                lineNumber: 558,
                                 columnNumber: 11
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 522,
+                        lineNumber: 468,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 455,
+                lineNumber: 456,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -4140,12 +4031,12 @@ const HomePage = ()=>{
                             children: "Trusted by 1,000+ Fast-Growing Brands"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 906,
+                            lineNumber: 851,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 905,
+                        lineNumber: 850,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4177,7 +4068,7 @@ const HomePage = ()=>{
                                             children: brand[0]
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 917,
+                                            lineNumber: 862,
                                             columnNumber: 17
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4185,29 +4076,29 @@ const HomePage = ()=>{
                                             children: brand
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 918,
+                                            lineNumber: 863,
                                             columnNumber: 17
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, `${brand}-${idx}`, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 916,
+                                    lineNumber: 861,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)))
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 911,
+                            lineNumber: 856,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 910,
+                        lineNumber: 855,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 904,
+                lineNumber: 849,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -4219,15 +4110,15 @@ const HomePage = ()=>{
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SectionHeader"], {
                                 eyebrow: "One Unified Platform",
                                 title: "One Platform. Complete WhatsApp Marketing & Automation.",
-                                description: "Explore how Maitri AI brings together broadcasts, AI chatbots, follow-up workflows, and analytics."
+                                description: "Explore how Pragati AI brings together broadcasts, AI chatbots, follow-up workflows, and analytics."
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 929,
+                                lineNumber: 874,
                                 columnNumber: 13
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 928,
+                            lineNumber: 873,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4235,213 +4126,113 @@ const HomePage = ()=>{
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "relative lg:col-span-4 lg:sticky lg:top-[18vh] rounded-3xl border border-[#DCE6F7] bg-gradient-to-b from-white to-[#F8FAFF] p-3.5 shadow-[0_20px_50px_-15px_rgba(15,23,42,0.1)] space-y-1.5",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                                            "aria-hidden": "true",
-                                            className: "pointer-events-none hidden lg:block absolute -right-10 top-1/2 -translate-y-1/2 h-40 w-10",
-                                            viewBox: "0 0 40 160",
-                                            fill: "none",
+                                    children: featureTabs.map((tab, idx)=>{
+                                        const Icon = tab.icon;
+                                        const isActive = activeFeature === tab.key;
+                                        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "button",
+                                            onClick: ()=>{
+                                                setActiveFeature(tab.key);
+                                                featureRefs.current[tab.key]?.scrollIntoView({
+                                                    behavior: 'smooth',
+                                                    block: 'center'
+                                                });
+                                            },
+                                            className: `group relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-3.5 py-3 text-left text-sm transition-colors duration-200 cursor-pointer border ${isActive ? 'bg-[#F0FDF4] border-[#BBF7D0] text-[#0B1226] shadow-xs' : 'bg-transparent border-transparent text-[#475569] hover:bg-white hover:border-[#E2E8F0]'}`,
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                    d: "M0 80 C 18 80, 18 30, 40 30",
-                                                    stroke: "#16A34A",
-                                                    strokeOpacity: "0.35",
-                                                    strokeWidth: "2",
-                                                    className: "animate-dash-flow"
+                                                isActive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    "aria-hidden": "true",
+                                                    className: "absolute left-0 top-1/2 -translate-y-1/2 h-7 w-1 rounded-r-full bg-[#16A34A]"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 947,
-                                                    columnNumber: 17
+                                                    lineNumber: 905,
+                                                    columnNumber: 23
                                                 }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
-                                                    r: "3",
-                                                    fill: "#25D366",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("animateMotion", {
-                                                        dur: "1.8s",
-                                                        repeatCount: "indefinite",
-                                                        path: "M0 80 C 18 80, 18 30, 40 30"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 948,
-                                                        columnNumber: 46
-                                                    }, ("TURBOPACK compile-time value", void 0))
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 948,
-                                                    columnNumber: 17
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                    d: "M0 80 H40",
-                                                    stroke: "#25D366",
-                                                    strokeOpacity: "0.45",
-                                                    strokeWidth: "2",
-                                                    className: "animate-dash-flow"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 949,
-                                                    columnNumber: 17
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
-                                                    r: "3.5",
-                                                    fill: "#25D366",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("animateMotion", {
-                                                        dur: "1.4s",
-                                                        repeatCount: "indefinite",
-                                                        begin: "0.3s",
-                                                        path: "M0 80 H40"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 950,
-                                                        columnNumber: 48
-                                                    }, ("TURBOPACK compile-time value", void 0))
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 950,
-                                                    columnNumber: 17
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                    d: "M0 80 C 18 80, 18 130, 40 130",
-                                                    stroke: "#16A34A",
-                                                    strokeOpacity: "0.35",
-                                                    strokeWidth: "2",
-                                                    className: "animate-dash-flow"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 951,
-                                                    columnNumber: 17
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
-                                                    r: "3",
-                                                    fill: "#16A34A",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("animateMotion", {
-                                                        dur: "2s",
-                                                        repeatCount: "indefinite",
-                                                        begin: "0.6s",
-                                                        path: "M0 80 C 18 80, 18 130, 40 130"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 952,
-                                                        columnNumber: 46
-                                                    }, ("TURBOPACK compile-time value", void 0))
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 952,
-                                                    columnNumber: 17
-                                                }, ("TURBOPACK compile-time value", void 0))
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 941,
-                                            columnNumber: 15
-                                        }, ("TURBOPACK compile-time value", void 0)),
-                                        featureTabs.map((tab, idx)=>{
-                                            const Icon = tab.icon;
-                                            const isActive = activeFeature === tab.key;
-                                            return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                                type: "button",
-                                                onClick: ()=>{
-                                                    setActiveFeature(tab.key);
-                                                    featureRefs.current[tab.key]?.scrollIntoView({
-                                                        behavior: 'smooth',
-                                                        block: 'center'
-                                                    });
-                                                },
-                                                className: `group relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-3.5 py-3 text-left text-sm transition-colors duration-200 cursor-pointer border ${isActive ? 'bg-[#F0FDF4] border-[#BBF7D0] text-[#0B1226] shadow-xs' : 'bg-transparent border-transparent text-[#475569] hover:bg-white hover:border-[#E2E8F0]'}`,
-                                                children: [
-                                                    isActive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        "aria-hidden": "true",
-                                                        className: "absolute left-0 top-1/2 -translate-y-1/2 h-7 w-1 rounded-r-full bg-[#16A34A]"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 975,
-                                                        columnNumber: 23
-                                                    }, ("TURBOPACK compile-time value", void 0)),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "flex items-center gap-3 min-w-0",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: `flex h-9 w-9 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 ${isActive ? 'bg-[#16A34A] text-white shadow-xs' : 'bg-[#F1F5F9] text-[#64748B] group-hover:bg-[#F0FDF4] group-hover:text-[#16A34A]'}`,
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
-                                                                    className: "h-4 w-4"
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 988,
-                                                                    columnNumber: 25
-                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "flex items-center gap-3 min-w-0",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: `flex h-9 w-9 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 ${isActive ? 'bg-[#16A34A] text-white shadow-xs' : 'bg-[#F1F5F9] text-[#64748B] group-hover:bg-[#F0FDF4] group-hover:text-[#16A34A]'}`,
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
+                                                                className: "h-4 w-4"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 981,
-                                                                columnNumber: 23
-                                                            }, ("TURBOPACK compile-time value", void 0)),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "min-w-0",
-                                                                children: [
-                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: "flex items-center gap-2",
-                                                                        children: [
-                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: `text-[10px] font-bold tracking-wider ${isActive ? 'text-[#16A34A]' : 'text-[#94A3B8]'}`,
-                                                                                children: [
-                                                                                    "0",
-                                                                                    idx + 1
-                                                                                ]
-                                                                            }, void 0, true, {
-                                                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 992,
-                                                                                columnNumber: 27
-                                                                            }, ("TURBOPACK compile-time value", void 0)),
-                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: "font-display font-bold truncate",
-                                                                                children: tab.label
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 995,
-                                                                                columnNumber: 27
-                                                                            }, ("TURBOPACK compile-time value", void 0))
-                                                                        ]
-                                                                    }, void 0, true, {
-                                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 991,
-                                                                        columnNumber: 25
-                                                                    }, ("TURBOPACK compile-time value", void 0)),
-                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: `text-[11px] truncate mt-0.5 ${isActive ? 'text-[#475569]' : 'text-[#64748B]'}`,
-                                                                        children: tab.eyebrow
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 997,
-                                                                        columnNumber: 25
-                                                                    }, ("TURBOPACK compile-time value", void 0))
-                                                                ]
-                                                            }, void 0, true, {
-                                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 990,
-                                                                columnNumber: 23
+                                                                lineNumber: 917,
+                                                                columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0))
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 980,
-                                                        columnNumber: 21
-                                                    }, ("TURBOPACK compile-time value", void 0)),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
-                                                        className: `h-4 w-4 shrink-0 transition-colors duration-200 ${isActive ? 'text-[#16A34A]' : 'text-slate-300 group-hover:text-[#16A34A]'}`
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1006,
-                                                        columnNumber: 21
-                                                    }, ("TURBOPACK compile-time value", void 0))
-                                                ]
-                                            }, tab.key, true, {
-                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 958,
-                                                columnNumber: 19
-                                            }, ("TURBOPACK compile-time value", void 0));
-                                        })
-                                    ]
-                                }, void 0, true, {
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 911,
+                                                            columnNumber: 23
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "min-w-0",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "flex items-center gap-2",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: `text-[10px] font-bold tracking-wider ${isActive ? 'text-[#16A34A]' : 'text-[#94A3B8]'}`,
+                                                                            children: [
+                                                                                "0",
+                                                                                idx + 1
+                                                                            ]
+                                                                        }, void 0, true, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 921,
+                                                                            columnNumber: 27
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "font-display font-bold truncate",
+                                                                            children: tab.label
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 924,
+                                                                            columnNumber: 27
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 920,
+                                                                    columnNumber: 25
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: `text-[11px] truncate mt-0.5 ${isActive ? 'text-[#475569]' : 'text-[#64748B]'}`,
+                                                                    children: tab.eyebrow
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 926,
+                                                                    columnNumber: 25
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 919,
+                                                            columnNumber: 23
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 910,
+                                                    columnNumber: 21
+                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
+                                                    className: `h-4 w-4 shrink-0 transition-colors duration-200 ${isActive ? 'text-[#16A34A]' : 'text-slate-300 group-hover:text-[#16A34A]'}`
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 934,
+                                                    columnNumber: 21
+                                                }, ("TURBOPACK compile-time value", void 0))
+                                            ]
+                                        }, tab.key, true, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 889,
+                                            columnNumber: 19
+                                        }, ("TURBOPACK compile-time value", void 0));
+                                    })
+                                }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 939,
+                                    lineNumber: 884,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4450,32 +4241,32 @@ const HomePage = ()=>{
                                         const mockupMap = {
                                             campaigns: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$CampaignMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CampaignMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1020,
+                                                lineNumber: 947,
                                                 columnNumber: 30
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             chatbot: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$ChatbotMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ChatbotMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1021,
+                                                lineNumber: 948,
                                                 columnNumber: 28
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             automation: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$WorkflowMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["WorkflowMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1022,
+                                                lineNumber: 949,
                                                 columnNumber: 31
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             contacts: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$ContactsMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ContactsMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1023,
+                                                lineNumber: 950,
                                                 columnNumber: 29
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             scheduler: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$SchedulerMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SchedulerMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1024,
+                                                lineNumber: 951,
                                                 columnNumber: 30
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             analytics: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$mockups$2f$AnalyticsMockup$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnalyticsMockup"], {}, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1025,
+                                                lineNumber: 952,
                                                 columnNumber: 30
                                             }, ("TURBOPACK compile-time value", void 0))
                                         };
@@ -4497,7 +4288,7 @@ const HomePage = ()=>{
                                                                 children: tab.eyebrow
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1043,
+                                                                lineNumber: 969,
                                                                 columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -4505,7 +4296,7 @@ const HomePage = ()=>{
                                                                 children: tab.title
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1046,
+                                                                lineNumber: 972,
                                                                 columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4513,7 +4304,7 @@ const HomePage = ()=>{
                                                                 children: tab.description
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1049,
+                                                                lineNumber: 975,
                                                                 columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -4525,25 +4316,25 @@ const HomePage = ()=>{
                                                                                 className: "h-4 w-4 shrink-0 text-[#16A34A] mt-0.5"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1055,
+                                                                                lineNumber: 981,
                                                                                 columnNumber: 31
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                 children: b
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1056,
+                                                                                lineNumber: 982,
                                                                                 columnNumber: 31
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, b, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1054,
+                                                                        lineNumber: 980,
                                                                         columnNumber: 29
                                                                     }, ("TURBOPACK compile-time value", void 0)))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1052,
+                                                                lineNumber: 978,
                                                                 columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4558,24 +4349,24 @@ const HomePage = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1063,
+                                                                            lineNumber: 989,
                                                                             columnNumber: 29
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1061,
+                                                                    lineNumber: 987,
                                                                     columnNumber: 27
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1060,
+                                                                lineNumber: 986,
                                                                 columnNumber: 25
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1042,
+                                                        lineNumber: 968,
                                                         columnNumber: 23
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4583,41 +4374,41 @@ const HomePage = ()=>{
                                                         children: mockupMap[tab.key]
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1067,
+                                                        lineNumber: 993,
                                                         columnNumber: 23
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1041,
+                                                lineNumber: 967,
                                                 columnNumber: 21
                                             }, ("TURBOPACK compile-time value", void 0))
                                         }, tab.key, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1029,
+                                            lineNumber: 956,
                                             columnNumber: 19
                                         }, ("TURBOPACK compile-time value", void 0));
                                     })
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1017,
+                                    lineNumber: 944,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 937,
+                            lineNumber: 882,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 927,
+                    lineNumber: 872,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 926,
+                lineNumber: 871,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -4638,14 +4429,13 @@ const HomePage = ()=>{
                                             children: "Growth"
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1085,
+                                            lineNumber: 1011,
                                             columnNumber: 15
-                                        }, ("TURBOPACK compile-time value", void 0)),
-                                        "."
+                                        }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1083,
+                                    lineNumber: 1009,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4653,13 +4443,13 @@ const HomePage = ()=>{
                                     children: "Reach the right audience, send personalized WhatsApp campaigns, automate customer engagement, and track business growth — all from one platform."
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1090,
+                                    lineNumber: 1016,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1082,
+                            lineNumber: 1008,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4678,12 +4468,12 @@ const HomePage = ()=>{
                                                         className: "h-4 w-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1102,
+                                                        lineNumber: 1028,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1101,
+                                                    lineNumber: 1027,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4699,7 +4489,7 @@ const HomePage = ()=>{
                                                                 d: "M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1106,
+                                                                lineNumber: 1032,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -4707,18 +4497,18 @@ const HomePage = ()=>{
                                                                 d: "M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1107,
+                                                                lineNumber: 1033,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1105,
+                                                        lineNumber: 1031,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1104,
+                                                    lineNumber: 1030,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4738,7 +4528,7 @@ const HomePage = ()=>{
                                                                 fill: "#86EFAC"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1112,
+                                                                lineNumber: 1038,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -4750,7 +4540,7 @@ const HomePage = ()=>{
                                                                 fill: "#22C55E"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1113,
+                                                                lineNumber: 1039,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -4762,24 +4552,24 @@ const HomePage = ()=>{
                                                                 fill: "#16A34A"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1114,
+                                                                lineNumber: 1040,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1111,
+                                                        lineNumber: 1037,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1110,
+                                                    lineNumber: 1036,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1100,
+                                            lineNumber: 1026,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4798,7 +4588,7 @@ const HomePage = ()=>{
                                                             className: "animate-dash-flow"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1126,
+                                                            lineNumber: 1052,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -4810,18 +4600,18 @@ const HomePage = ()=>{
                                                                 path: "M0 10 H80"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1133,
+                                                                lineNumber: 1059,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1132,
+                                                            lineNumber: 1058,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1120,
+                                                    lineNumber: 1046,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4831,20 +4621,20 @@ const HomePage = ()=>{
                                                             className: "h-3.5 w-3.5 text-[#16A34A]"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1137,
+                                                            lineNumber: 1063,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: "Audience"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1138,
+                                                            lineNumber: 1064,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1136,
+                                                    lineNumber: 1062,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4852,7 +4642,7 @@ const HomePage = ()=>{
                                                     children: audienceCount.toLocaleString()
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1140,
+                                                    lineNumber: 1066,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4860,7 +4650,7 @@ const HomePage = ()=>{
                                                     children: "Users"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1143,
+                                                    lineNumber: 1069,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4884,7 +4674,7 @@ const HomePage = ()=>{
                                                                 className: "h-7 w-7 rounded-full object-cover border border-white shadow-2xs"
                                                             }, idx, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1158,
+                                                                lineNumber: 1084,
                                                                 columnNumber: 23
                                                             }, ("TURBOPACK compile-time value", void 0));
                                                         }),
@@ -4893,25 +4683,25 @@ const HomePage = ()=>{
                                                             children: "+"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1166,
+                                                            lineNumber: 1092,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1144,
+                                                    lineNumber: 1070,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1118,
+                                            lineNumber: 1044,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1098,
+                                    lineNumber: 1024,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4927,20 +4717,20 @@ const HomePage = ()=>{
                                                         className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1177,
+                                                        lineNumber: 1103,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         className: "relative inline-flex rounded-full h-3.5 w-3.5 bg-[#16A34A]"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1178,
+                                                        lineNumber: 1104,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1176,
+                                                lineNumber: 1102,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4952,25 +4742,25 @@ const HomePage = ()=>{
                                                             className: "h-3.5 w-3.5"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1182,
+                                                            lineNumber: 1108,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1181,
+                                                        lineNumber: 1107,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "Broadcast Message"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1184,
+                                                        lineNumber: 1110,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1180,
+                                                lineNumber: 1106,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4984,13 +4774,13 @@ const HomePage = ()=>{
                                                                 className: "inline-block w-0.5 h-3.5 bg-[#16A34A] ml-0.5 align-middle animate-pulse"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1189,
+                                                                lineNumber: 1115,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1187,
+                                                        lineNumber: 1113,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5001,24 +4791,24 @@ const HomePage = ()=>{
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1191,
+                                                        lineNumber: 1117,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1186,
+                                                lineNumber: 1112,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1175,
+                                        lineNumber: 1101,
                                         columnNumber: 15
                                     }, ("TURBOPACK compile-time value", void 0))
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1174,
+                                    lineNumber: 1100,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5035,20 +4825,20 @@ const HomePage = ()=>{
                                                             className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1202,
+                                                            lineNumber: 1128,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "relative inline-flex rounded-full h-2.5 w-2.5 bg-[#16A34A]"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1203,
+                                                            lineNumber: 1129,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1201,
+                                                    lineNumber: 1127,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 replyTypedChars === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5058,33 +4848,27 @@ const HomePage = ()=>{
                                                             className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1207,
+                                                            lineNumber: 1133,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.15s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1208,
+                                                            lineNumber: 1134,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.3s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1209,
+                                                            lineNumber: 1135,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1206,
+                                                    lineNumber: 1132,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                                     children: [
@@ -5097,7 +4881,7 @@ const HomePage = ()=>{
                                                                     className: "h-8 w-8 shrink-0 rounded-full object-cover"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1214,
+                                                                    lineNumber: 1140,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5110,13 +4894,13 @@ const HomePage = ()=>{
                                                                                     className: "inline-block w-0.5 h-3 bg-[#16A34A] ml-0.5 align-middle animate-pulse"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 1220,
+                                                                                    lineNumber: 1146,
                                                                                     columnNumber: 31
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1216,
+                                                                            lineNumber: 1142,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5124,19 +4908,19 @@ const HomePage = ()=>{
                                                                             children: broadcastTemplates[broadcastIdx].replies[0].time
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1223,
+                                                                            lineNumber: 1149,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1215,
+                                                                    lineNumber: 1141,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1213,
+                                                            lineNumber: 1139,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5150,7 +4934,7 @@ const HomePage = ()=>{
                                                                     d: "M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1227,
+                                                                    lineNumber: 1153,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -5158,25 +4942,25 @@ const HomePage = ()=>{
                                                                     d: "M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1228,
+                                                                    lineNumber: 1154,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1226,
+                                                            lineNumber: 1152,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1212,
+                                                    lineNumber: 1138,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1200,
+                                            lineNumber: 1126,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5190,20 +4974,20 @@ const HomePage = ()=>{
                                                             className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1236,
+                                                            lineNumber: 1162,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "relative inline-flex rounded-full h-2.5 w-2.5 bg-[#16A34A]"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1237,
+                                                            lineNumber: 1163,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1235,
+                                                    lineNumber: 1161,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 replyTypedChars === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5213,33 +4997,27 @@ const HomePage = ()=>{
                                                             className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1241,
+                                                            lineNumber: 1167,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.15s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1242,
+                                                            lineNumber: 1168,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.3s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1243,
+                                                            lineNumber: 1169,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1240,
+                                                    lineNumber: 1166,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                                     children: [
@@ -5252,7 +5030,7 @@ const HomePage = ()=>{
                                                                     className: "h-8 w-8 shrink-0 rounded-full object-cover"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1248,
+                                                                    lineNumber: 1174,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5265,13 +5043,13 @@ const HomePage = ()=>{
                                                                                     className: "inline-block w-0.5 h-3 bg-[#16A34A] ml-0.5 align-middle animate-pulse"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 1254,
+                                                                                    lineNumber: 1180,
                                                                                     columnNumber: 31
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1250,
+                                                                            lineNumber: 1176,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5279,19 +5057,19 @@ const HomePage = ()=>{
                                                                             children: broadcastTemplates[broadcastIdx].replies[1].time
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1257,
+                                                                            lineNumber: 1183,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1249,
+                                                                    lineNumber: 1175,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1247,
+                                                            lineNumber: 1173,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5305,7 +5083,7 @@ const HomePage = ()=>{
                                                                     d: "M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1261,
+                                                                    lineNumber: 1187,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -5313,25 +5091,25 @@ const HomePage = ()=>{
                                                                     d: "M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1262,
+                                                                    lineNumber: 1188,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1260,
+                                                            lineNumber: 1186,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1246,
+                                                    lineNumber: 1172,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1234,
+                                            lineNumber: 1160,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5345,20 +5123,20 @@ const HomePage = ()=>{
                                                             className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1270,
+                                                            lineNumber: 1196,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "relative inline-flex rounded-full h-2.5 w-2.5 bg-[#16A34A]"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1271,
+                                                            lineNumber: 1197,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1269,
+                                                    lineNumber: 1195,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 replyTypedChars === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5368,33 +5146,27 @@ const HomePage = ()=>{
                                                             className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1275,
+                                                            lineNumber: 1201,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.15s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1276,
+                                                            lineNumber: 1202,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.3s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1277,
+                                                            lineNumber: 1203,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1274,
+                                                    lineNumber: 1200,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                                     children: [
@@ -5407,25 +5179,25 @@ const HomePage = ()=>{
                                                                         className: "h-3.5 w-3.5"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1283,
+                                                                        lineNumber: 1209,
                                                                         columnNumber: 25
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1282,
+                                                                    lineNumber: 1208,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     children: "AI Agent Reply"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1285,
+                                                                    lineNumber: 1211,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1281,
+                                                            lineNumber: 1207,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5436,13 +5208,13 @@ const HomePage = ()=>{
                                                                     className: "inline-block w-0.5 h-3 bg-[#16A34A] ml-0.5 align-middle animate-pulse"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1291,
+                                                                    lineNumber: 1217,
                                                                     columnNumber: 27
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1287,
+                                                            lineNumber: 1213,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5453,19 +5225,19 @@ const HomePage = ()=>{
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1294,
+                                                            lineNumber: 1220,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1280,
+                                                    lineNumber: 1206,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1268,
+                                            lineNumber: 1194,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5479,20 +5251,20 @@ const HomePage = ()=>{
                                                             className: "animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1303,
+                                                            lineNumber: 1229,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "relative inline-flex rounded-full h-2.5 w-2.5 bg-[#16A34A]"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1304,
+                                                            lineNumber: 1230,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1302,
+                                                    lineNumber: 1228,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 replyTypedChars === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5502,33 +5274,27 @@ const HomePage = ()=>{
                                                             className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1308,
+                                                            lineNumber: 1234,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.15s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1309,
+                                                            lineNumber: 1235,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce",
-                                                            style: {
-                                                                animationDelay: '0.3s'
-                                                            }
+                                                            className: "h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1310,
+                                                            lineNumber: 1236,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1307,
+                                                    lineNumber: 1233,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                                     children: [
@@ -5541,7 +5307,7 @@ const HomePage = ()=>{
                                                                     className: "h-8 w-8 shrink-0 rounded-full object-cover"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1315,
+                                                                    lineNumber: 1241,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5554,13 +5320,13 @@ const HomePage = ()=>{
                                                                                     className: "inline-block w-0.5 h-3 bg-[#16A34A] ml-0.5 align-middle animate-pulse"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                    lineNumber: 1321,
+                                                                                    lineNumber: 1247,
                                                                                     columnNumber: 31
                                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1317,
+                                                                            lineNumber: 1243,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5568,19 +5334,19 @@ const HomePage = ()=>{
                                                                             children: broadcastTemplates[broadcastIdx].replies[3].time
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1324,
+                                                                            lineNumber: 1250,
                                                                             columnNumber: 25
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1316,
+                                                                    lineNumber: 1242,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1314,
+                                                            lineNumber: 1240,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5594,7 +5360,7 @@ const HomePage = ()=>{
                                                                     d: "M24 4C12.95 4 4 12.95 4 24c0 3.63.97 7.03 2.66 9.96L4 44l10.29-2.61A19.9 19.9 0 0 0 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1328,
+                                                                    lineNumber: 1254,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -5602,37 +5368,37 @@ const HomePage = ()=>{
                                                                     d: "M33.6 28.4c-.5-.25-2.95-1.45-3.4-1.62-.46-.17-.79-.25-1.12.25-.33.5-1.29 1.62-1.58 1.95-.29.33-.58.37-1.08.12-.5-.25-2.11-.78-4.02-2.48-1.49-1.33-2.49-2.97-2.78-3.47-.29-.5-.03-.77.22-1.02.22-.22.5-.58.75-.87.25-.29.33-.5.5-.83.17-.33.08-.62-.04-.87-.12-.25-1.12-2.7-1.54-3.7-.4-.97-.82-.84-1.12-.85h-.96c-.33 0-.87.12-1.33.62-.46.5-1.74 1.7-1.74 4.15s1.79 4.81 2.04 5.14c.25.33 3.52 5.38 8.53 7.54 1.19.51 2.12.82 2.85 1.05 1.2.38 2.29.33 3.15.2.96-.14 2.95-1.21 3.37-2.37.41-1.16.41-2.16.29-2.37-.12-.21-.46-.33-.96-.58z"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1329,
+                                                                    lineNumber: 1255,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1327,
+                                                            lineNumber: 1253,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1313,
+                                                    lineNumber: 1239,
                                                     columnNumber: 19
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1301,
+                                            lineNumber: 1227,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1199,
+                                    lineNumber: 1125,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1095,
+                            lineNumber: 1021,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5671,12 +5437,12 @@ const HomePage = ()=>{
                                                         className: "h-5 w-5 fill-[#16A34A]/15 stroke-[2.2]"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1351,
+                                                        lineNumber: 1277,
                                                         columnNumber: 23
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1350,
+                                                    lineNumber: 1276,
                                                     columnNumber: 21
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5684,13 +5450,13 @@ const HomePage = ()=>{
                                                     children: step.label
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1353,
+                                                    lineNumber: 1279,
                                                     columnNumber: 21
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1349,
+                                            lineNumber: 1275,
                                             columnNumber: 19
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         idx < arr.length - 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5706,7 +5472,7 @@ const HomePage = ()=>{
                                                     className: "animate-dash-flow"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1359,
+                                                    lineNumber: 1285,
                                                     columnNumber: 23
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -5717,25 +5483,25 @@ const HomePage = ()=>{
                                                     strokeLinejoin: "round"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1360,
+                                                    lineNumber: 1286,
                                                     columnNumber: 23
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1358,
+                                            lineNumber: 1284,
                                             columnNumber: 21
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, step.label, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1348,
+                                    lineNumber: 1274,
                                     columnNumber: 17
                                 }, ("TURBOPACK compile-time value", void 0));
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1338,
+                            lineNumber: 1264,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5758,25 +5524,25 @@ const HomePage = ()=>{
                                                                     className: "h-3 w-3"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1375,
+                                                                    lineNumber: 1301,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1374,
+                                                                lineNumber: 1300,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Delivered"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1377,
+                                                                lineNumber: 1303,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1373,
+                                                        lineNumber: 1299,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5788,13 +5554,13 @@ const HomePage = ()=>{
                                                                 children: "↑"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1380,
+                                                                lineNumber: 1306,
                                                                 columnNumber: 27
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1379,
+                                                        lineNumber: 1305,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5813,23 +5579,23 @@ const HomePage = ()=>{
                                                                 values: "M2 16 Q 16 14, 28 10 T 56 12 T 94 3;M2 14 Q 16 10, 28 13 T 56 8 T 94 4;M2 16 Q 16 14, 28 10 T 56 12 T 94 3"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1384,
+                                                                lineNumber: 1310,
                                                                 columnNumber: 23
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1383,
+                                                            lineNumber: 1309,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1382,
+                                                        lineNumber: 1308,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1372,
+                                                lineNumber: 1298,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5844,25 +5610,25 @@ const HomePage = ()=>{
                                                                     className: "h-3 w-3"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1391,
+                                                                    lineNumber: 1317,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1390,
+                                                                lineNumber: 1316,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Opened"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1393,
+                                                                lineNumber: 1319,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1389,
+                                                        lineNumber: 1315,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5874,13 +5640,13 @@ const HomePage = ()=>{
                                                                 children: "↑"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1396,
+                                                                lineNumber: 1322,
                                                                 columnNumber: 27
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1395,
+                                                        lineNumber: 1321,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5899,23 +5665,23 @@ const HomePage = ()=>{
                                                                 values: "M2 15 Q 20 18, 36 11 T 68 9 T 94 4;M2 13 Q 20 14, 36 14 T 68 6 T 94 3;M2 15 Q 20 18, 36 11 T 68 9 T 94 4"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1400,
+                                                                lineNumber: 1326,
                                                                 columnNumber: 23
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1399,
+                                                            lineNumber: 1325,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1398,
+                                                        lineNumber: 1324,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1388,
+                                                lineNumber: 1314,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5930,25 +5696,25 @@ const HomePage = ()=>{
                                                                     className: "h-3 w-3"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1407,
+                                                                    lineNumber: 1333,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1406,
+                                                                lineNumber: 1332,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Replies"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1409,
+                                                                lineNumber: 1335,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1405,
+                                                        lineNumber: 1331,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5960,13 +5726,13 @@ const HomePage = ()=>{
                                                                 children: "↑"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1412,
+                                                                lineNumber: 1338,
                                                                 columnNumber: 27
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1411,
+                                                        lineNumber: 1337,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -5985,29 +5751,29 @@ const HomePage = ()=>{
                                                                 values: "M2 16 Q 18 12, 34 14 T 66 7 T 94 4;M2 14 Q 18 16, 34 10 T 66 9 T 94 3;M2 16 Q 18 12, 34 14 T 66 7 T 94 4"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1416,
+                                                                lineNumber: 1342,
                                                                 columnNumber: 23
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1415,
+                                                            lineNumber: 1341,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1414,
+                                                        lineNumber: 1340,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1404,
+                                                lineNumber: 1330,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1371,
+                                        lineNumber: 1297,
                                         columnNumber: 15
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6033,7 +5799,7 @@ const HomePage = ()=>{
                                                                     stopOpacity: "0.3"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1426,
+                                                                    lineNumber: 1352,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
@@ -6042,18 +5808,18 @@ const HomePage = ()=>{
                                                                     stopOpacity: "0.02"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1427,
+                                                                    lineNumber: 1353,
                                                                     columnNumber: 23
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1425,
+                                                            lineNumber: 1351,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1424,
+                                                        lineNumber: 1350,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -6063,7 +5829,7 @@ const HomePage = ()=>{
                                                         fill: "none"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1430,
+                                                        lineNumber: 1356,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -6071,7 +5837,7 @@ const HomePage = ()=>{
                                                         fill: "url(#growthAreaGrad)"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1431,
+                                                        lineNumber: 1357,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6086,12 +5852,12 @@ const HomePage = ()=>{
                                                             repeatCount: "indefinite"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1433,
+                                                            lineNumber: 1359,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1432,
+                                                        lineNumber: 1358,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6107,12 +5873,12 @@ const HomePage = ()=>{
                                                             repeatCount: "indefinite"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1436,
+                                                            lineNumber: 1362,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1435,
+                                                        lineNumber: 1361,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6128,12 +5894,12 @@ const HomePage = ()=>{
                                                             repeatCount: "indefinite"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1439,
+                                                            lineNumber: 1365,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1438,
+                                                        lineNumber: 1364,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6149,12 +5915,12 @@ const HomePage = ()=>{
                                                             repeatCount: "indefinite"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1442,
+                                                            lineNumber: 1368,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1441,
+                                                        lineNumber: 1367,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6164,7 +5930,7 @@ const HomePage = ()=>{
                                                         fill: "#16A34A"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1444,
+                                                        lineNumber: 1370,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6176,12 +5942,12 @@ const HomePage = ()=>{
                                                             path: "M4 78 C 35 80, 55 46, 88 46 C 120 46, 138 58, 168 48 C 200 38, 232 24, 314 6"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1446,
+                                                            lineNumber: 1372,
                                                             columnNumber: 21
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1445,
+                                                        lineNumber: 1371,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -6198,7 +5964,7 @@ const HomePage = ()=>{
                                                                 repeatCount: "indefinite"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1449,
+                                                                lineNumber: 1375,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("animate", {
@@ -6208,19 +5974,19 @@ const HomePage = ()=>{
                                                                 repeatCount: "indefinite"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1450,
+                                                                lineNumber: 1376,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1448,
+                                                        lineNumber: 1374,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1423,
+                                                lineNumber: 1349,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6231,7 +5997,7 @@ const HomePage = ()=>{
                                                         children: "Business Growth"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1454,
+                                                        lineNumber: 1380,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6239,41 +6005,41 @@ const HomePage = ()=>{
                                                         children: "+38.6% ↑"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1455,
+                                                        lineNumber: 1381,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1453,
+                                                lineNumber: 1379,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1422,
+                                        lineNumber: 1348,
                                         columnNumber: 15
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1370,
+                                lineNumber: 1296,
                                 columnNumber: 13
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1369,
+                            lineNumber: 1295,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1081,
+                    lineNumber: 1007,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1080,
+                lineNumber: 1006,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -6295,7 +6061,7 @@ const HomePage = ()=>{
                                                     className: "pointer-events-none absolute -left-0.5 -top-0.5 h-2.5 w-2.5 border-l-2 border-t-2 border-[#86EFAC]"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1471,
+                                                    lineNumber: 1397,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6303,7 +6069,7 @@ const HomePage = ()=>{
                                                     className: "pointer-events-none absolute -right-0.5 -top-0.5 h-2.5 w-2.5 border-r-2 border-t-2 border-[#86EFAC]"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1472,
+                                                    lineNumber: 1398,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6311,7 +6077,7 @@ const HomePage = ()=>{
                                                     className: "pointer-events-none absolute -left-0.5 -bottom-0.5 h-2.5 w-2.5 border-l-2 border-b-2 border-[#86EFAC]"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1473,
+                                                    lineNumber: 1399,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6319,21 +6085,21 @@ const HomePage = ()=>{
                                                     className: "pointer-events-none absolute -right-0.5 -bottom-0.5 h-2.5 w-2.5 border-r-2 border-b-2 border-[#86EFAC]"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1474,
+                                                    lineNumber: 1400,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 "Launch"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1470,
+                                            lineNumber: 1396,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         ' ',
                                         "Your WhatsApp",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1478,
+                                            lineNumber: 1404,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         "Automation In",
@@ -6343,13 +6109,13 @@ const HomePage = ()=>{
                                             children: "3 Simple Steps"
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1480,
+                                            lineNumber: 1406,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1469,
+                                    lineNumber: 1395,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6357,13 +6123,13 @@ const HomePage = ()=>{
                                     children: "Kickstart your WhatsApp marketing & AI agent journey with ready-to-use workflows. No waiting, no stress."
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1484,
+                                    lineNumber: 1410,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1468,
+                            lineNumber: 1394,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6379,7 +6145,7 @@ const HomePage = ()=>{
                                                     children: "Step 1"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1494,
+                                                    lineNumber: 1420,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -6394,18 +6160,18 @@ const HomePage = ()=>{
                                                         strokeLinejoin: "round"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1496,
+                                                        lineNumber: 1422,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1495,
+                                                    lineNumber: 1421,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1493,
+                                            lineNumber: 1419,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6422,7 +6188,7 @@ const HomePage = ()=>{
                                                                     children: "Hey, we want to automate our WhatsApp campaigns & customer replies on autopilot."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1502,
+                                                                    lineNumber: 1428,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6430,13 +6196,13 @@ const HomePage = ()=>{
                                                                     children: "M"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1505,
+                                                                    lineNumber: 1431,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1501,
+                                                            lineNumber: 1427,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6447,7 +6213,7 @@ const HomePage = ()=>{
                                                                     children: "AI"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1510,
+                                                                    lineNumber: 1436,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6455,13 +6221,13 @@ const HomePage = ()=>{
                                                                     children: "Hey! Connect your WhatsApp Business number & launch in minutes."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1513,
+                                                                    lineNumber: 1439,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1509,
+                                                            lineNumber: 1435,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6472,7 +6238,7 @@ const HomePage = ()=>{
                                                                     children: "Typing..."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1518,
+                                                                    lineNumber: 1444,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6480,19 +6246,19 @@ const HomePage = ()=>{
                                                                     children: "M"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1519,
+                                                                    lineNumber: 1445,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1517,
+                                                            lineNumber: 1443,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1500,
+                                                    lineNumber: 1426,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6503,7 +6269,7 @@ const HomePage = ()=>{
                                                             children: "Connect with us"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1525,
+                                                            lineNumber: 1451,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6511,25 +6277,25 @@ const HomePage = ()=>{
                                                             children: "Tell us your goals & niche, we will match you with high-converting WhatsApp workflows."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1528,
+                                                            lineNumber: 1454,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1524,
+                                                    lineNumber: 1450,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1499,
+                                            lineNumber: 1425,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1492,
+                                    lineNumber: 1418,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6552,20 +6318,20 @@ const HomePage = ()=>{
                                                                                 className: "h-3.5 w-3.5 text-[#25D366]"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1542,
+                                                                                lineNumber: 1468,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                 children: "Searching workflows..."
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1543,
+                                                                                lineNumber: 1469,
                                                                                 columnNumber: 25
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1541,
+                                                                        lineNumber: 1467,
                                                                         columnNumber: 23
                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6573,13 +6339,13 @@ const HomePage = ()=>{
                                                                         children: "16+ ready WhatsApp flows found"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1545,
+                                                                        lineNumber: 1471,
                                                                         columnNumber: 23
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1540,
+                                                                lineNumber: 1466,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6616,7 +6382,7 @@ const HomePage = ()=>{
                                                                                         children: item.name[0]
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 1558,
+                                                                                        lineNumber: 1484,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0)),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6626,7 +6392,7 @@ const HomePage = ()=>{
                                                                                                 children: item.name
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 1562,
+                                                                                                lineNumber: 1488,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6634,19 +6400,19 @@ const HomePage = ()=>{
                                                                                                 children: item.sub
                                                                                             }, void 0, false, {
                                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                                lineNumber: 1563,
+                                                                                                lineNumber: 1489,
                                                                                                 columnNumber: 31
                                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                                         ]
                                                                                     }, void 0, true, {
                                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                        lineNumber: 1561,
+                                                                                        lineNumber: 1487,
                                                                                         columnNumber: 29
                                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1557,
+                                                                                lineNumber: 1483,
                                                                                 columnNumber: 27
                                                                             }, ("TURBOPACK compile-time value", void 0)),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6654,29 +6420,29 @@ const HomePage = ()=>{
                                                                                 children: item.tag
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                                lineNumber: 1566,
+                                                                                lineNumber: 1492,
                                                                                 columnNumber: 27
                                                                             }, ("TURBOPACK compile-time value", void 0))
                                                                         ]
                                                                     }, item.name, true, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1556,
+                                                                        lineNumber: 1482,
                                                                         columnNumber: 25
                                                                     }, ("TURBOPACK compile-time value", void 0)))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                                lineNumber: 1549,
+                                                                lineNumber: 1475,
                                                                 columnNumber: 21
                                                             }, ("TURBOPACK compile-time value", void 0))
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1539,
+                                                        lineNumber: 1465,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1538,
+                                                    lineNumber: 1464,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6687,7 +6453,7 @@ const HomePage = ()=>{
                                                             children: "Choose your workflow"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1575,
+                                                            lineNumber: 1501,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6695,19 +6461,19 @@ const HomePage = ()=>{
                                                             children: "Browse through our available WhatsApp templates and pick one that aligns with your goals."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1578,
+                                                            lineNumber: 1504,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1574,
+                                                    lineNumber: 1500,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1537,
+                                            lineNumber: 1463,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6717,7 +6483,7 @@ const HomePage = ()=>{
                                                     children: "Step 2"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1584,
+                                                    lineNumber: 1510,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -6732,24 +6498,24 @@ const HomePage = ()=>{
                                                         strokeLinejoin: "round"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1586,
+                                                        lineNumber: 1512,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1585,
+                                                    lineNumber: 1511,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1583,
+                                            lineNumber: 1509,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1536,
+                                    lineNumber: 1462,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6770,25 +6536,25 @@ const HomePage = ()=>{
                                                         strokeLinejoin: "round"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                        lineNumber: 1595,
+                                                        lineNumber: 1521,
                                                         columnNumber: 19
                                                     }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1594,
+                                                    lineNumber: 1520,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "Step 3"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1597,
+                                                    lineNumber: 1523,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1593,
+                                            lineNumber: 1519,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6804,7 +6570,7 @@ const HomePage = ()=>{
                                                                     className: "h-24 w-20 -rotate-6 rounded-xl bg-gradient-to-br from-[#DCFCE7] to-white shadow-sm border border-white"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1602,
+                                                                    lineNumber: 1528,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6814,26 +6580,26 @@ const HomePage = ()=>{
                                                                             className: "h-1.5 w-10 rounded-full bg-[#86EFAC]"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1604,
+                                                                            lineNumber: 1530,
                                                                             columnNumber: 23
                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                             className: "mt-2 h-1.5 w-12 rounded-full bg-[#BBF7D0]"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1605,
+                                                                            lineNumber: 1531,
                                                                             columnNumber: 23
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1603,
+                                                                    lineNumber: 1529,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1601,
+                                                            lineNumber: 1527,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6845,12 +6611,12 @@ const HomePage = ()=>{
                                                                         className: "h-3.5 w-3.5"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                                                        lineNumber: 1610,
+                                                                        lineNumber: 1536,
                                                                         columnNumber: 23
                                                                     }, ("TURBOPACK compile-time value", void 0))
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1609,
+                                                                    lineNumber: 1535,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6861,7 +6627,7 @@ const HomePage = ()=>{
                                                                             children: "Congratulations!"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1613,
+                                                                            lineNumber: 1539,
                                                                             columnNumber: 23
                                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6869,25 +6635,25 @@ const HomePage = ()=>{
                                                                             children: "Your WhatsApp AI automation is live..."
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                                            lineNumber: 1614,
+                                                                            lineNumber: 1540,
                                                                             columnNumber: 23
                                                                         }, ("TURBOPACK compile-time value", void 0))
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1612,
+                                                                    lineNumber: 1538,
                                                                     columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1608,
+                                                            lineNumber: 1534,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1600,
+                                                    lineNumber: 1526,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6898,7 +6664,7 @@ const HomePage = ()=>{
                                                             children: "Instant launch"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1621,
+                                                            lineNumber: 1547,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0)),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6906,571 +6672,879 @@ const HomePage = ()=>{
                                                             children: "Once setup is complete, your WhatsApp AI automation goes live instantly. Fully yours!"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1624,
+                                                            lineNumber: 1550,
                                                             columnNumber: 19
                                                         }, ("TURBOPACK compile-time value", void 0))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1620,
+                                                    lineNumber: 1546,
                                                     columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1599,
+                                            lineNumber: 1525,
                                             columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1592,
+                                    lineNumber: 1518,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1490,
+                            lineNumber: 1416,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1467,
+                    lineNumber: 1393,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1466,
+                lineNumber: 1392,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                 className: "py-20 bg-white",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8",
+                    className: "mx-auto max-w-6xl px-4 sm:px-6 lg:px-8",
                     children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Reveal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Reveal"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SectionHeader"], {
-                                eyebrow: "Industry Solutions",
-                                title: "Built for Businesses Across Every Industry.",
-                                description: "Tailor WhatsApp marketing and AI automation workflows to fit your industry's customer journey."
-                            }, void 0, false, {
-                                fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1638,
-                                columnNumber: 13
-                            }, ("TURBOPACK compile-time value", void 0))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1637,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4",
-                            children: industries.map((ind, idx)=>{
-                                const Icon = ind.icon;
-                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Reveal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Reveal"], {
-                                    delay: idx * 0.04,
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/solutions",
-                                        className: "group flex h-full flex-col rounded-2xl border border-[#E5EAF2] bg-white p-5 shadow-2xs transition-all duration-200 hover:-translate-y-1 hover:border-[#16A34A]/40 hover:shadow-md",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#F0FDF4] text-[#16A34A] group-hover:bg-[#16A34A] group-hover:text-white transition-colors",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
-                                                    className: "h-5 w-5"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1655,
-                                                    columnNumber: 23
-                                                }, ("TURBOPACK compile-time value", void 0))
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1654,
-                                                columnNumber: 21
-                                            }, ("TURBOPACK compile-time value", void 0)),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                className: "font-display text-base font-bold text-[#101B35]",
-                                                children: ind.name
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1657,
-                                                columnNumber: 21
-                                            }, ("TURBOPACK compile-time value", void 0)),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "mt-2 text-xs text-[#64748B] leading-relaxed",
-                                                children: ind.description
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1660,
-                                                columnNumber: 21
-                                            }, ("TURBOPACK compile-time value", void 0))
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1650,
-                                        columnNumber: 19
-                                    }, ("TURBOPACK compile-time value", void 0))
-                                }, ind.name, false, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1649,
-                                    columnNumber: 17
-                                }, ("TURBOPACK compile-time value", void 0));
-                            })
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1645,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0))
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1636,
-                    columnNumber: 9
-                }, ("TURBOPACK compile-time value", void 0))
-            }, void 0, false, {
-                fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1635,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "py-20 bg-[#F0FDF4]/60",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Reveal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Reveal"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SectionHeader"], {
-                                eyebrow: "Integrations",
-                                title: "Connect Your Business Communication Ecosystem.",
-                                description: "Designed to fit alongside your existing CRM, e-commerce, and productivity tools. Integration availability varies by plan and roadmap."
-                            }, void 0, false, {
-                                fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1675,
-                                columnNumber: 13
-                            }, ("TURBOPACK compile-time value", void 0))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1674,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-6",
+                            className: "mx-auto max-w-xl text-center mb-12",
                             children: [
-                                'CRM Placeholder',
-                                'E-commerce Placeholder',
-                                'Helpdesk Placeholder',
-                                'Payments Placeholder',
-                                'Forms Placeholder',
-                                'Webhooks Placeholder'
-                            ].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex h-20 flex-col items-center justify-center gap-1.5 rounded-2xl border border-[#E5EAF2] bg-white p-3 text-xs font-semibold text-[#101B35]",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__["Layers"], {
-                                            className: "h-4 w-4 text-[#16A34A]"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1694,
-                                            columnNumber: 17
-                                        }, ("TURBOPACK compile-time value", void 0)),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            children: item
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1695,
-                                            columnNumber: 17
-                                        }, ("TURBOPACK compile-time value", void 0))
-                                    ]
-                                }, item, true, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1690,
-                                    columnNumber: 15
-                                }, ("TURBOPACK compile-time value", void 0)))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1681,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-8",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
-                                variant: "outline",
-                                to: "/integrations",
-                                children: "Explore Integrations Directory"
-                            }, void 0, false, {
-                                fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1700,
-                                columnNumber: 13
-                            }, ("TURBOPACK compile-time value", void 0))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1699,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0))
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1673,
-                    columnNumber: 9
-                }, ("TURBOPACK compile-time value", void 0))
-            }, void 0, false, {
-                fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1672,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "py-20 bg-[#101B35] text-white",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "max-w-2xl",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "inline-flex items-center rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-blue-200 mb-4",
-                                    children: "Why Maitri AI?"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1711,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                    className: "font-display text-3xl font-bold tracking-tight sm:text-4xl",
-                                    children: "More Than Bulk Messaging. A Complete Communication Platform."
-                                }, void 0, false, {
+                                    className: "font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0B1226] leading-[1.18]",
+                                    children: [
+                                        "Meet Your AI Team for ",
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "text-[#25D366]",
+                                            children: "WhatsApp"
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1565,
+                                            columnNumber: 37
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        " Marketing"
+                                    ]
+                                }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1714,
+                                    lineNumber: 1564,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "mt-4 text-slate-300 text-base leading-relaxed",
-                                    children: "Maitri AI brings together campaigns, AI conversations, and audience management so your team can focus on building customer relationships."
+                                    className: "mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed",
+                                    children: "Designed to simplify your WhatsApp workflow, our powerful features help you manage campaigns and leads effortlessly and efficiently."
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1717,
+                                    lineNumber: 1567,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1710,
+                            lineNumber: 1563,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3",
+                            className: "grid grid-cols-1 md:grid-cols-2 gap-6",
                             children: [
-                                {
-                                    title: 'Unified WhatsApp Marketing',
-                                    desc: 'Manage broadcasts, templates, and audience segments from one place.'
-                                },
-                                {
-                                    title: 'Smarter Customer Communication',
-                                    desc: 'Keep every conversation organized with shared context and labels.'
-                                },
-                                {
-                                    title: 'Automated Follow-ups',
-                                    desc: 'Reduce manual effort with scheduled reminders and trigger flows.'
-                                },
-                                {
-                                    title: 'AI-Powered Conversations',
-                                    desc: 'Answer common questions instantly and route complex queries to agents.'
-                                },
-                                {
-                                    title: 'Organized Audience Management',
-                                    desc: 'Group contacts by interest, stage, or campaign history.'
-                                },
-                                {
-                                    title: 'Actionable Campaign Insights',
-                                    desc: 'Review delivery, read, and reply metrics to refine your messaging.'
-                                }
-                            ].map((benefit)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "rounded-2xl border border-white/10 bg-white/5 p-6",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                            className: "font-display text-lg font-bold text-white",
-                                            children: benefit.title
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1755,
-                                            columnNumber: 17
-                                        }, ("TURBOPACK compile-time value", void 0)),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "mt-2 text-sm text-slate-300 leading-relaxed",
-                                            children: benefit.desc
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1758,
-                                            columnNumber: 17
-                                        }, ("TURBOPACK compile-time value", void 0))
-                                    ]
-                                }, benefit.title, true, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1751,
-                                    columnNumber: 15
-                                }, ("TURBOPACK compile-time value", void 0)))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1724,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0))
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1709,
-                    columnNumber: 9
-                }, ("TURBOPACK compile-time value", void 0))
-            }, void 0, false, {
-                fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1708,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "py-20 bg-white",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Reveal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Reveal"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SectionHeader"], {
-                                eyebrow: "Pricing",
-                                title: "Simple Plans. Smarter Communication.",
-                                description: "Illustrative pricing placeholders below. Contact our team for tailored plan details."
-                            }, void 0, false, {
-                                fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1771,
-                                columnNumber: 13
-                            }, ("TURBOPACK compile-time value", void 0))
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1770,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-8 flex items-center justify-center gap-3",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: `text-sm font-medium ${!yearly ? 'text-[#101B35]' : 'text-[#64748B]'}`,
-                                    children: "Monthly"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1779,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0)),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    type: "button",
-                                    role: "switch",
-                                    "aria-checked": yearly,
-                                    onClick: ()=>setYearly(!yearly),
-                                    className: "relative inline-flex h-7 w-12 items-center rounded-full bg-[#16A34A] transition-colors cursor-pointer",
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: `inline-block h-5 w-5 transform rounded-full bg-white transition-transform ${yearly ? 'translate-x-6' : 'translate-x-1'}`
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1792,
-                                        columnNumber: 15
-                                    }, ("TURBOPACK compile-time value", void 0))
-                                }, void 0, false, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1785,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0)),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: `text-sm font-medium ${yearly ? 'text-[#101B35]' : 'text-[#64748B]'}`,
-                                    children: [
-                                        "Yearly",
-                                        ' ',
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "ml-1 rounded-full bg-[#F0FDF4] px-2 py-0.5 text-xs font-semibold text-[#16A34A]",
-                                            children: "Illustrative"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1802,
-                                            columnNumber: 15
-                                        }, ("TURBOPACK compile-time value", void 0))
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1797,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0))
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1778,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3",
-                            children: [
-                                {
-                                    name: 'Starter',
-                                    price: yearly ? '$29' : '$39',
-                                    desc: 'For growing teams starting with WhatsApp campaigns.',
-                                    features: [
-                                        'WhatsApp Campaign Builder',
-                                        'Contact & Group Management',
-                                        'Basic Campaign Analytics',
-                                        'Standard Support'
-                                    ],
-                                    featured: false
-                                },
-                                {
-                                    name: 'Growth',
-                                    price: yearly ? '$79' : '$99',
-                                    desc: 'For businesses automating conversations and follow-ups.',
-                                    features: [
-                                        'Everything in Starter',
-                                        'AI Chatbot & FAQ Automation',
-                                        'Automated Follow-up Workflows',
-                                        'Campaign Scheduling'
-                                    ],
-                                    featured: true
-                                },
-                                {
-                                    name: 'Enterprise',
-                                    price: 'Custom',
-                                    desc: 'For high-volume teams with custom workflow needs.',
-                                    features: [
-                                        'Everything in Growth',
-                                        'Custom Team Onboarding',
-                                        'Dedicated Account Support',
-                                        'Custom Integration Planning'
-                                    ],
-                                    featured: false
-                                }
-                            ].map((plan)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: `flex flex-col justify-between rounded-2xl border p-7 ${plan.featured ? 'border-[#16A34A] bg-[#F0FDF4]/50 shadow-lg shadow-[#16A34A]/10' : 'border-[#E5EAF2] bg-white'}`,
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "relative h-80 flex flex-col items-center justify-center",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "flex items-center justify-between",
+                                                    className: "w-[78%] rounded-2xl bg-white/80 p-3 shadow-xs border border-white flex items-center justify-between opacity-70 -mb-3",
                                                     children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                            className: "font-display text-xl font-bold text-[#101B35]",
-                                                            children: plan.name
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1856,
-                                                            columnNumber: 21
-                                                        }, ("TURBOPACK compile-time value", void 0)),
-                                                        plan.featured && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "rounded-full bg-[#16A34A] px-2.5 py-0.5 text-xs font-semibold text-white",
-                                                            children: "Popular"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1860,
-                                                            columnNumber: 23
-                                                        }, ("TURBOPACK compile-time value", void 0))
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1855,
-                                                    columnNumber: 19
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "mt-4 flex items-baseline gap-1",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "font-display text-4xl font-extrabold text-[#101B35]",
-                                                            children: plan.price
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1866,
-                                                            columnNumber: 21
-                                                        }, ("TURBOPACK compile-time value", void 0)),
-                                                        plan.price !== 'Custom' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-sm text-[#64748B]",
-                                                            children: "/mo (placeholder)"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1870,
-                                                            columnNumber: 23
-                                                        }, ("TURBOPACK compile-time value", void 0))
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1865,
-                                                    columnNumber: 19
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "mt-2 text-sm text-[#64748B]",
-                                                    children: plan.desc
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1875,
-                                                    columnNumber: 19
-                                                }, ("TURBOPACK compile-time value", void 0)),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                                                    className: "mt-6 space-y-3 text-sm text-[#111827]",
-                                                    children: plan.features.map((f)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                            className: "flex items-center gap-2.5",
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex items-center gap-2 text-[11px] text-[#64748B] font-medium",
                                                             children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Check$3e$__["Check"], {
-                                                                    className: "h-4 w-4 shrink-0 text-[#16A34A]"
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                    className: "h-3.5 w-3.5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center text-[9px]",
+                                                                    children: "✓"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1879,
-                                                                    columnNumber: 25
+                                                                    lineNumber: 1578,
+                                                                    columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    children: f
+                                                                    children: "Audience Sync"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                                    lineNumber: 1880,
-                                                                    columnNumber: 25
+                                                                    lineNumber: 1579,
+                                                                    columnNumber: 21
                                                                 }, ("TURBOPACK compile-time value", void 0))
                                                             ]
-                                                        }, f, true, {
+                                                        }, void 0, true, {
                                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                                            lineNumber: 1878,
-                                                            columnNumber: 23
-                                                        }, ("TURBOPACK compile-time value", void 0)))
+                                                            lineNumber: 1577,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: "rounded-md bg-[#F1F5F9] px-2 py-0.5 text-[9px] text-[#64748B]",
+                                                            children: "Feb 20"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1581,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1576,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "z-10 w-[90%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex items-center justify-between",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "flex items-center gap-2 text-xs font-bold text-[#0B1226]",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "flex h-4 w-4 items-center justify-center rounded-full bg-[#25D366] text-white text-[10px]",
+                                                                            children: "✓"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1586,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            children: "WhatsApp Broadcast"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1587,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1585,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                    className: "rounded-md bg-[#F1F5F9] px-2 py-0.5 text-[10px] text-[#64748B]",
+                                                                    children: "Feb 20"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1589,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1584,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mt-1.5 text-[11px] text-[#64748B]",
+                                                            children: "Campaigns"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1591,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mt-2.5 inline-flex items-center gap-1.5 rounded-md bg-[#FEF2F2] px-2 py-0.5 text-[10px] font-semibold text-[#DC2626]",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                    className: "h-1.5 w-1.5 rounded-full bg-[#DC2626]"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1593,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                "High Priority"
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1592,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1583,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-[76%] rounded-2xl bg-white/80 p-2.5 shadow-xs border border-white flex items-center justify-center opacity-70 -mt-2",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: "text-[10px] text-[#64748B] font-medium",
+                                                        children: "• Normal"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1598,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1876,
-                                                    columnNumber: 19
+                                                    lineNumber: 1597,
+                                                    columnNumber: 17
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1854,
-                                            columnNumber: 17
+                                            lineNumber: 1575,
+                                            columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mt-8",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
-                                                variant: plan.featured ? 'primary' : 'outline',
-                                                to: "/pricing",
-                                                className: "w-full",
-                                                children: plan.price === 'Custom' ? 'Contact Sales' : 'Get Started'
-                                            }, void 0, false, {
+                                            className: "mt-6 text-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-xs sm:text-sm text-[#475569] leading-relaxed",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                        className: "font-bold text-[#0B1226]",
+                                                        children: "Simple Campaign Management"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1603,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    " Effortlessly create, organize, and prioritize WhatsApp broadcasts with an intuitive interface."
+                                                ]
+                                            }, void 0, true, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1886,
-                                                columnNumber: 19
+                                                lineNumber: 1602,
+                                                columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0))
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1885,
-                                            columnNumber: 17
+                                            lineNumber: 1601,
+                                            columnNumber: 15
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
-                                }, plan.name, true, {
+                                }, void 0, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1847,
-                                    columnNumber: 15
-                                }, ("TURBOPACK compile-time value", void 0)))
-                        }, void 0, false, {
+                                    lineNumber: 1574,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "relative h-80 overflow-hidden flex items-end justify-center",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1612,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "text-[9px] text-[#64748B]",
+                                                            children: "Thu, 20 February"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1613,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "text-[11px] font-bold text-[#0B1226]",
+                                                            children: "Good morning, Rona 🔥"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1614,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mt-2 grid grid-cols-3 gap-1 text-center",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "rounded-lg bg-[#F8FAFC] p-1.5",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[10px] font-bold",
+                                                                        children: "10"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1616,
+                                                                        columnNumber: 68
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1616,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "rounded-lg bg-[#F8FAFC] p-1.5",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[10px] font-bold",
+                                                                        children: "0"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1617,
+                                                                        columnNumber: 68
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1617,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "rounded-lg bg-[#F8FAFC] p-1.5",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[10px] font-bold",
+                                                                        children: "4"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1618,
+                                                                        columnNumber: 68
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1618,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1615,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mt-2.5 space-y-1.5",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "flex items-center gap-1.5 text-[9px] font-medium text-[#1E293B]",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "h-2.5 w-2.5 rounded-full bg-[#25D366]"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1622,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "truncate",
+                                                                            children: "Campaign Review"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1623,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1621,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "flex items-center gap-1.5 text-[9px] text-[#64748B]",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "h-2.5 w-2.5 rounded-full bg-slate-200"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1626,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                            className: "truncate",
+                                                                            children: "Follow-up Flow"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1627,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1625,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1620,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1611,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "absolute right-2 top-8 rounded-xl bg-white px-3 py-2 shadow-md border border-[#E2E8F0] flex items-center gap-2",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: "flex h-6 w-6 items-center justify-center rounded-lg bg-[#F0FDF4] text-[#16A34A] text-xs",
+                                                            children: "⏱"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1632,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "text-[8px] text-[#64748B]",
+                                                                    children: "Scheduled this week"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1634,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "text-[11px] font-bold text-[#0B1226]",
+                                                                    children: "12:09:07"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1635,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1633,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1631,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0))
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1610,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "mt-6 text-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-xs sm:text-sm text-[#475569] leading-relaxed",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                        className: "font-bold text-[#0B1226]",
+                                                        children: "Smart Scheduling"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1641,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    " Set due dates, recurring campaigns, and get automated reminders to stay on track."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                lineNumber: 1640,
+                                                columnNumber: 17
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1639,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                    lineNumber: 1609,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "relative h-80 overflow-hidden flex items-end justify-center",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1650,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "text-[11px] font-bold text-[#0B1226]",
+                                                            children: "My inbox"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1651,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "mt-2 space-y-2",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "rounded-lg bg-[#F8FAFC] p-2",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "flex items-center gap-1.5 text-[9px] font-bold text-[#0B1226]",
+                                                                            children: [
+                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                                    className: "h-2.5 w-2.5 rounded-full bg-[#25D366]"
+                                                                                }, void 0, false, {
+                                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                                    lineNumber: 1655,
+                                                                                    columnNumber: 25
+                                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                                    children: "VIP Lead Inquiry"
+                                                                                }, void 0, false, {
+                                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                                    lineNumber: 1656,
+                                                                                    columnNumber: 25
+                                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                                            ]
+                                                                        }, void 0, true, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1654,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "mt-0.5 text-[8px] text-[#64748B]",
+                                                                            children: "Assigned to Priya"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1658,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1653,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "rounded-lg bg-[#F8FAFC] p-2",
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "flex items-center gap-1.5 text-[9px] font-bold text-[#0B1226]",
+                                                                            children: [
+                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                                    className: "h-2.5 w-2.5 rounded-full bg-slate-200"
+                                                                                }, void 0, false, {
+                                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                                    lineNumber: 1662,
+                                                                                    columnNumber: 25
+                                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                                    children: "Order #MT7842"
+                                                                                }, void 0, false, {
+                                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                                    lineNumber: 1663,
+                                                                                    columnNumber: 25
+                                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                                            ]
+                                                                        }, void 0, true, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1661,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "mt-0.5 text-[8px] text-[#64748B]",
+                                                                            children: "Assigned to Rahul"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                                            lineNumber: 1665,
+                                                                            columnNumber: 23
+                                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                                    lineNumber: 1660,
+                                                                    columnNumber: 21
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1652,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1649,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "absolute right-3 top-10 rounded-full bg-white px-2.5 py-1.5 shadow-md border border-[#E2E8F0] flex items-center -space-x-1.5",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                            src: "/images/indian-1.jpg",
+                                                            alt: "Team 1",
+                                                            className: "h-6 w-6 rounded-full object-cover ring-2 ring-white"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1670,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                            src: "/images/indian-2.jpg",
+                                                            alt: "Team 2",
+                                                            className: "h-6 w-6 rounded-full object-cover ring-2 ring-white"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1671,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                            src: "/images/indian-3.jpg",
+                                                            alt: "Team 3",
+                                                            className: "h-6 w-6 rounded-full object-cover ring-2 ring-white"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1672,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: "flex h-6 w-6 items-center justify-center rounded-full bg-[#DCFCE7] text-[10px] font-bold text-[#16A34A] ring-2 ring-white",
+                                                            children: "✓"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                                            lineNumber: 1673,
+                                                            columnNumber: 19
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                                    lineNumber: 1669,
+                                                    columnNumber: 17
+                                                }, ("TURBOPACK compile-time value", void 0))
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1648,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "mt-6 text-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-xs sm:text-sm text-[#475569] leading-relaxed",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                        className: "font-bold text-[#0B1226]",
+                                                        children: "Seamless Collaboration"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1678,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    " Assign chats, share progress, and communicate effortlessly with your team."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                lineNumber: 1677,
+                                                columnNumber: 17
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1676,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                    lineNumber: 1647,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "relative h-80 flex items-center justify-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "w-[88%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "flex items-center gap-2.5",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                className: "flex h-7 w-7 items-center justify-center rounded-lg bg-[#F0FDF4] text-[#16A34A] text-xs font-bold",
+                                                                children: "🔔"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                                lineNumber: 1688,
+                                                                columnNumber: 21
+                                                            }, ("TURBOPACK compile-time value", void 0)),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[9px] text-[#64748B]",
+                                                                        children: "Goals"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1692,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-xs font-bold text-[#0B1226]",
+                                                                        children: "Live Campaign Alerts"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1693,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                                lineNumber: 1691,
+                                                                columnNumber: 21
+                                                            }, ("TURBOPACK compile-time value", void 0))
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1687,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "mt-3 grid grid-cols-3 gap-2",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[9px] text-[#64748B]",
+                                                                        children: "Sent"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1698,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-sm font-extrabold text-[#0B1226]",
+                                                                        children: "10K"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1699,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                                lineNumber: 1697,
+                                                                columnNumber: 21
+                                                            }, ("TURBOPACK compile-time value", void 0)),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[9px] text-[#64748B]",
+                                                                        children: "Saved"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1702,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-sm font-extrabold text-[#0B1226]",
+                                                                        children: "10h"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1703,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                                lineNumber: 1701,
+                                                                columnNumber: 21
+                                                            }, ("TURBOPACK compile-time value", void 0)),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "rounded-xl bg-[#F8FAFC] p-2.5 border border-[#F1F5F9]",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-[9px] text-[#64748B]",
+                                                                        children: "Flows"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1706,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "text-sm font-extrabold text-[#16A34A]",
+                                                                        children: "5"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                                        lineNumber: 1707,
+                                                                        columnNumber: 23
+                                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                                lineNumber: 1705,
+                                                                columnNumber: 21
+                                                            }, ("TURBOPACK compile-time value", void 0))
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1696,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                lineNumber: 1686,
+                                                columnNumber: 17
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1685,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "mt-6 text-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-xs sm:text-sm text-[#475569] leading-relaxed",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                        className: "font-bold text-[#0B1226]",
+                                                        children: "Real-Time Notifications"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/HomePage.tsx",
+                                                        lineNumber: 1714,
+                                                        columnNumber: 19
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    " Stay informed with instant alerts on campaign updates, replies, and team activities."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/pages/HomePage.tsx",
+                                                lineNumber: 1713,
+                                                columnNumber: 17
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/pages/HomePage.tsx",
+                                            lineNumber: 1712,
+                                            columnNumber: 15
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/pages/HomePage.tsx",
+                                    lineNumber: 1684,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0))
+                            ]
+                        }, void 0, true, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1808,
+                            lineNumber: 1572,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1769,
+                    lineNumber: 1562,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1768,
+                lineNumber: 1561,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -7482,10 +7556,10 @@ const HomePage = ()=>{
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SectionHeader"], {
                             eyebrow: "FAQ",
                             title: "Frequently Asked Questions",
-                            description: "Everything you need to know about Maitri AI."
+                            description: "Everything you need to know about Pragati AI."
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1906,
+                            lineNumber: 1730,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7505,20 +7579,20 @@ const HomePage = ()=>{
                                                     children: faq.q
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1926,
+                                                    lineNumber: 1750,
                                                     columnNumber: 21
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$down$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronDown$3e$__["ChevronDown"], {
                                                     className: `h-4 w-4 shrink-0 text-[#64748B] transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#16A34A]' : ''}`
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                                    lineNumber: 1927,
+                                                    lineNumber: 1751,
                                                     columnNumber: 21
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1920,
+                                            lineNumber: 1744,
                                             columnNumber: 19
                                         }, ("TURBOPACK compile-time value", void 0)),
                                         isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7526,36 +7600,36 @@ const HomePage = ()=>{
                                             children: faq.a
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/HomePage.tsx",
-                                            lineNumber: 1933,
+                                            lineNumber: 1757,
                                             columnNumber: 21
                                         }, ("TURBOPACK compile-time value", void 0))
                                     ]
                                 }, faq.q, true, {
                                     fileName: "[project]/src/pages/HomePage.tsx",
-                                    lineNumber: 1916,
+                                    lineNumber: 1740,
                                     columnNumber: 17
                                 }, ("TURBOPACK compile-time value", void 0));
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/pages/HomePage.tsx",
-                            lineNumber: 1912,
+                            lineNumber: 1736,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1905,
+                    lineNumber: 1729,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1901,
+                lineNumber: 1725,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                 className: "py-20 bg-white",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto max-w-5xl px-4 sm:px-6 lg:px-8",
+                    className: "mx-auto max-w-6xl px-4 sm:px-6 lg:px-8",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "rounded-3xl bg-[#101B35] px-6 py-14 text-center text-white shadow-xl sm:px-12",
                         children: [
@@ -7564,15 +7638,15 @@ const HomePage = ()=>{
                                 children: "Ready to Make Every WhatsApp Conversation Count?"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1948,
+                                lineNumber: 1772,
                                 columnNumber: 13
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "mx-auto mt-4 max-w-xl text-base text-slate-300",
-                                children: "Bring your marketing and customer communication together with Maitri AI."
+                                children: "Bring your marketing and customer communication together with Pragati AI."
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1951,
+                                lineNumber: 1775,
                                 columnNumber: 13
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7588,54 +7662,55 @@ const HomePage = ()=>{
                                                 className: "h-4 w-4"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                                lineNumber: 1958,
+                                                lineNumber: 1782,
                                                 columnNumber: 17
                                             }, ("TURBOPACK compile-time value", void 0))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1956,
+                                        lineNumber: 1780,
                                         columnNumber: 15
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
                                         variant: "white",
                                         size: "lg",
-                                        to: "/contact",
+                                        onClick: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$BookDemoModal$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["openDemoModal"],
                                         children: "Book a Demo"
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/HomePage.tsx",
-                                        lineNumber: 1960,
+                                        lineNumber: 1784,
                                         columnNumber: 15
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/HomePage.tsx",
-                                lineNumber: 1955,
+                                lineNumber: 1779,
                                 columnNumber: 13
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/HomePage.tsx",
-                        lineNumber: 1947,
+                        lineNumber: 1771,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0))
                 }, void 0, false, {
                     fileName: "[project]/src/pages/HomePage.tsx",
-                    lineNumber: 1946,
+                    lineNumber: 1770,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/pages/HomePage.tsx",
-                lineNumber: 1945,
+                lineNumber: 1769,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/HomePage.tsx",
-        lineNumber: 453,
+        lineNumber: 454,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 };
+const __TURBOPACK__default__export__ = HomePage;
 })];})()
 
 //# sourceMappingURL=src_1orcpynzb1qk8._.js.map

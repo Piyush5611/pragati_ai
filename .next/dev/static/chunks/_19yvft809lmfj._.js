@@ -224,7 +224,7 @@ const SectionHeader = ({ eyebrow, title, description, align = 'center', classNam
         className: `${alignClasses} ${className}`,
         children: [
             eyebrow && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                className: "inline-flex items-center rounded-full border border-[#1769FF]/20 bg-[#F5F8FF] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#1769FF] mb-4",
+                className: "inline-flex items-center rounded-full border border-[#16A34A]/20 bg-[#F0FDF4] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#16A34A] mb-4",
                 children: eyebrow
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/SectionHeader.tsx",
@@ -265,7 +265,9 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 
 __turbopack_context__.s([
     "ContactPage",
-    ()=>ContactPage
+    ()=>ContactPage,
+    "default",
+    ()=>__TURBOPACK__default__export__
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
@@ -311,15 +313,15 @@ const ContactPage = ()=>{
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$PageMeta$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PageMeta"], {
-                title: "Contact Us — Maitri AI",
-                description: "Get in touch with Maitri AI to book a demo, ask questions, or discuss your WhatsApp marketing and automation needs."
+                title: "Contact Us — Pragati AI",
+                description: "Get in touch with Pragati AI to book a demo, ask questions, or discuss your WhatsApp marketing and automation needs."
             }, void 0, false, {
                 fileName: "[project]/src/pages/ContactPage.tsx",
                 lineNumber: 36,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "bg-[#F5F8FF] py-16 lg:py-20 border-b border-[#E5EAF2]",
+                className: "bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$SectionHeader$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SectionHeader"], {
@@ -351,7 +353,7 @@ const ContactPage = ()=>{
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     className: "font-display text-2xl font-bold text-[#101B35]",
-                                    children: "Connect With Maitri AI"
+                                    children: "Connect With Pragati AI"
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/ContactPage.tsx",
                                     lineNumber: 55,
@@ -359,7 +361,7 @@ const ContactPage = ()=>{
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "text-sm text-[#64748B] leading-relaxed",
-                                    children: "Share your requirements and our team will help you explore how Maitri AI fits your business workflows."
+                                    children: "Share your requirements and our team will help you explore how Pragati AI fits your business workflows."
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/ContactPage.tsx",
                                     lineNumber: 58,
@@ -371,7 +373,7 @@ const ContactPage = ()=>{
                                         {
                                             icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$mail$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Mail$3e$__["Mail"],
                                             label: 'Email (Placeholder)',
-                                            value: 'hello@maitriai.example.com'
+                                            value: 'hello@pragatiai.example.com'
                                         },
                                         {
                                             icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"],
@@ -389,7 +391,7 @@ const ContactPage = ()=>{
                                             className: "flex items-start gap-3 rounded-xl border border-[#E5EAF2] bg-[#FAFBFD] p-4",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
-                                                    className: "h-5 w-5 text-[#1769FF] shrink-0 mt-0.5"
+                                                    className: "h-5 w-5 text-[#16A34A] shrink-0 mt-0.5"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/ContactPage.tsx",
                                                     lineNumber: 86,
@@ -536,7 +538,7 @@ const ContactPage = ()=>{
                                                                     name: e.target.value
                                                                 }),
                                                             placeholder: "Your full name",
-                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#1769FF] focus:outline-none"
+                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/ContactPage.tsx",
                                                             lineNumber: 146,
@@ -566,7 +568,7 @@ const ContactPage = ()=>{
                                                                     email: e.target.value
                                                                 }),
                                                             placeholder: "you@company.com",
-                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#1769FF] focus:outline-none"
+                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/ContactPage.tsx",
                                                             lineNumber: 160,
@@ -605,7 +607,7 @@ const ContactPage = ()=>{
                                                                     company: e.target.value
                                                                 }),
                                                             placeholder: "Your company",
-                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#1769FF] focus:outline-none"
+                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/ContactPage.tsx",
                                                             lineNumber: 177,
@@ -635,7 +637,7 @@ const ContactPage = ()=>{
                                                                     phone: e.target.value
                                                                 }),
                                                             placeholder: "+1 555 000 0000",
-                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#1769FF] focus:outline-none"
+                                                            className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/ContactPage.tsx",
                                                             lineNumber: 191,
@@ -671,7 +673,7 @@ const ContactPage = ()=>{
                                                             message: e.target.value
                                                         }),
                                                     placeholder: "Tell us about your WhatsApp marketing or automation goals...",
-                                                    className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#1769FF] focus:outline-none"
+                                                    className: "w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/ContactPage.tsx",
                                                     lineNumber: 207,
@@ -730,6 +732,7 @@ const ContactPage = ()=>{
 };
 _s(ContactPage, "S2qNuJHXtUzHqOx82ZBngAMimzc=");
 _c = ContactPage;
+const __TURBOPACK__default__export__ = ContactPage;
 var _c;
 __turbopack_context__.k.register(_c, "ContactPage");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {

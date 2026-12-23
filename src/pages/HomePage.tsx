@@ -26,6 +26,7 @@ import {
   MessageSquare,
 } from 'lucide-react';
 import { Button } from '../components/ui/Button';
+import { openDemoModal } from '../components/ui/BookDemoModal';
 import { Reveal } from '../components/ui/Reveal';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { HeroDashboardMockup } from '../components/mockups/HeroDashboardMockup';
@@ -419,13 +420,13 @@ export const HomePage: React.FC = () => {
           <polygon points="16,20 34,0 20,25" fill="#16A34A" />
         </g>
         <path d="M588 224 C 685 224, 705 82, 800 82" stroke="#22C55E" strokeWidth="1.5" />
-        <circle r="2.5" fill="#22C55E" style={{ offsetPath: "path('M588 224 C 685 224, 705 82, 800 82')", animation: 'flowDot 2s linear infinite' }} />
+        <circle r="2.5" fill="#22C55E" className="flow-dot-1" />
         <path d="M588 224 C 685 224, 705 154, 800 154" stroke="#22C55E" strokeWidth="1.5" />
-        <circle r="2.5" fill="#22C55E" style={{ offsetPath: "path('M588 224 C 685 224, 705 154, 800 154')", animation: 'flowDot 2.2s linear 0.4s infinite' }} />
+        <circle r="2.5" fill="#22C55E" className="flow-dot-2" />
         <path d="M588 224 C 665 224, 695 259, 760 259" stroke="#22C55E" strokeWidth="1.5" />
-        <circle r="2.5" fill="#22C55E" style={{ offsetPath: "path('M588 224 C 665 224, 695 259, 760 259')", animation: 'flowDot 1.8s linear 0.2s infinite' }} />
+        <circle r="2.5" fill="#22C55E" className="flow-dot-3" />
         <path d="M588 224 C 685 224, 705 364, 800 364" stroke="#22C55E" strokeWidth="1.5" />
-        <circle r="2.5" fill="#22C55E" style={{ offsetPath: "path('M588 224 C 685 224, 705 364, 800 364')", animation: 'flowDot 2.4s linear 0.6s infinite' }} />
+        <circle r="2.5" fill="#22C55E" className="flow-dot-4" />
       </svg>
     ),
     []
@@ -456,63 +457,8 @@ export const HomePage: React.FC = () => {
         {/* Subtle SaaS Dot Grid Pattern */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-[0.07]"
-          style={{
-            backgroundImage: 'radial-gradient(#16A34A 1px, transparent 1px)',
-            backgroundSize: '24px 24px',
-          }}
+          className="pointer-events-none absolute inset-0 opacity-[0.07] bg-dot-grid"
         />
-        <style>{`
-          @keyframes floatSlow {
-            0%, 100% { transform: translateY(0px) rotate(-2deg); }
-            50% { transform: translateY(-8px) rotate(-2deg); }
-          }
-          @keyframes floatSlowRight {
-            0%, 100% { transform: translateY(0px) rotate(2deg); }
-            50% { transform: translateY(-8px) rotate(2deg); }
-          }
-          @keyframes dashFlow {
-            to { stroke-dashoffset: -32; }
-          }
-          @keyframes flowDot {
-            0% { offset-distance: 0%; }
-            100% { offset-distance: 100%; }
-          }
-          @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-          }
-          @keyframes stepFill {
-            from { width: 0%; }
-            to { width: 100%; }
-          }
-          @keyframes auroraSweep {
-            0%, 100% { transform: translate(-50%, 0) scale(1); opacity: 0.45; }
-            50% { transform: translate(-45%, -18px) scale(1.08); opacity: 0.75; }
-          }
-          @keyframes shimmerSweep {
-            0% { transform: translateX(-120%) skewX(-20deg); }
-            100% { transform: translateX(220%) skewX(-20deg); }
-          }
-          @keyframes marqueeRTL {
-            0% { transform: translateX(0%); }
-            100% { transform: translateX(-50%); }
-          }
-          .animate-float-left { animation: floatSlow 5s ease-in-out infinite; }
-          .animate-float-left-delayed { animation: floatSlow 6s ease-in-out 1.2s infinite; }
-          .animate-float-right { animation: floatSlowRight 5.5s ease-in-out 0.6s infinite; }
-          .animate-float-right-delayed { animation: floatSlowRight 6.2s ease-in-out 1.8s infinite; }
-          .animate-dash-flow { stroke-dasharray: 6 10; animation: dashFlow 1.8s linear infinite; }
-          .animate-fade-in-up { animation: fadeInUp 0.35s ease-out forwards; }
-          .animate-step-fill { animation: stepFill 2.4s linear forwards; }
-          .animate-tab-fill { animation: stepFill 3.5s linear forwards; }
-          .animate-aurora { animation: auroraSweep 8s ease-in-out infinite; }
-          .animate-shimmer { animation: shimmerSweep 2.8s ease-in-out infinite; }
-          .animate-marquee-rtl { display: flex; width: max-content; animation: marqueeRTL 22s linear infinite; }
-          .animate-marquee-rtl:hover { animation-play-state: paused; }
-          .no-scrollbar::-webkit-scrollbar { display: none; }
-          .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        `}</style>
 
         {/* Subtle Logo-themed Cyan & Royal Blue radial glows */}
         <div aria-hidden="true" className="pointer-events-none absolute -left-32 top-44 h-[420px] w-[420px] rounded-full bg-[#25D366]/15 blur-[120px]" />
@@ -556,13 +502,14 @@ export const HomePage: React.FC = () => {
               </span>
             </Link>
 
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2.5 rounded-full border border-[#CBD5E1] bg-white/90 px-6 py-2.5 text-sm font-semibold text-[#0B1226] shadow-sm transition-all hover:bg-white hover:border-[#94A3B8]"
+            <button
+              type="button"
+              onClick={openDemoModal}
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#CBD5E1] bg-white/90 px-6 py-2.5 text-sm font-semibold text-[#0B1226] shadow-sm transition-all hover:bg-white hover:border-[#94A3B8] cursor-pointer"
             >
               <span>Book a Demo</span>
               <Calendar className="h-4 w-4 text-[#475569]" />
-            </Link>
+            </button>
           </div>
 
           {/* External 5-Step Automation Tracker (Above Phone) */}
@@ -660,8 +607,8 @@ export const HomePage: React.FC = () => {
                     <span className="text-[10px] font-medium text-[#475569]">WhatsApp AI replying</span>
                     <span className="flex items-center gap-0.5">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" />
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300" />
                     </span>
                   </div>
                 </div>
@@ -669,12 +616,12 @@ export const HomePage: React.FC = () => {
 
               {/* Center iPhone Mockup */}
               <div className="lg:col-span-4 flex justify-center relative">
-                <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[330px] w-[330px] rounded-full border border-[#16A34A]/20 animate-ping" style={{ animationDuration: '3.5s' }} />
+                <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[330px] w-[330px] rounded-full border border-[#16A34A]/20 animate-ping anim-duration-3500" />
                 <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[390px] w-[390px] rounded-full border border-[#25D366]/15 animate-pulse" />
-                <div className="hidden lg:flex items-center gap-1.5 absolute -left-24 top-6 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#15803D] shadow-lg animate-bounce" style={{ animationDuration: '3.2s' }}>
+                <div className="hidden lg:flex items-center gap-1.5 absolute -left-24 top-6 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#15803D] shadow-lg animate-bounce anim-duration-3200">
                   <span className="h-2 w-2 rounded-full bg-[#25D366]" /><span>✓✓ Auto-Reply Sent</span>
                 </div>
-                <div className="hidden lg:flex items-center gap-1.5 absolute -right-24 bottom-12 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#16A34A] shadow-lg animate-bounce" style={{ animationDuration: '3.8s', animationDelay: '0.8s' }}>
+                <div className="hidden lg:flex items-center gap-1.5 absolute -right-24 bottom-12 z-20 rounded-full border border-[#DCFCE7] bg-white/95 px-3 py-1.5 text-[10px] font-bold text-[#16A34A] shadow-lg animate-bounce anim-duration-3800 anim-delay-800">
                   <Sparkles className="h-3 w-3 text-[#F59E0B]" /><span>Workflow Triggered</span>
                 </div>
                 <Sparkles className="hidden lg:block absolute -right-4 top-6 h-6 w-6 text-[#16A34A] fill-[#16A34A] animate-pulse" />
@@ -773,8 +720,8 @@ export const HomePage: React.FC = () => {
                           {aiSubStep === 0 && (
                             <div className="max-w-[45%] rounded-lg rounded-tl-none bg-white px-3 py-2 shadow-2xs flex items-center gap-1">
                               <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" />
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150" />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300" />
                             </div>
                           )}
                           {aiSubStep >= 1 && (
@@ -793,8 +740,8 @@ export const HomePage: React.FC = () => {
                           {aiSubStep === 2 && (
                             <div className="max-w-[45%] rounded-lg rounded-tl-none bg-white px-3 py-2 shadow-2xs flex items-center gap-1">
                               <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" />
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-150" />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] animate-bounce anim-delay-300" />
                             </div>
                           )}
                           {aiSubStep >= 3 && (
@@ -831,8 +778,8 @@ export const HomePage: React.FC = () => {
                       <div className="animate-fade-in-up absolute inset-0 z-30 flex flex-col items-center justify-center bg-white p-4 text-center overflow-hidden">
                         <span className="absolute left-6 top-16 h-2 w-2 rounded-full bg-[#25D366] animate-ping" />
                         <span className="absolute right-8 top-20 h-2 w-2 rounded-full bg-[#16A34A] animate-bounce" />
-                        <span className="absolute left-10 bottom-16 h-2 w-2 rounded-full bg-[#F59E0B] animate-bounce" style={{ animationDelay: '0.3s' }} />
-                        <span className="absolute right-7 bottom-14 h-2 w-2 rounded-full bg-[#25D366] animate-ping" style={{ animationDelay: '0.5s' }} />
+                        <span className="absolute left-10 bottom-16 h-2 w-2 rounded-full bg-[#F59E0B] animate-bounce anim-delay-300" />
+                        <span className="absolute right-7 bottom-14 h-2 w-2 rounded-full bg-[#25D366] animate-ping anim-delay-500" />
                         <div className="relative flex items-center justify-center">
                           <span className="absolute h-20 w-20 rounded-full bg-[#25D366]/20 animate-ping" />
                           <span className="absolute h-16 w-16 rounded-full bg-[#25D366]/15 animate-pulse" />
@@ -872,8 +819,8 @@ export const HomePage: React.FC = () => {
                     </div>
                     <div className="flex items-end gap-1 h-8">
                       <span className="w-1.5 rounded-t bg-[#86EFAC] h-3 animate-pulse" />
-                      <span className="w-1.5 rounded-t bg-[#4ADE80] h-5 animate-pulse" style={{ animationDelay: '0.2s' }} />
-                      <span className="w-1.5 rounded-t bg-[#16A34A] h-7 animate-pulse" style={{ animationDelay: '0.4s' }} />
+                      <span className="w-1.5 rounded-t bg-[#4ADE80] h-5 animate-pulse anim-delay-200" />
+                      <span className="w-1.5 rounded-t bg-[#16A34A] h-7 animate-pulse anim-delay-400" />
                       <span className="ml-1.5 rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-bold text-[#15803D]">↑ +62%</span>
                     </div>
                   </div>
@@ -1184,8 +1131,8 @@ export const HomePage: React.FC = () => {
                 {replyTypedChars === 0 ? (
                   <div className="flex items-center gap-1.5 mx-auto">
                     <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150" />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300" />
                   </div>
                 ) : (
                   <>
@@ -1218,8 +1165,8 @@ export const HomePage: React.FC = () => {
                 {replyTypedChars === 0 ? (
                   <div className="flex items-center gap-1.5 mx-auto">
                     <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150" />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300" />
                   </div>
                 ) : (
                   <>
@@ -1252,8 +1199,8 @@ export const HomePage: React.FC = () => {
                 {replyTypedChars === 0 ? (
                   <div className="flex items-center gap-1.5 mx-auto">
                     <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150" />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300" />
                   </div>
                 ) : (
                   <>
@@ -1285,8 +1232,8 @@ export const HomePage: React.FC = () => {
                 {replyTypedChars === 0 ? (
                   <div className="flex items-center gap-1.5 mx-auto">
                     <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.15s' }} />
-                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce" style={{ animationDelay: '0.3s' }} />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-150" />
+                    <span className="h-2 w-2 rounded-full bg-[#22C55E] animate-bounce anim-delay-300" />
                   </div>
                 ) : (
                   <>
@@ -1834,7 +1781,7 @@ export const HomePage: React.FC = () => {
                 Get Started
                 <ArrowRight className="h-4 w-4" />
               </Button>
-              <Button variant="white" size="lg" to="/contact">
+              <Button variant="white" size="lg" onClick={openDemoModal}>
                 Book a Demo
               </Button>
             </div>

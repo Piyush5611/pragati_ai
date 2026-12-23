@@ -21,8 +21,11 @@ import {
   HelpCircle,
   Info,
   Home,
+  UtensilsCrossed,
+  Car,
 } from 'lucide-react';
 import { Logo } from '../ui/Logo';
+import { BookDemoModal, openDemoModal } from '../ui/BookDemoModal';
 import { Button } from '../ui/Button';
 
 interface DropdownItem {
@@ -95,6 +98,18 @@ const solutionItems: DropdownItem[] = [
     description: 'Manage client WhatsApp campaigns',
     to: '/solutions#agencies',
     icon: <Briefcase className="h-4 w-4 text-[#1769FF]" />,
+  },
+  {
+    label: 'Restaurants & Cafes',
+    description: 'Table bookings, menus & order updates',
+    to: '/solutions#restaurants',
+    icon: <UtensilsCrossed className="h-4 w-4 text-[#1769FF]" />,
+  },
+  {
+    label: 'Automobile',
+    description: 'Test drives, service reminders & leads',
+    to: '/solutions#automobile',
+    icon: <Car className="h-4 w-4 text-[#1769FF]" />,
   },
 ];
 
@@ -201,120 +216,150 @@ export const Navbar: React.FC = () => {
   const isHome = pathname === '/';
 
   return (
-    <header
-      ref={navRef}
-      className={`${isHome ? 'fixed top-0 left-0 right-0' : 'sticky top-0'
-        } z-50 w-full transition-all duration-200 ${scrolled
-          ? 'bg-[#ffffffb5] backdrop-blur-md border-b border-[#E5EAF2] shadow-xs'
-          : isHome
-            ? 'bg-transparent border-b border-transparent'
-            : 'bg-white/90 backdrop-blur-sm border-b border-transparent'
-        }`}
-    >
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" aria-label="Pragati AI Home">
-          <Logo />
-        </Link>
-
-        {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
-          {renderDropdown('Platform', platformItems)}
-          {renderDropdown('Solutions', solutionItems)}
-          <Link
-            href="/integrations"
-            className="px-3 py-2 text-sm font-medium text-[#111827] hover:text-[#1769FF] transition-colors"
-          >
-            Integrations
+    <>
+      <header
+        ref={navRef}
+        className={`${isHome ? 'fixed top-0 left-0 right-0' : 'sticky top-0'
+          } z-50 w-full transition-all duration-200 ${scrolled
+            ? 'bg-[#ffffffb5] backdrop-blur-md border-b border-[#E5EAF2] shadow-xs'
+            : isHome
+              ? 'bg-transparent border-b border-transparent'
+              : 'bg-white/90 backdrop-blur-sm border-b border-transparent'
+          }`}
+      >
+        <div className="relative mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+          <Link href="/" aria-label="Pragati AI Home">
+            <Logo />
           </Link>
-          <Link
-            href="/pricing"
-            className="px-3 py-2 text-sm font-medium text-[#111827] hover:text-[#1769FF] transition-colors"
-          >
-            Pricing
-          </Link>
-          {renderDropdown('Resources', resourceItems)}
-        </nav>
 
-        {/* Desktop Right Actions */}
-        <div className="hidden lg:flex items-center gap-3">
-          <Link
-            href="/contact"
-            className="px-3 py-2 text-sm font-semibold text-[#101B35] hover:text-[#1769FF] transition-colors"
-          >
-            Login
-          </Link>
-          <Button variant="outline" size="sm" to="/contact">
-            Book a Demo
-          </Button>
-          <Button variant="primary" size="sm" to="/contact">
-            Get Started
-          </Button>
-        </div>
+            {/* Desktop Nav */}
+            <nav
+              className="hidden lg:flex items-center gap-1 lg:absolute lg:left-1/2 lg:-translate-x-1/2"
+              aria-label="Main navigation"
+            >
+              {renderDropdown('Platform', platformItems)}
+              {renderDropdown('Solutions', solutionItems)}
+              <Link
+                href="/pricing"
+                className="px-3 py-2 text-sm font-medium text-[#111827] hover:text-[#1769FF] transition-colors"
+              >
+                Pricing
+              </Link>
+              {renderDropdown('Resources', resourceItems)}
+            </nav>
 
-        {/* Mobile & Tablet Right Actions: Get a Demo + Menu Button */}
-        <div className="lg:hidden flex items-center gap-2">
-          <Button variant="primary" size="sm" to="/contact">
-            Get a Demo
-          </Button>
-          <button
-            type="button"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle navigation menu"
-            aria-expanded={mobileOpen}
-            className="inline-flex items-center justify-center rounded-xl border border-[#E5EAF2] p-2 text-[#101B35] hover:bg-[#F0FDF4] cursor-pointer"
-          >
-            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile Drawer */}
-      {mobileOpen && (
-        <div className="lg:hidden border-t border-[#E5EAF2] bg-white px-4 py-5 shadow-lg max-h-[82vh] overflow-y-auto">
-          <div className="space-y-4">
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B] px-2 mb-1.5">
-                Platform
-              </div>
-              <div className="grid grid-cols-1 gap-1">
-                {platformItems.map((item) => (
-                  <Link
-                    key={item.label}
-                    href={item.to}
-                    className="flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-[#101B35] hover:bg-[#F5F8FF]"
-                  >
-                    {item.icon}
-                    {item.label}
-                  </Link>
-                ))}
-              </div>
+            {/* Desktop Right Actions */}
+            <div className="hidden lg:flex items-center gap-3">
+              <Link
+                href="/contact"
+                className="px-3 py-2 text-sm font-semibold text-[#101B35] hover:text-[#1769FF] transition-colors"
+              >
+                Login
+              </Link>
+              <Button variant="outline" size="sm" onClick={openDemoModal}>
+                Book a Demo
+              </Button>
+              <Button variant="primary" size="sm" to="/contact">
+                Get Started
+              </Button>
             </div>
 
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B] px-2 mb-1.5">
-                Solutions
+            {/* Mobile & Tablet Right Actions: Get a Demo + Menu Button */}
+            <div className="lg:hidden flex items-center gap-2">
+              <Button variant="primary" size="sm" onClick={openDemoModal}>
+                Get a Demo
+              </Button>
+              <button
+                type="button"
+                onClick={() => setMobileOpen(!mobileOpen)}
+                aria-label="Toggle navigation menu"
+                aria-expanded={mobileOpen}
+                className="inline-flex items-center justify-center rounded-xl border border-[#E5EAF2] p-2 text-[#101B35] hover:bg-[#F0FDF4] cursor-pointer"
+              >
+                {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              </button>
+            </div>
+        </div>
+
+        {/* Mobile Drawer */}
+        {mobileOpen && (
+          <div className="lg:hidden border-t border-[#E5EAF2] bg-white px-4 py-5 shadow-lg max-h-[82vh] overflow-y-auto">
+            <div className="space-y-4">
+              <div>
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B] px-2 mb-1.5">
+                  Platform
+                </div>
+                <div className="grid grid-cols-1 gap-1">
+                  {platformItems.map((item) => (
+                    <Link
+                      key={item.label}
+                      href={item.to}
+                      className="flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-[#101B35] hover:bg-[#F5F8FF]"
+                    >
+                      {item.icon}
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
               </div>
-              <div className="grid grid-cols-1 gap-1">
-                {solutionItems.map((item) => (
-                  <Link
-                    key={item.label}
-                    href={item.to}
-                    className="flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-[#101B35] hover:bg-[#F5F8FF]"
-                  >
-                    {item.icon}
-                    {item.label}
-                  </Link>
-                ))}
+
+              <div>
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B] px-2 mb-1.5">
+                  Solutions
+                </div>
+                <div className="grid grid-cols-1 gap-1">
+                  {solutionItems.map((item) => (
+                    <Link
+                      key={item.label}
+                      href={item.to}
+                      className="flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-[#101B35] hover:bg-[#F5F8FF]"
+                    >
+                      {item.icon}
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="border-t border-[#E5EAF2] pt-3 space-y-1">
+                <Link
+                  href="/pricing"
+                  className="block rounded-xl px-2.5 py-2 text-sm font-semibold text-[#101B35] hover:bg-[#F5F8FF]"
+                >
+                  Pricing
+                </Link>
+                <Link
+                  href="/about"
+                  className="block rounded-xl px-2.5 py-2 text-sm font-semibold text-[#101B35] hover:bg-[#F5F8FF]"
+                >
+                  About Us
+                </Link>
+                <Link
+                  href="/contact"
+                  className="block rounded-xl px-2.5 py-2 text-sm font-semibold text-[#101B35] hover:bg-[#F5F8FF]"
+                >
+                  Contact Us
+                </Link>
+              </div>
+
+              <div className="border-t border-[#E5EAF2] pt-4 flex flex-col gap-2.5">
+                <Button
+                  variant="outline"
+                  onClick={() => {
+                    setMobileOpen(false);
+                    openDemoModal();
+                  }}
+                  className="w-full"
+                >
+                  Book a Demo
+                </Button>
+                <Button variant="primary" to="/contact" className="w-full">
+                  Get Started
+                </Button>
               </div>
             </div>
 
             <div className="border-t border-[#E5EAF2] pt-3 space-y-1">
-              <Link
-                href="/integrations"
-                className="block rounded-xl px-2.5 py-2 text-sm font-semibold text-[#101B35] hover:bg-[#F5F8FF]"
-              >
-                Integrations
-              </Link>
               <Link
                 href="/pricing"
                 className="block rounded-xl px-2.5 py-2 text-sm font-semibold text-[#101B35] hover:bg-[#F5F8FF]"
@@ -336,7 +381,14 @@ export const Navbar: React.FC = () => {
             </div>
 
             <div className="border-t border-[#E5EAF2] pt-4 flex flex-col gap-2.5">
-              <Button variant="outline" to="/contact" className="w-full">
+              <Button
+                variant="outline"
+                onClick={() => {
+                  setMobileOpen(false);
+                  openDemoModal();
+                }}
+                className="w-full"
+              >
                 Book a Demo
               </Button>
               <Button variant="primary" to="/contact" className="w-full">
@@ -344,8 +396,8 @@ export const Navbar: React.FC = () => {
               </Button>
             </div>
           </div>
-        </div>
-      )}
+        )}
+      </header>
       {/* Mobile & Tablet Fixed Bottom Navigation Bar */}
       <nav
         aria-label="Mobile bottom navigation"
@@ -365,9 +417,8 @@ export const Navbar: React.FC = () => {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[10px] font-semibold transition-colors ${
-                  active ? 'text-[#16A34A] bg-[#F0FDF4]' : 'text-[#64748B] hover:text-[#16A34A]'
-                }`}
+                className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[10px] font-semibold transition-colors ${active ? 'text-[#16A34A] bg-[#F0FDF4]' : 'text-[#64748B] hover:text-[#16A34A]'
+                  }`}
               >
                 <Icon className="h-4 w-4" />
                 <span>{item.label}</span>
@@ -376,6 +427,7 @@ export const Navbar: React.FC = () => {
           })}
         </div>
       </nav>
-    </header>
+      <BookDemoModal />
+    </>
   );
 };

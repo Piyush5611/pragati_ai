@@ -87,17 +87,60 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$B
 ;
 ;
 const metadata = {
-    title: "Maitri AI — AI-Powered WhatsApp Marketing & Automation Platform",
-    description: "Turn every WhatsApp conversation into business growth. Manage, automate, and scale your WhatsApp marketing campaigns and customer communication with Maitri AI.",
+    metadataBase: new URL("https://pragatiai.kalaakchar.in"),
+    title: {
+        default: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
+        template: "%s | Pragati AI"
+    },
+    description: "Turn every WhatsApp conversation into business growth. Manage, automate, and scale your WhatsApp marketing campaigns, AI chatbots, and customer communication with Pragati AI.",
+    keywords: [
+        "Pragati AI",
+        "WhatsApp Marketing",
+        "WhatsApp Automation",
+        "WhatsApp Business API",
+        "AI Chatbot for WhatsApp",
+        "Bulk WhatsApp Campaigns",
+        "WhatsApp CRM"
+    ],
+    alternates: {
+        canonical: "/"
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1
+        }
+    },
     icons: {
-        icon: "/images/maitri-icon.png",
-        apple: "/images/maitri-icon.png"
+        icon: "/images/Pragati-icon.png",
+        apple: "/images/Pragati-icon.png"
     },
     openGraph: {
-        title: "Maitri AI — AI-Powered WhatsApp Marketing & Automation Platform",
-        description: "From marketing campaigns to AI-powered customer conversations, manage, automate and scale your WhatsApp communication with Maitri AI.",
+        title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
+        description: "From marketing campaigns to AI-powered customer conversations, manage, automate and scale your WhatsApp communication with Pragati AI.",
         type: "website",
-        url: "https://maitriai.example.com/"
+        url: "https://pragatiai.kalaakchar.in/",
+        siteName: "Pragati AI",
+        images: [
+            {
+                url: "/images/Pragati-logo.png",
+                width: 1200,
+                height: 630,
+                alt: "Pragati AI — WhatsApp Marketing & Automation Platform"
+            }
+        ]
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
+        description: "Automate WhatsApp marketing campaigns, AI chatbots, and customer engagement with Pragati AI.",
+        images: [
+            "/images/Pragati-logo.png"
+        ]
     }
 };
 function RootLayout({ children }) {
@@ -109,7 +152,7 @@ function RootLayout({ children }) {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$Navbar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Navbar"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 43,
+                    lineNumber: 85,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -117,28 +160,28 @@ function RootLayout({ children }) {
                     children: children
                 }, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 44,
+                    lineNumber: 86,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$Footer$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Footer"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 45,
+                    lineNumber: 87,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$BackToTop$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["BackToTop"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 46,
+                    lineNumber: 88,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/layout.tsx",
-            lineNumber: 42,
+            lineNumber: 84,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/layout.tsx",
-        lineNumber: 38,
+        lineNumber: 80,
         columnNumber: 5
     }, this);
 }

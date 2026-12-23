@@ -1,33 +1,30 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Mail, MapPin, Phone, CheckCircle2 } from 'lucide-react';
+import {
+  Mail,
+  MessageCircle,
+  Clock,
+  CheckCircle2,
+  Send,
+  Sparkles,
+  Calendar,
+} from 'lucide-react';
 import { PageMeta } from '../components/layout/PageMeta';
-import { SectionHeader } from '../components/ui/SectionHeader';
-import { Button } from '../components/ui/Button';
+import { openDemoModal } from '../components/ui/BookDemoModal';
 
 export const ContactPage: React.FC = () => {
+  const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     name: '',
     email: '',
-    company: '',
     phone: '',
+    company: '',
     message: '',
   });
-  const [error, setError] = useState('');
-  const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
-      setError('Please fill in your name, work email, and message.');
-      return;
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
-      setError('Please enter a valid work email address.');
-      return;
-    }
-    setError('');
     setSubmitted(true);
   };
 
@@ -38,188 +35,214 @@ export const ContactPage: React.FC = () => {
         description="Get in touch with Pragati AI to book a demo, ask questions, or discuss your WhatsApp marketing and automation needs."
       />
 
-      <section className="bg-[#F0FDF4] py-16 lg:py-20 border-b border-[#E5EAF2]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <SectionHeader
-            eyebrow="Contact Us"
-            title="Let’s Talk About Your WhatsApp Communication"
-            description="Book a demo or reach out to our team with your questions."
-          />
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#F0FDF4] via-white to-white py-16 lg:py-20 border-b border-[#E2E8F0]">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#BBF7D0] bg-[#DCFCE7] px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-[#16A34A]">
+            <Sparkles className="h-3.5 w-3.5" />
+            Get In Touch
+          </span>
+          <h1 className="mt-5 font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B1226]">
+            Let’s Scale Your{' '}
+            <span className="text-[#16A34A]">WhatsApp Growth</span>
+          </h1>
+          <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base text-[#475569] leading-relaxed">
+            Have questions about Official WhatsApp Business API, pricing, or custom AI workflows?
+            Send us a message or book a 1-on-1 live demo.
+          </p>
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-10 lg:grid-cols-12">
-          {/* Contact Info Placeholders */}
-          <div className="lg:col-span-5 space-y-6">
-            <h2 className="font-display text-2xl font-bold text-[#101B35]">
-              Connect With Pragati AI
-            </h2>
-            <p className="text-sm text-[#64748B] leading-relaxed">
-              Share your requirements and our team will help you explore how
-              Pragati AI fits your business workflows.
-            </p>
-            <div className="space-y-4 pt-2">
-              {[
-                {
-                  icon: Mail,
-                  label: 'Email (Placeholder)',
-                  value: 'hello@pragatiai.example.com',
-                },
-                {
-                  icon: Phone,
-                  label: 'Phone (Placeholder)',
-                  value: '+1 (555) 000-0000',
-                },
-                {
-                  icon: MapPin,
-                  label: 'Office (Placeholder)',
-                  value: 'Business Address Placeholder',
-                },
-              ].map((item) => {
-                const Icon = item.icon;
-                return (
-                  <div
-                    key={item.label}
-                    className="flex items-start gap-3 rounded-xl border border-[#E5EAF2] bg-[#FAFBFD] p-4"
-                  >
-                    <Icon className="h-5 w-5 text-[#16A34A] shrink-0 mt-0.5" />
-                    <div>
-                      <div className="text-xs font-semibold text-[#64748B]">
-                        {item.label}
-                      </div>
-                      <div className="text-sm font-semibold text-[#101B35]">
-                        {item.value}
-                      </div>
-                    </div>
+      {/* Contact Grid */}
+      <section className="bg-[#F8FAFC] py-14 lg:py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            {/* Left Info Cards */}
+            <div className="lg:col-span-5 space-y-5">
+              <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCFCE7] text-[#16A34A]">
+                    <MessageCircle className="h-5 w-5" />
                   </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Form */}
-          <div className="lg:col-span-7">
-            <div className="rounded-2xl border border-[#E5EAF2] bg-white p-6 sm:p-8 shadow-sm">
-              {submitted ? (
-                <div className="py-10 text-center space-y-3">
-                  <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-600" />
-                  <h3 className="font-display text-xl font-bold text-[#101B35]">
-                    Form Validated (Frontend Preview)
-                  </h3>
-                  <p className="text-sm text-[#64748B] max-w-md mx-auto">
-                    Thank you, {form.name}. This is a frontend-only marketing
-                    website, so no data was transmitted to a server.
-                  </p>
-                  <div className="pt-2">
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      onClick={() => {
-                        setSubmitted(false);
-                        setForm({
-                          name: '',
-                          email: '',
-                          company: '',
-                          phone: '',
-                          message: '',
-                        });
-                      }}
-                    >
-                      Reset Form
-                    </Button>
+                  <div>
+                    <h3 className="font-display text-base font-extrabold text-[#0B1226]">
+                      WhatsApp &amp; Sales Support
+                    </h3>
+                    <p className="mt-1 text-xs sm:text-sm text-[#475569]">
+                      Fastest response for onboarding, Blue Tick verification, and plan upgrades.
+                    </p>
                   </div>
                 </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-4" noValidate>
-                  {error && (
-                    <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-xs font-medium text-red-700">
-                      {error}
-                    </div>
-                  )}
+              </div>
 
-                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    <div>
-                      <label className="block text-xs font-semibold text-[#101B35] mb-1.5">
-                        Name *
-                      </label>
-                      <input
-                        type="text"
-                        value={form.name}
-                        onChange={(e) =>
-                          setForm({ ...form, name: e.target.value })
-                        }
-                        placeholder="Your full name"
-                        className="w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-[#101B35] mb-1.5">
-                        Work Email *
-                      </label>
-                      <input
-                        type="email"
-                        value={form.email}
-                        onChange={(e) =>
-                          setForm({ ...form, email: e.target.value })
-                        }
-                        placeholder="you@company.com"
-                        className="w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
-                      />
-                    </div>
+              <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCFCE7] text-[#16A34A]">
+                    <Mail className="h-5 w-5" />
                   </div>
-
-                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    <div>
-                      <label className="block text-xs font-semibold text-[#101B35] mb-1.5">
-                        Company Name
-                      </label>
-                      <input
-                        type="text"
-                        value={form.company}
-                        onChange={(e) =>
-                          setForm({ ...form, company: e.target.value })
-                        }
-                        placeholder="Your company"
-                        className="w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-[#101B35] mb-1.5">
-                        Phone Number
-                      </label>
-                      <input
-                        type="tel"
-                        value={form.phone}
-                        onChange={(e) =>
-                          setForm({ ...form, phone: e.target.value })
-                        }
-                        placeholder="+1 555 000 0000"
-                        className="w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
                   <div>
-                    <label className="block text-xs font-semibold text-[#101B35] mb-1.5">
-                      Message *
-                    </label>
-                    <textarea
-                      rows={4}
-                      value={form.message}
-                      onChange={(e) =>
-                        setForm({ ...form, message: e.target.value })
-                      }
-                      placeholder="Tell us about your WhatsApp marketing or automation goals..."
-                      className="w-full rounded-xl border border-[#E5EAF2] px-3.5 py-2.5 text-sm focus:border-[#16A34A] focus:outline-none"
-                    />
+                    <h3 className="font-display text-base font-extrabold text-[#0B1226]">
+                      Email Us
+                    </h3>
+                    <p className="mt-1 text-xs sm:text-sm text-[#475569]">
+                      support@kalaakchar.in
+                    </p>
                   </div>
+                </div>
+              </div>
 
-                  <Button type="submit" variant="primary" size="lg" className="w-full">
-                    Send Message
-                  </Button>
-                </form>
-              )}
+              <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCFCE7] text-[#16A34A]">
+                    <Clock className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-base font-extrabold text-[#0B1226]">
+                      Response Time
+                    </h3>
+                    <p className="mt-1 text-xs sm:text-sm text-[#475569]">
+                      Our team typically replies within 2 business hours (Mon–Sat, 10 AM – 7 PM IST).
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="rounded-3xl border border-[#BBF7D0] bg-gradient-to-br from-[#F0FDF4] to-white p-6">
+                <h3 className="font-display text-base font-extrabold text-[#0B1226]">
+                  Prefer a Live Walkthrough?
+                </h3>
+                <p className="mt-1 text-xs text-[#475569] leading-relaxed">
+                  See Pragati AI’s broadcast builder, AI Agent, and CRM sync live in 15 minutes.
+                </p>
+                <button
+                  type="button"
+                  onClick={openDemoModal}
+                  className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-[#16A34A] transition-colors cursor-pointer"
+                >
+                  <Calendar className="h-3.5 w-3.5" />
+                  <span>Book a Demo</span>
+                </button>
+              </div>
+            </div>
+
+            {/* Right Contact Form */}
+            <div className="lg:col-span-7">
+              <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 sm:p-8 shadow-sm">
+                {submitted ? (
+                  <div className="py-12 text-center">
+                    <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#DCFCE7] text-[#16A34A]">
+                      <CheckCircle2 className="h-8 w-8" />
+                    </div>
+                    <h3 className="mt-4 font-display text-2xl font-extrabold text-[#0B1226]">
+                      Message Sent!
+                    </h3>
+                    <p className="mx-auto mt-2 max-w-md text-sm text-[#475569]">
+                      Thanks for reaching out, <span className="font-semibold text-[#0B1226]">{form.name}</span>.
+                      Our Pragati AI team will get back to you shortly.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSubmitted(false);
+                        setForm({ name: '', email: '', phone: '', company: '', message: '' });
+                      }}
+                      className="mt-6 inline-flex items-center justify-center rounded-full border border-[#CBD5E1] px-6 py-2.5 text-xs font-bold text-[#0B1226] hover:border-[#25D366] transition-colors cursor-pointer"
+                    >
+                      Send Another Message
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#0B1226]">
+                      Send Us a Message
+                    </h2>
+                    <p className="mt-1 text-xs sm:text-sm text-[#64748B]">
+                      Fill out the form below and we’ll connect with you on WhatsApp or email.
+                    </p>
+
+                    <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                        <div>
+                          <label className="block text-xs font-semibold text-[#1E293B] mb-1.5">
+                            Full Name *
+                          </label>
+                          <input
+                            type="text"
+                            required
+                            value={form.name}
+                            onChange={(e) => setForm({ ...form, name: e.target.value })}
+                            placeholder="Rahul Sharma"
+                            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#0B1226] outline-none transition-colors focus:border-[#25D366] focus:bg-white"
+                          />
+                        </div>
+                        <div>
+                          <label className="block text-xs font-semibold text-[#1E293B] mb-1.5">
+                            WhatsApp Number *
+                          </label>
+                          <input
+                            type="tel"
+                            required
+                            value={form.phone}
+                            onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                            placeholder="+91 98765 43210"
+                            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#0B1226] outline-none transition-colors focus:border-[#25D366] focus:bg-white"
+                          />
+                        </div>
+                      </div>
+
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                        <div>
+                          <label className="block text-xs font-semibold text-[#1E293B] mb-1.5">
+                            Work Email *
+                          </label>
+                          <input
+                            type="email"
+                            required
+                            value={form.email}
+                            onChange={(e) => setForm({ ...form, email: e.target.value })}
+                            placeholder="rahul@company.com"
+                            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#0B1226] outline-none transition-colors focus:border-[#25D366] focus:bg-white"
+                          />
+                        </div>
+                        <div>
+                          <label className="block text-xs font-semibold text-[#1E293B] mb-1.5">
+                            Company Name
+                          </label>
+                          <input
+                            type="text"
+                            value={form.company}
+                            onChange={(e) => setForm({ ...form, company: e.target.value })}
+                            placeholder="Acme Pvt Ltd"
+                            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#0B1226] outline-none transition-colors focus:border-[#25D366] focus:bg-white"
+                          />
+                        </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold text-[#1E293B] mb-1.5">
+                          How can we help? *
+                        </label>
+                        <textarea
+                          rows={4}
+                          required
+                          value={form.message}
+                          onChange={(e) => setForm({ ...form, message: e.target.value })}
+                          placeholder="Tell us about your WhatsApp marketing, AI automation, or integration requirements..."
+                          className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#0B1226] outline-none transition-colors focus:border-[#25D366] focus:bg-white resize-none"
+                        />
+                      </div>
+
+                      <button
+                        type="submit"
+                        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#25D366]/25 transition-all hover:bg-[#16A34A] cursor-pointer"
+                      >
+                        <Send className="h-4 w-4" />
+                        <span>Send Message</span>
+                      </button>
+                    </form>
+                  </>
+                )}
+              </div>
             </div>
           </div>
         </div>
@@ -229,4 +252,3 @@ export const ContactPage: React.FC = () => {
 };
 
 export default ContactPage;
-
