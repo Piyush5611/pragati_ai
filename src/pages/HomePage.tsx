@@ -54,12 +54,26 @@ const featureTabs: {
   description: string;
   bullets: string[];
 }[] = [
+  {
+      key: 'scheduler',
+      label: 'Multiple WhatsApp Account',
+      icon: Calendar,
+      eyebrow: 'Multiple WhatsApp API Connections',
+      title: 'Connect & Manage Multiple WhatsApp Business Numbers.',
+      description:
+        'Link multiple Official WhatsApp Business API accounts in one unified workspace and manage teams, campaigns, and routing effortlessly.',
+      bullets: [
+        'Connect multiple WhatsApp Business API numbers',
+        'Unified inbox & campaign management per number',
+        'Scheduled messages with timezone awareness',
+      ],
+    },
     {
       key: 'campaigns',
       label: 'Broadcasts',
       icon: Send,
-      eyebrow: 'WhatsApp Marketing Campaigns',
-      title: 'Reach More Customers Make Every Message Count',
+      eyebrow: 'Bulk Messaging & Campaigns',
+      title: 'Reach More Customers. Make Every Message Count.',
       description:
         'Create and send targeted WhatsApp bulk campaigns with audience selection, live message previews, and flexible scheduling.',
       bullets: [
@@ -73,7 +87,7 @@ const featureTabs: {
       key: 'chatbot',
       label: 'AI Chatbot',
       icon: Bot,
-      eyebrow: 'AI Chatbot & Support',
+      eyebrow: 'Automated Customer Conversations',
       title: 'Conversations That Never Keep Your Customers Waiting.',
       description:
         'Deliver instant, accurate responses to customer questions 24/7, and hand off complex inquiries to your team seamlessly.',
@@ -86,12 +100,12 @@ const featureTabs: {
     },
     {
       key: 'automation',
-      label: 'Follow-ups',
+      label: 'AI Agent',
       icon: Workflow,
-      eyebrow: 'Automated Follow-ups',
+      eyebrow: 'Intelligent AI-Powered Assistance',
       title: 'Stay Connected Without Following Up Manually.',
       description:
-        'Build automated follow-up sequences that welcome new inquiries, send timely reminders, and keep every conversation moving.',
+        'Build intelligent AI Agent workflows that welcome new inquiries, answer product questions, and keep every conversation moving.',
       bullets: [
         'Automated welcome messages for new inquiries',
         'Smart reminders when customers do not reply',
@@ -100,12 +114,12 @@ const featureTabs: {
     },
     {
       key: 'contacts',
-      label: 'Contacts & CRM',
+      label: 'Smart Lead Detection',
       icon: Users,
-      eyebrow: 'Contact & Audience Management',
-      title: 'Know Your Audience. Communicate Smarter.',
+      eyebrow: 'Automatically Identify, Capture & Assign Leads',
+      title: 'Know Your Audience. Capture Every High-Intent Lead.',
       description:
-        'Organize your contacts into structured groups, apply custom labels, and send targeted messages to the right audience.',
+        'Automatically detect buying intent, organize contacts into structured groups, and assign leads to the right team member.',
       bullets: [
         'Centralized WhatsApp contact database',
         'Custom contact groups and audience segmentation',
@@ -113,24 +127,10 @@ const featureTabs: {
       ],
     },
     {
-      key: 'scheduler',
-      label: 'Scheduler',
-      icon: Calendar,
-      eyebrow: 'Campaign Scheduling',
-      title: 'Plan Your Campaigns. Let Automation Handle the Rest.',
-      description:
-        'Schedule WhatsApp broadcasts ahead of time, monitor upcoming campaign statuses, and keep your marketing calendar consistent.',
-      bullets: [
-        'Visual campaign calendar and queue',
-        'Scheduled messages with timezone awareness',
-        'Clear campaign status tracking',
-      ],
-    },
-    {
       key: 'analytics',
-      label: 'Analytics',
+      label: 'Analytics & Reporting',
       icon: BarChart3,
-      eyebrow: 'Analytics & Reporting',
+      eyebrow: 'Campaign Performance & Insights',
       title: 'Understand Every Campaign. Improve Every Result.',
       description:
         'Monitor delivery, read, and response analytics in one clear dashboard. Sample metrics shown are illustrative.',
