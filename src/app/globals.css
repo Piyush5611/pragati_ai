@@ -431,7 +431,7 @@ html {
   text-align: center;
   text-transform: lowercase;
   line-height: 1.2;
-  font-size: 22vw;
+  font-size: 16vw;
   background: linear-gradient(to bottom, rgba(74, 222, 128, 0.7), rgba(37, 211, 102, 0.5), rgba(0, 0, 0, 0.35));
   -webkit-background-clip: text;
   background-clip: text;
@@ -440,6 +440,6 @@ html {
 
 @media (min-width: 640px) {
   .site-footer-watermark {
-    font-size: 20vw;
+    font-size: 15vw;
   }
 }

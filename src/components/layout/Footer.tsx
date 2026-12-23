@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
       {/* Giant Watermark Wordmark */}
       <div className="site-footer-watermark-wrap">
         <div className={`${fredoka.className} site-footer-watermark`}>
-          pragati
+          pragati ai
         </div>
       </div>
     </footer>
