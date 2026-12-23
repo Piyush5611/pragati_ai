@@ -467,7 +467,7 @@ export const HomePage: React.FC = () => {
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
           {/* Top Pill */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#86EFAC]/70 bg-white/95 px-4 py-1.5 text-xs font-medium text-[#1E293B] shadow-[0_4px_20px_-4px_rgba(37,211,102,0.2)] backdrop-blur-md">
+          <div className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-[#86EFAC]/70 bg-white/95 px-3 sm:px-4 py-1.5 text-[10px] sm:text-xs font-medium text-[#1E293B] shadow-[0_4px_20px_-4px_rgba(37,211,102,0.2)] backdrop-blur-md whitespace-nowrap">
             <svg className="h-4 w-4 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
               <circle cx="16" cy="16" r="16" fill="#25D366" />
               <path d="M23.2 19.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.5-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#FFFFFF" />
