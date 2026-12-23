@@ -59,7 +59,7 @@ const featureTabs: {
       label: 'Broadcasts',
       icon: Send,
       eyebrow: 'WhatsApp Marketing Campaigns',
-      title: 'Reach More Customers. Make Every Message Count.',
+      title: 'Reach More Customers Make Every Message Count',
       description:
         'Create and send targeted WhatsApp bulk campaigns with audience selection, live message previews, and flexible scheduling.',
       bullets: [
@@ -477,9 +477,9 @@ export const HomePage: React.FC = () => {
 
           {/* Centered Headline */}
           <h1 className="mx-auto mt-5 max-w-3xl font-display text-4xl font-extrabold tracking-tight text-[#0B1226] sm:text-5xl lg:text-[54px] lg:leading-[1.12]">
-            Reach More Customers.
+            Reach More Customers
             <br />
-            Grow Faster with <span className="text-[#16A34A]">WhatsApp.</span>
+            Grow Faster with <span className="text-[#16A34A]">WhatsApp</span>
           </h1>
 
           {/* Subtitle */}
@@ -873,7 +873,7 @@ export const HomePage: React.FC = () => {
             <SectionHeader
               eyebrow="One Unified Platform"
               title="One Platform. Complete WhatsApp Marketing & Automation."
-              description="Explore how Pragati AI brings together broadcasts, AI chatbots, follow-up workflows, and analytics."
+              description="Explore how Pragati AI simplifies business marketing with bulk campaigns, automated replies, customer follow-ups, contact management and performance analytics — all in one place."
             />
           </Reveal>
 
