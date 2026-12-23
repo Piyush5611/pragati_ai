@@ -1016,7 +1016,7 @@ export const HomePage: React.FC = () => {
               </span>
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[#475569] leading-relaxed">
-              Reach the right audience, send personalized WhatsApp campaigns, automate customer engagement, and track business growth — all from one platform.
+              Reach more customers with personalized WhatsApp campaigns, automate customer conversations, identify potential leads and track your business performance - all from one easy-to-use platform.
             </p>
           </div>
           {/* Top Flow: Audience -> Broadcast Message -> 4 Replies */}
