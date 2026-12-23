@@ -1569,8 +1569,8 @@ export const HomePage: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Simple Campaign Management */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 flex flex-col items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 flex flex-col items-center justify-center">
                 <div className="w-[78%] rounded-2xl bg-white/80 p-3 shadow-xs border border-white flex items-center justify-between opacity-70 -mb-3">
                   <div className="flex items-center gap-2 text-[11px] text-[#64748B] font-medium">
                     <span className="h-3.5 w-3.5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center text-[9px]">✓</span>
@@ -1612,8 +1612,8 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 2: Smart Scheduling */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden flex items-end justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 overflow-hidden flex items-end justify-center">
                 <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
                   <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
                   <div className="text-[9px] text-[#64748B]">Thu, 20 February</div>
@@ -1658,8 +1658,8 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 3: Seamless Collaboration */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden flex items-end justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 overflow-hidden flex items-end justify-center">
                 <div className="w-[190px] rounded-t-[28px] border-[5px] border-b-0 border-[#0F172A] bg-white p-3 pb-6 shadow-lg">
                   <div className="mx-auto mb-2 h-3 w-12 rounded-full bg-[#0F172A]" />
                   <div className="text-[11px] font-bold text-[#0B1226]">My inbox</div>
@@ -1703,8 +1703,8 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 4: Real-Time Notifications */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 flex items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 flex items-center justify-center">
                 <div className="w-[88%] rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0]">
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#F0FDF4] text-[#16A34A] text-xs font-bold">
@@ -1798,7 +1798,7 @@ export const HomePage: React.FC = () => {
       {/* Final CTA */}
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-[#101B35] px-6 py-14 text-center text-white shadow-xl sm:px-12">
+          <div className="rounded-3xl border border-[#25D366]/30 bg-gradient-to-br from-[#035221] via-[#064E3B] to-[#000000] px-6 py-14 text-center text-white shadow-xl sm:px-12">
             <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
               Ready to Make Every WhatsApp Conversation Count?
             </h2>
