@@ -1798,11 +1798,11 @@ export const HomePage: React.FC = () => {
       {/* Final CTA */}
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl border border-[#25D366]/30 bg-gradient-to-br from-[#035221] via-[#064E3B] to-[#000000] px-6 py-14 text-center text-white shadow-xl sm:px-12">
-            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+          <div className="rounded-3xl border border-[#BBF7D0] bg-gradient-to-br from-[#F0FDF4] via-[#DCFCE7]/60 to-white px-6 py-14 text-center text-[#0B1226] shadow-[0_20px_50px_-15px_rgba(37,211,102,0.18)] sm:px-12">
+            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl text-[#0B1226]">
               Ready to Make Every WhatsApp Conversation Count?
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base text-slate-300">
+            <p className="mx-auto mt-4 max-w-xl text-base text-[#475569]">
               Bring your marketing and customer communication together with
               Pragati AI.
             </p>
@@ -1811,7 +1811,7 @@ export const HomePage: React.FC = () => {
                 Get Started
                 <ArrowRight className="h-4 w-4" />
               </Button>
-              <Button variant="white" size="lg" onClick={openDemoModal}>
+              <Button variant="outline" size="lg" onClick={openDemoModal}>
                 Book a Demo
               </Button>
             </div>
