@@ -1404,14 +1404,14 @@ export const HomePage: React.FC = () => {
               </span>{' '}
               Your WhatsApp
               <br />
-              Automation In{' '}
+              Campaign in{' '}
               <span className="inline-block rounded-md bg-[#DCFCE7] px-2.5 py-0.5 text-[#25D366]">
                 3 Simple Steps
               </span>
             </h2>
             <p className="mt-4 text-sm text-[#64748B] leading-relaxed">
-              Kickstart your WhatsApp marketing &amp; AI agent journey with ready-to-use
-              workflows. No waiting, no stress.
+              Create your message, choose your audience and launch your campaign. Reach the right
+              customers with just a few simple steps.
             </p>
           </div>
 
@@ -1419,7 +1419,7 @@ export const HomePage: React.FC = () => {
             {/* Step 1 */}
             <div className="relative">
               <div className="hidden md:flex items-center gap-1.5 mb-2 ml-16 text-xs font-medium text-[#64748B]">
-                <span>Step 1</span>
+                <span>Step 01</span>
                 <svg className="h-5 w-5 text-[#94A3B8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                   <path d="M4 6c6 0 10 4 10 12m0 0l-3-3m3 3l3-3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -1451,10 +1451,10 @@ export const HomePage: React.FC = () => {
                 </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
-                    Connect with us
+                    Create Your Template
                   </h3>
                   <p className="mt-1 text-xs text-[#64748B] leading-relaxed">
-                    Tell us your goals &amp; niche, we will match you with high-converting WhatsApp workflows.
+                    Create your WhatsApp message templates and personalize it for your customers.
                   </p>
                 </div>
               </div>
@@ -1501,15 +1501,15 @@ export const HomePage: React.FC = () => {
                 </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
-                    Choose your workflow
+                    Choose Your Audience
                   </h3>
                   <p className="mt-1 text-xs text-[#64748B] leading-relaxed">
-                    Browse through our available WhatsApp templates and pick one that aligns with your goals.
+                    Select contacts or customer segments for your campaign.
                   </p>
                 </div>
               </div>
               <div className="hidden md:flex items-center justify-center gap-1.5 mt-3 text-xs font-medium text-[#64748B]">
-                <span>Step 2</span>
+                <span>Step 02</span>
                 <svg className="h-5 w-5 text-[#94A3B8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                   <path d="M4 18c6 0 10-4 10-12m0 0l-3 3m3-3l3 3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -1522,7 +1522,7 @@ export const HomePage: React.FC = () => {
                 <svg className="h-5 w-5 text-[#94A3B8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                   <path d="M20 6c-6 0-10 4-10 12m0 0l-3-3m3 3l3-3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
-                <span>Step 3</span>
+                <span>Step 03</span>
               </div>
               <div className="rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
                 <div className="rounded-xl bg-[#F3F4F6] p-4 h-60 flex flex-col items-center justify-center relative overflow-hidden">
@@ -1547,10 +1547,10 @@ export const HomePage: React.FC = () => {
                 </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
-                    Instant launch
+                    Launch Your Campaign
                   </h3>
                   <p className="mt-1 text-xs text-[#64748B] leading-relaxed">
-                    Once setup is complete, your WhatsApp AI automation goes live instantly. Fully yours!
+                    Review and send your campaign to your selected audience.
                   </p>
                 </div>
               </div>
