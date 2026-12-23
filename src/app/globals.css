@@ -271,7 +271,7 @@ html {
 .site-footer-inner {
   max-width: 80rem;
   margin-inline: auto;
-  padding: 3.5rem 1rem;
+  padding: 2.5rem 1rem 1.25rem;
 }
 
 @media (min-width: 640px) {
@@ -412,8 +412,8 @@ html {
   width: 100%;
   user-select: none;
   pointer-events: none;
-  padding-top: 0.5rem;
-  padding-bottom: 5.5rem;
+  padding-top: 0;
+  padding-bottom: 4.5rem;
 }
 
 @media (min-width: 1024px) {
@@ -425,7 +425,7 @@ html {
 
 
 .site-footer-watermark {
-  padding-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
   font-weight: 600;
   letter-spacing: normal;
   text-align: center;
