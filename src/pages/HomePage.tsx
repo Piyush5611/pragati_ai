@@ -1567,7 +1567,7 @@ export const HomePage: React.FC = () => {
               Meet Your AI Team for <span className="text-[#25D366]">WhatsApp</span> Marketing
             </h2>
             <p className="mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-              Designed to simplify your WhatsApp workflow, our powerful features help you manage campaigns and leads effortlessly and efficiently.
+              Create automated messages, respond to customer inquiries, write better campaigns and manage customer conversations with intelligent tools.
             </p>
           </div>
 
@@ -1602,7 +1602,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="mt-6 text-center">
                 <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">Simple Campaign Management</strong> Effortlessly create, organize, and prioritize WhatsApp broadcasts with an intuitive interface.
+                  <strong className="font-bold text-[#0B1226]">01. Automation Messages</strong> Set up automated WhatsApp messages for welcome greetings, order updates, customer actions and scheduled follow-ups.
                 </p>
               </div>
             </div>
@@ -1640,7 +1640,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="mt-6 text-center">
                 <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">Smart Scheduling</strong> Set due dates, recurring campaigns, and get automated reminders to stay on track.
+                  <strong className="font-bold text-[#0B1226]">02. AI Chatbot</strong> Create keyword-based replies for messages like PRICE, OFFER or MENU. Automatically answer common customer queries without manual effort.
                 </p>
               </div>
             </div>
@@ -1677,7 +1677,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="mt-6 text-center">
                 <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">Seamless Collaboration</strong> Assign chats, share progress, and communicate effortlessly with your team.
+                  <strong className="font-bold text-[#0B1226]">03. AI Agent</strong> Handle sales, support and product inquiries with an AI agent that understands customer requests, recommends products and qualifies potential leads using your business information.
                 </p>
               </div>
             </div>
@@ -1713,7 +1713,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="mt-6 text-center">
                 <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">Real-Time Notifications</strong> Stay informed with instant alerts on campaign updates, replies, and team activities.
+                  <strong className="font-bold text-[#0B1226]">04. AI Copywriter</strong> Generate WhatsApp campaign messages, promotional offers and personalized content tailored to your business and audience.
                 </p>
               </div>
             </div>
