@@ -1603,7 +1603,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
                   <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
-                    01. Automation Messages
+                    Automation Messages
                   </h3>
                   <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
                     AUTO
@@ -1649,7 +1649,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
                   <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
-                    02. AI Chatbot
+                    AI Chatbot
                   </h3>
                   <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
                     CHAT
@@ -1694,7 +1694,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
                   <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
-                    03. AI Agent
+                    AI Agent
                   </h3>
                   <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
                     AGENT
@@ -1738,7 +1738,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
                   <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
-                    04. AI Copywriter
+                    AI Copywriter
                   </h3>
                   <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
                     WRITE
