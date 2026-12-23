@@ -14,6 +14,7 @@ import {
 import { PageMeta } from '../components/layout/PageMeta';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { Button } from '../components/ui/Button';
+import { openDemoModal } from '../components/ui/BookDemoModal';
 
 const solutions = [
   {
@@ -154,7 +155,7 @@ export const SolutionsPage: React.FC = () => {
                   </ul>
                 </div>
                 <div className="mt-6 pt-5 border-t border-[#E5EAF2]">
-                  <Button variant="outline" size="sm" to="/contact">
+                  <Button variant="outline" size="sm" onClick={() => openDemoModal(sol.title)}>
                     Request Industry Demo
                     <ArrowRight className="h-3.5 w-3.5" />
                   </Button>

@@ -3,15 +3,16 @@
 import React, { useEffect, useState } from 'react';
 import { X, CheckCircle2, Calendar, Sparkles, ChevronDown, Check } from 'lucide-react';
 
-export const openDemoModal = () => {
+export const openDemoModal = (industry?: string) => {
   if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent('open-demo-modal'));
+    window.dispatchEvent(new CustomEvent('open-demo-modal', { detail: { industry } }));
   }
 };
 
 export const BookDemoModal: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [selectedIndustry, setSelectedIndustry] = useState<string>('');
   const [volumeOpen, setVolumeOpen] = useState(false);
   const volumeOptions = [
     'Under 10,000 / month',
@@ -29,7 +30,14 @@ export const BookDemoModal: React.FC = () => {
   });
 
   useEffect(() => {
-    const handleOpen = () => {
+    const handleOpen = (e: Event) => {
+      const customEvent = e as CustomEvent<{ industry?: string }>;
+      const industry = customEvent.detail?.industry || '';
+      setSelectedIndustry(industry);
+      setFormData((prev) => ({
+        ...prev,
+        notes: industry ? `Interested in Pragati AI for ${industry}` : '',
+      }));
       setSubmitted(false);
       setIsOpen(true);
     };
@@ -103,6 +111,12 @@ export const BookDemoModal: React.FC = () => {
             <h3 className="mt-3 font-display text-2xl font-extrabold text-[#0B1226]">
               Book Your Pragati AI Demo
             </h3>
+            {selectedIndustry && (
+              <div className="mt-2 inline-flex items-center gap-1.5 rounded-xl border border-[#BBF7D0] bg-[#F0FDF4] px-3 py-1 text-xs font-bold text-[#16A34A]">
+                <span>Solution:</span>
+                <span>{selectedIndustry}</span>
+              </div>
+            )}
             <p className="mt-1 text-xs sm:text-sm text-[#64748B]">
               See how WhatsApp broadcasts, AI auto-replies, and CRM workflows work for your business.
             </p>
