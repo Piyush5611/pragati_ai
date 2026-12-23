@@ -74,14 +74,14 @@ const featureTabs: {
       label: 'Broadcasts',
       icon: Send,
       eyebrow: 'Bulk Messaging & Campaigns',
-      title: 'Reach More Customers. Make Every Message Count.',
+      title: 'Launch Campaigns. Connect with Customers.',
       description:
-        'Create and send targeted WhatsApp bulk campaigns with audience selection, live message previews, and flexible scheduling.',
+        'Create and send targeted WhatsApp bulk campaigns with personalized messages, audience selection, live previews and flexible scheduling.',
       bullets: [
-        'Bulk WhatsApp campaigns with personalized variables',
-        'Audience selection and segment targeting',
-        'Live message preview before sending',
-        'Campaign scheduling and performance tracking',
+        'Send bulk WhatsApp campaigns with personalized variables.',
+        'Select specific audiences and customer segments.',
+        'Preview messages before launching campaigns.',
+        'Schedule broadcasts and monitor delivery performance.',
       ],
     },
     {
@@ -89,14 +89,14 @@ const featureTabs: {
       label: 'AI Chatbot',
       icon: Bot,
       eyebrow: 'Automated Customer Conversations',
-      title: 'Conversations That Never Keep Your Customers Waiting.',
+      title: 'Your AI Chatbot. Always Ready to Respond.',
       description:
-        'Deliver instant, accurate responses to customer questions 24/7, and hand off complex inquiries to your team seamlessly.',
+        'Let your WhatsApp chatbot answer customer questions, share business information and manage everyday support conversations automatically.',
       bullets: [
-        'AI-powered customer conversations around the clock',
-        'Automated responses for frequently asked questions',
-        'Structured customer query handling',
-        'Seamless human handoff when personal support is needed',
+        'Automatically answer common customer questions.',
+        'Share product details, FAQs and business information.',
+        'Handle multiple customer chats simultaneously.',
+        'Forward complex queries to your support team.',
       ],
     },
     {
@@ -104,13 +104,14 @@ const featureTabs: {
       label: 'AI Agent',
       icon: Workflow,
       eyebrow: 'Intelligent AI-Powered Assistance',
-      title: 'Stay Connected Without Following Up Manually.',
+      title: 'From Customer Requests to Actions. Automatically.',
       description:
-        'Build intelligent AI Agent workflows that welcome new inquiries, answer product questions, and keep every conversation moving.',
+        'Let your AI agent understand customer requests, follow your business instructions and handle tasks through automated WhatsApp conversations.',
       bullets: [
-        'Automated welcome messages for new inquiries',
-        'Smart reminders when customers do not reply',
-        'Consistent lead nurturing without manual effort',
+        'Understand customer messages and identify their intent.',
+        'Follow custom instructions and business rules.',
+        'Handle multi-step customer requests.',
+        'Trigger actions and workflows based on customer interactions.',
       ],
     },
     {
@@ -118,13 +119,14 @@ const featureTabs: {
       label: 'Smart Lead Detection',
       icon: Users,
       eyebrow: 'Automatically Identify, Capture & Assign Leads',
-      title: 'Know Your Audience. Capture Every High-Intent Lead.',
+      title: 'Find Potential Leads in Every WhatsApp Conversation.',
       description:
-        'Automatically detect buying intent, organize contacts into structured groups, and assign leads to the right team member.',
+        'Automatically detect potential customers from incoming WhatsApp messages using predefined keywords. Capture their inquiries, organize leads and assign them to your sales team for timely follow-ups.',
       bullets: [
-        'Centralized WhatsApp contact database',
-        'Custom contact groups and audience segmentation',
-        'Customer labels for lead stage and intent',
+        'Detect potential leads using predefined keywords.',
+        'Identify sales inquiries from incoming WhatsApp messages.',
+        'Automatically capture and organize detected leads.',
+        'Assign leads to sales team members for follow-ups.',
       ],
     },
     {
@@ -132,13 +134,14 @@ const featureTabs: {
       label: 'Analytics & Reporting',
       icon: BarChart3,
       eyebrow: 'Campaign Performance & Insights',
-      title: 'Understand Every Campaign. Improve Every Result.',
+      title: 'Know How Your WhatsApp Campaigns Are Performing.',
       description:
-        'Monitor delivery, read, and response analytics in one clear dashboard. Sample metrics shown are illustrative.',
+        'Track your WhatsApp campaign results with clear reports on message delivery, read rates and customer engagement. Understand campaign performance and identify what works best for your business.',
       bullets: [
-        'Delivery, read, and response rate tracking',
-        'Campaign comparison over time',
-        'Actionable insights to refine messaging',
+        'Track sent, delivered and read messages.',
+        'Monitor campaign delivery and engagement rates.',
+        'Review customer responses and campaign results.',
+        'Access detailed reports to evaluate campaign performance.',
       ],
     },
   ];
