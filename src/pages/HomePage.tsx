@@ -1010,11 +1010,10 @@ export const HomePage: React.FC = () => {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12 px-4 py-2">
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0B1226] leading-[1.25]">
-              Engage Customers. Automate Conversations. Accelerate{' '}
+              Engage Customers. Automate Conversations. Grow Your{' '}
               <span className="inline-block rounded-md bg-[#DCFCE7] px-2.5 py-0.5 text-[#16A34A]">
-                Growth
+                Business
               </span>
-
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[#475569] leading-relaxed">
               Reach the right audience, send personalized WhatsApp campaigns, automate customer engagement, and track business growth — all from one platform.
