@@ -477,15 +477,15 @@ export const HomePage: React.FC = () => {
 
           {/* Centered Headline */}
           <h1 className="mx-auto mt-5 max-w-3xl font-display text-4xl font-extrabold tracking-tight text-[#0B1226] sm:text-5xl lg:text-[54px] lg:leading-[1.12]">
-            Reach More Customers
+            Automate Your <span className="text-[#16A34A]">WhatsApp</span>
             <br />
-            Grow Faster with <span className="text-[#16A34A]">WhatsApp</span>
+            Marketing with AI
           </h1>
 
           {/* Subtitle */}
           <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-[15px] text-[#475569] leading-relaxed">
-            Stop managing customer messages manually. Launch campaigns, automate replies and
-            manage all your customer conversations in one place with Pragati AI.
+            Make WhatsApp marketing easy with AI. Create bulk campaigns, automate messages, engage
+            customers with AI chatbots and agents, and generate more leads — all from one platform.
           </p>
 
           {/* Dual Pill CTAs */}
