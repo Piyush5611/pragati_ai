@@ -56,16 +56,17 @@ const featureTabs: {
 }[] = [
   {
       key: 'scheduler',
-      label: 'Multiple WhatsApp Account',
+      label: 'WhatsApp Business API',
       icon: Calendar,
       eyebrow: 'Multiple WhatsApp API Connections',
-      title: 'Connect & Manage Multiple WhatsApp Business Numbers.',
+      title: 'One Platform for All Your WhatsApp Numbers.',
       description:
-        'Link multiple Official WhatsApp Business API accounts in one unified workspace and manage teams, campaigns, and routing effortlessly.',
+        'Connect multiple WhatsApp Business API accounts to Pragati AI and manage all your business numbers from one centralized dashboard.',
       bullets: [
-        'Connect multiple WhatsApp Business API numbers',
-        'Unified inbox & campaign management per number',
-        'Scheduled messages with timezone awareness',
+        'Connect multiple WhatsApp Business API accounts.',
+        'Manage different business numbers from one dashboard.',
+        'Switch between connected WhatsApp accounts easily.',
+        'Monitor messaging activities across connected accounts.',
       ],
     },
     {
