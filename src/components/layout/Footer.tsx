@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Fredoka } from 'next/font/google';
+import { Linkedin, Youtube } from 'lucide-react';
 import { Logo } from '../ui/Logo';
 
 const fredoka = Fredoka({ subsets: ['latin'], weight: ['600'] });
@@ -72,17 +73,32 @@ export const Footer: React.FC = () => {
               automate conversations and grow your business with smarter WhatsApp communication.
             </p>
             <div className="site-footer-socials">
-              {['LinkedIn', 'X / Twitter', 'YouTube'].map((social) => (
-                <a
-                  key={social}
-                  href="#social-placeholder"
-                  onClick={(e) => e.preventDefault()}
-                  aria-label={`${social} (placeholder link)`}
-                  className="site-footer-social-link"
-                >
-                  {social}
-                </a>
-              ))}
+              <a
+                href="#social-placeholder"
+                onClick={(e) => e.preventDefault()}
+                aria-label="LinkedIn"
+                className="site-footer-social-link"
+              >
+                <Linkedin className="h-4 w-4" />
+              </a>
+              <a
+                href="#social-placeholder"
+                onClick={(e) => e.preventDefault()}
+                aria-label="X (Twitter)"
+                className="site-footer-social-link"
+              >
+                <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </a>
+              <a
+                href="#social-placeholder"
+                onClick={(e) => e.preventDefault()}
+                aria-label="YouTube"
+                className="site-footer-social-link"
+              >
+                <Youtube className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
