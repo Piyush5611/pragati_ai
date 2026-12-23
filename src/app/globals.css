@@ -306,7 +306,7 @@ html {
 
 @media (min-width: 1024px) {
   .site-footer-brand {
-    grid-column: span 4 / span 4;
+    grid-column: span 3 / span 3;
   }
 }
 
@@ -360,7 +360,8 @@ html {
 
 @media (min-width: 1024px) {
   .site-footer-links-grid {
-    grid-column: span 8 / span 8;
+    grid-column: span 9 / span 9;
+    gap: 1.5rem 1.25rem;
   }
 }
 
@@ -380,9 +381,16 @@ html {
 }
 
 .site-footer-link {
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
   color: #cbd5e1;
   transition: color 0.2s ease;
+}
+
+@media (min-width: 1024px) {
+  .site-footer-link {
+    white-space: nowrap;
+  }
 }
 
 .site-footer-link:hover {
