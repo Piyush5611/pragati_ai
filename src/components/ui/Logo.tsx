@@ -7,17 +7,13 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({ variant = 'dark', className = '' }) => {
   return (
-    <div
-      className={`inline-flex items-center ${
-        variant === 'light'
-          ? 'rounded-xl bg-white px-3.5 py-2 shadow-xs'
-          : ''
-      } ${className}`}
-    >
+    <div className={`inline-flex items-center ${className}`}>
       <img
-        src="/images/pragati-logo.png"
+        src={variant === 'light' ? '/images/pragati-logo-light.png' : '/images/pragati-logo.png'}
         alt="Pragati AI"
-        className="h-11 sm:h-12 w-auto object-contain"
+        className={`h-11 sm:h-12 w-auto object-contain ${
+          variant === 'light' ? 'mix-blend-screen' : ''
+        }`}
       />
     </div>
   );
