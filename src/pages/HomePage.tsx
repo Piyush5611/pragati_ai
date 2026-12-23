@@ -1600,9 +1600,17 @@ export const HomePage: React.FC = () => {
                   <span className="text-[10px] text-[#64748B] font-medium">• Normal</span>
                 </div>
               </div>
-              <div className="mt-6 text-center">
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">01. Automation Messages</strong> Set up automated WhatsApp messages for welcome greetings, order updates, customer actions and scheduled follow-ups.
+              <div className="mt-6 text-left">
+                <div className="flex items-center gap-2.5">
+                  <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
+                    01. Automation Messages
+                  </h3>
+                  <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
+                    AUTO
+                  </span>
+                </div>
+                <p className="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  Set up automated WhatsApp messages for welcome greetings, order updates, customer actions and scheduled follow-ups.
                 </p>
               </div>
             </div>
@@ -1638,9 +1646,17 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
               </div>
-              <div className="mt-6 text-center">
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">02. AI Chatbot</strong> Create keyword-based replies for messages like PRICE, OFFER or MENU. Automatically answer common customer queries without manual effort.
+              <div className="mt-6 text-left">
+                <div className="flex items-center gap-2.5">
+                  <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
+                    02. AI Chatbot
+                  </h3>
+                  <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
+                    CHAT
+                  </span>
+                </div>
+                <p className="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  Create keyword-based replies for messages like PRICE, OFFER or MENU. Automatically answer common customer queries without manual effort.
                 </p>
               </div>
             </div>
@@ -1675,9 +1691,17 @@ export const HomePage: React.FC = () => {
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#DCFCE7] text-[10px] font-bold text-[#16A34A] ring-2 ring-white">✓</span>
                 </div>
               </div>
-              <div className="mt-6 text-center">
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">03. AI Agent</strong> Handle sales, support and product inquiries with an AI agent that understands customer requests, recommends products and qualifies potential leads using your business information.
+              <div className="mt-6 text-left">
+                <div className="flex items-center gap-2.5">
+                  <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
+                    03. AI Agent
+                  </h3>
+                  <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
+                    AGENT
+                  </span>
+                </div>
+                <p className="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  Handle sales, support and product inquiries with an AI agent that understands customer requests, recommends products and qualifies potential leads using your business information.
                 </p>
               </div>
             </div>
@@ -1711,9 +1735,17 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
               </div>
-              <div className="mt-6 text-center">
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                  <strong className="font-bold text-[#0B1226]">04. AI Copywriter</strong> Generate WhatsApp campaign messages, promotional offers and personalized content tailored to your business and audience.
+              <div className="mt-6 text-left">
+                <div className="flex items-center gap-2.5">
+                  <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
+                    04. AI Copywriter
+                  </h3>
+                  <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#16A34A]">
+                    WRITE
+                  </span>
+                </div>
+                <p className="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  Generate WhatsApp campaign messages, promotional offers and personalized content tailored to your business and audience.
                 </p>
               </div>
             </div>
