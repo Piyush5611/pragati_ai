@@ -12,6 +12,7 @@ export const openDemoModal = (industry?: string) => {
 export const BookDemoModal: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const [selectedIndustry, setSelectedIndustry] = useState<string>('');
   const [volumeOpen, setVolumeOpen] = useState(false);
   const volumeOptions = [
@@ -55,9 +56,25 @@ export const BookDemoModal: React.FC = () => {
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          source: 'Book Demo Modal',
+          industry: selectedIndustry || 'General',
+          ...formData,
+        }),
+      });
+    } catch {
+      // Keep UX smooth even if offline
+    } finally {
+      setSubmitting(false);
+      setSubmitted(true);
+    }
   };
 
   return (
@@ -242,10 +259,11 @@ export const BookDemoModal: React.FC = () => {
 
               <button
                 type="submit"
-                className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#25D366]/25 transition-all hover:bg-[#16A34A]"
+                disabled={submitting}
+                className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#25D366]/25 transition-all hover:bg-[#16A34A] disabled:opacity-60 cursor-pointer"
               >
                 <Calendar className="h-4 w-4" />
-                <span>Schedule My Demo</span>
+                <span>{submitting ? 'Submitting...' : 'Schedule My Demo'}</span>
               </button>
             </form>
           </div>

@@ -15,6 +15,7 @@ import { openDemoModal } from '../components/ui/BookDemoModal';
 
 export const ContactPage: React.FC = () => {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -23,9 +24,24 @@ export const ContactPage: React.FC = () => {
     message: '',
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          source: 'Contact Page',
+          ...form,
+        }),
+      });
+    } catch {
+      // Keep UX smooth even if offline
+    } finally {
+      setSubmitting(false);
+      setSubmitted(true);
+    }
   };
 
   return (
@@ -234,10 +250,11 @@ export const ContactPage: React.FC = () => {
 
                       <button
                         type="submit"
-                        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#25D366]/25 transition-all hover:bg-[#16A34A] cursor-pointer"
+                        disabled={submitting}
+                        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#25D366]/25 transition-all hover:bg-[#16A34A] disabled:opacity-60 cursor-pointer"
                       >
                         <Send className="h-4 w-4" />
-                        <span>Send Message</span>
+                        <span>{submitting ? 'Sending...' : 'Send Message'}</span>
                       </button>
                     </form>
                   </>
