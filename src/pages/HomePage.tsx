@@ -54,7 +54,7 @@ const featureTabs: {
   description: string;
   bullets: string[];
 }[] = [
-  {
+    {
       key: 'scheduler',
       label: 'WhatsApp Business API',
       icon: Calendar,
@@ -74,14 +74,14 @@ const featureTabs: {
       label: 'Broadcasts',
       icon: Send,
       eyebrow: 'Bulk Messaging & Campaigns',
-      title: 'Launch Campaigns. Connect with Customers.',
+      title: 'Launch Marketing Campaigns. Reach More Customers.',
       description:
-        'Create and send targeted WhatsApp bulk campaigns with personalized messages, audience selection, live previews and flexible scheduling.',
+        'Create targeted WhatsApp marketing campaigns with personalized messages, audience selection and easy scheduling.',
       bullets: [
-        'Send bulk WhatsApp campaigns with personalized variables.',
-        'Select specific audiences and customer segments.',
-        'Preview messages before launching campaigns.',
-        'Schedule broadcasts and monitor delivery performance.',
+        'Send personalized bulk messages.',
+        'Target specific customer groups.',
+        'Preview messages before sending.',
+        'Schedule campaigns and track delivery.',
       ],
     },
     {
