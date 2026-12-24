@@ -1422,29 +1422,12 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
-                <div className="rounded-xl bg-[#F3F4F6] p-4 h-60 flex flex-col justify-between">
-                  <div className="flex items-end justify-end gap-2">
-                    <div className="rounded-2xl rounded-br-xs bg-gradient-to-r from-[#25D366] to-[#0D5EFF] px-3 py-2 text-[10px] text-white leading-snug max-w-[82%] shadow-xs">
-                      Hey, we want to automate our WhatsApp campaigns &amp; customer replies on autopilot.
-                    </div>
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0F172A] text-[10px] font-bold text-white">
-                      M
-                    </span>
-                  </div>
-                  <div className="flex items-end gap-2">
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-[10px] font-bold text-white">
-                      AI
-                    </span>
-                    <div className="rounded-2xl rounded-bl-xs bg-white px-3 py-2 text-[10px] text-[#1E293B] leading-snug max-w-[82%] shadow-2xs">
-                      Hey! Connect your WhatsApp Business number &amp; launch in minutes.
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-end gap-2">
-                    <span className="text-[10px] italic text-[#25D366] font-medium">Typing...</span>
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0F172A] text-[10px] font-bold text-white">
-                      M
-                    </span>
-                  </div>
+                <div className="rounded-xl bg-[#F3F4F6] h-60 overflow-hidden border border-[#E5E7EB]">
+                  <img
+                    src="/images/step-1-template.png"
+                    alt="Create Your Template"
+                    className="h-full w-full object-cover object-top"
+                  />
                 </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
