@@ -1422,11 +1422,11 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
-                <div className="rounded-xl bg-white h-60 overflow-hidden border border-[#E5E7EB] p-1.5 flex items-center justify-center">
+                <div className="rounded-xl bg-[#F8FAFC] overflow-hidden border border-[#E5E7EB] p-2">
                   <img
                     src="/images/step-1-template.png"
                     alt="Create Your Template"
-                    className="h-full w-full object-contain"
+                    className="w-full h-auto rounded-lg object-contain"
                   />
                 </div>
                 <div className="mt-4 px-1">
