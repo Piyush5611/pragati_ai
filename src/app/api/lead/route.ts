@@ -3,7 +3,9 @@ import { NextResponse } from 'next/server';
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const webhookUrl = process.env.GOOGLE_SHEET_WEBHOOK_URL;
+    const webhookUrl =
+      process.env.GOOGLE_SHEET_WEBHOOK_URL ||
+      'https://script.google.com/macros/s/AKfycbzFnNcDBj5ME528xTWUFUPbXBfJzg2SaTMnMuliq7UzUwqC3NdvHR2Z0z9qKr2hyP-HsA/exec';
 
     if (!webhookUrl) {
       console.warn('GOOGLE_SHEET_WEBHOOK_URL is not configured; lead logged only:', body);
