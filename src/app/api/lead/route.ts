@@ -5,7 +5,7 @@ export async function POST(req: Request) {
     const body = await req.json();
     const webhookUrl =
       process.env.GOOGLE_SHEET_WEBHOOK_URL ||
-      'https://script.google.com/macros/s/AKfycbzFnNcDBj5ME528xTWUFUPbXBfJzg2SaTMnMuliq7UzUwqC3NdvHR2Z0z9qKr2hyP-HsA/exec';
+      'https://script.google.com/macros/s/AKfycbyoi2H3kCZmCPwCGwm_A-6a7Ve-9MyrXg6SEOPLdhx18ZJ-SdC8FufQj4GUFdvzd8CJrw/exec';
 
     if (!webhookUrl) {
       console.warn('GOOGLE_SHEET_WEBHOOK_URL is not configured; lead logged only:', body);
