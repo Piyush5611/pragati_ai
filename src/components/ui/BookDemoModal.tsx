@@ -3,9 +3,12 @@
 import React, { useEffect, useState } from 'react';
 import { X, CheckCircle2, Calendar, Sparkles, ChevronDown, Check } from 'lucide-react';
 
-export const openDemoModal = (industry?: string) => {
+export const openDemoModal = (industry?: unknown) => {
   if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent('open-demo-modal', { detail: { industry } }));
+    const safeIndustry = typeof industry === 'string' ? industry : '';
+    window.dispatchEvent(
+      new CustomEvent('open-demo-modal', { detail: { industry: safeIndustry } })
+    );
   }
 };
 
