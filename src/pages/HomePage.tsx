@@ -91,12 +91,13 @@ const featureTabs: {
       eyebrow: 'Automated Customer Conversations',
       title: 'Your AI Chatbot. Always Ready to Respond.',
       description:
-        'Let your WhatsApp chatbot answer customer questions, share business information and manage everyday support conversations automatically.',
+        'Let your AI chatbot handle customer enquiries, understand product-related questions, share business information and keep conversations moving — even when your team is unavailable.',
       bullets: [
-        'Automatically answer common customer questions.',
-        'Share product details, FAQs and business information.',
-        'Handle multiple customer chats simultaneously.',
-        'Forward complex queries to your support team.',
+        'Train AI with your business information.',
+        'Answer customer queries automatically.',
+        'Share product details, pricing and offers.',
+        'Understand customer questions with context.',
+        'Connect customers with your support team.',
       ],
     },
     {
