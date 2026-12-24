@@ -12,12 +12,22 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: true, forwarded: false });
     }
 
+    const istTime = new Date().toLocaleString('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: true,
+    }) + ' IST';
+
     const res = await fetch(webhookUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         ...body,
-        submittedAt: new Date().toISOString(),
+        submittedAt: istTime,
       }),
     });
 

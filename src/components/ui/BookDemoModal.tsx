@@ -68,6 +68,7 @@ export const BookDemoModal: React.FC = () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           source: 'Book Demo Modal',
+          pageUrl: typeof window !== 'undefined' ? window.location.href : '',
           industry: selectedIndustry || 'General',
           ...formData,
         }),

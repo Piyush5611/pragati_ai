@@ -33,6 +33,7 @@ export const ContactPage: React.FC = () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           source: 'Contact Page',
+          pageUrl: typeof window !== 'undefined' ? window.location.href : '',
           ...form,
         }),
       });
