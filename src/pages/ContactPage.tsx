@@ -88,6 +88,14 @@ export const ContactPage: React.FC = () => {
                     <p className="mt-1 text-xs sm:text-sm text-[#475569]">
                       Fastest response for onboarding, Blue Tick verification, and plan upgrades.
                     </p>
+                    <a
+                      href="https://wa.me/918601467210"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-[#16A34A] hover:underline"
+                    >
+                      +91 86014 67210
+                    </a>
                   </div>
                 </div>
               </div>
