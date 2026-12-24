@@ -638,7 +638,7 @@ export const HomePage: React.FC = () => {
                       <div className="flex items-center gap-2">
                         <span className="text-sm font-bold text-[#54656F]">←</span>
                         <div className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#E2E8F0] bg-white p-0.5 shadow-2xs">
-                          <img src="/images/Pragati-logo.png" alt="Pragati Store" className="h-full w-full object-contain" />
+                          <img src="/images/pragati-logo.png" alt="Pragati Store" className="h-full w-full object-contain" />
                         </div>
                         <div>
                           <div className="flex items-center gap-1 text-[11px] font-bold leading-none">
@@ -657,7 +657,7 @@ export const HomePage: React.FC = () => {
                         This business uses a secure service from Meta to manage this chat. Tap to learn more.
                       </div>
                       <div className="mx-auto w-full rounded-2xl bg-white p-3 text-center shadow-2xs shrink-0">
-                        <img src="/images/Pragati-logo.png" alt="Pragati Store" className="mx-auto h-6 w-auto object-contain" />
+                        <img src="/images/pragati-logo.png" alt="Pragati Store" className="mx-auto h-6 w-auto object-contain" />
                         <div className="mt-1.5 flex items-center justify-center gap-1 text-[11px] font-bold text-[#0B1226]">
                           <span>Pragati Store</span>
                           <CheckCircle2 className="h-3 w-3 text-[#1D9BF0] fill-[#1D9BF0] stroke-white" />
