@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import { ShieldCheck, Lock, Database, Bot, Globe, Mail, ArrowRight } from 'lucide-react';

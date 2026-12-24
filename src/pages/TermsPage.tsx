@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import { FileText, CheckCircle2, AlertCircle, Mail, ArrowRight } from 'lucide-react';
