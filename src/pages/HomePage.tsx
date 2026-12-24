@@ -1421,12 +1421,12 @@ export const HomePage: React.FC = () => {
                   <path d="M4 6c6 0 10 4 10 12m0 0l-3-3m3 3l3-3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
+              <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
                 <div className="rounded-xl bg-[#F8FAFC] overflow-hidden border border-[#E5E7EB] p-2">
                   <img
                     src="/images/step-1-template.png"
                     alt="Create Your Template"
-                    className="w-full h-auto rounded-lg object-contain"
+                    className="w-full h-auto rounded-lg object-contain transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
                 <div className="mt-4 px-1">
