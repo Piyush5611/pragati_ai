@@ -104,14 +104,14 @@ const featureTabs: {
       label: 'AI Agent',
       icon: Workflow,
       eyebrow: 'Intelligent AI-Powered Assistance',
-      title: 'From Customer Requests to Actions. Automatically.',
+      title: 'Automate Business Tasks with AI Agents.',
       description:
-        'Let your AI agent understand customer requests, follow your business instructions and handle tasks through automated WhatsApp conversations.',
+        'Give your AI Agent business instructions to handle customer requests, share information and manage follow-ups automatically on WhatsApp.',
       bullets: [
-        'Understand customer messages and identify their intent.',
-        'Follow custom instructions and business rules.',
-        'Handle multi-step customer requests.',
-        'Trigger actions and workflows based on customer interactions.',
+        'Understand customer needs and requests.',
+        'Share product details and business information.',
+        'Follow your custom instructions.',
+        'Manage customer follow-ups automatically.',
       ],
     },
     {
