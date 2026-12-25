@@ -251,12 +251,12 @@ export const Navbar: React.FC = () => {
 
             {/* Desktop Right Actions */}
             <div className="hidden lg:flex items-center gap-3">
-              <Link
-                href="/contact"
-                className="px-3 py-2 text-sm font-semibold text-[#101B35] hover:text-[#1769FF] transition-colors"
+              <a
+                href="https://app.pragatiai.kalaakchar.in/login"
+                className="px-3 py-2 text-sm font-semibold text-[#101B35] hover:text-[#16A34A] transition-colors"
               >
                 Login
-              </Link>
+              </a>
               <Button variant="outline" size="sm" onClick={openDemoModal}>
                 Book a Demo
               </Button>
@@ -401,7 +401,7 @@ export const Navbar: React.FC = () => {
             { label: 'Features', href: '/features', icon: Send },
             { label: 'Solutions', href: '/solutions', icon: Briefcase },
             { label: 'Pricing', href: '/pricing', icon: BarChart3 },
-            { label: 'Login', href: '/contact', icon: LogIn },
+            { label: 'Login', href: 'https://app.pragatiai.kalaakchar.in/login', icon: LogIn },
           ].map((item) => {
             const Icon = item.icon;
             const active = pathname === item.href;
