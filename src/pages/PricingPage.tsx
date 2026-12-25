@@ -321,47 +321,6 @@ export const PricingPage: React.FC = () => {
               </div>
             ))}
           </div>
-
-          {/* Compare Plans Table */}
-          <div id="compare" className="mt-20 rounded-3xl border border-[#E2E8F0] bg-white p-6 sm:p-8 shadow-sm">
-            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-[#0B1226] text-center">
-              Compare Plans
-            </h3>
-            <p className="mt-1.5 text-xs sm:text-sm text-[#64748B] text-center">
-              Everything you need to scale WhatsApp marketing &amp; AI automation.
-            </p>
-            <div className="mt-8 overflow-x-auto">
-              <table className="w-full text-left text-xs sm:text-sm">
-                <thead>
-                  <tr className="border-b border-[#E2E8F0] text-[#64748B]">
-                    <th className="py-3 pr-4 font-semibold">Feature</th>
-                    <th className="py-3 px-4 font-bold text-[#0B1226]">Free Forever</th>
-                    <th className="py-3 px-4 font-bold text-[#0B1226]">Starter Growth</th>
-                    <th className="py-3 px-4 font-bold text-[#16A34A]">Pro Automation</th>
-                    <th className="py-3 pl-4 font-bold text-[#0B1226]">Enterprise Scale</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#F1F5F9] text-[#1E293B]">
-                  {[
-                    ['WhatsApp Business API', '✓', '✓', '✓', '✓'],
-                    ['Broadcast Campaigns', 'Limited', '15 / mo', '50 / mo', '9,999 / mo'],
-                    ['AI Agent 24×7 Auto-Replies', '—', '—', '✓', '✓'],
-                    ['Automated Follow-up Flows', '—', 'Basic', 'Unlimited', 'Unlimited'],
-                    ['CRM & Webhook Integrations', '—', '—', '✓', '✓'],
-                    ['Dedicated Account Manager', '—', '—', '—', '✓'],
-                  ].map(([feat, f1, f2, f3, f4]) => (
-                    <tr key={feat} className="hover:bg-[#F8FAFC]">
-                      <td className="py-3.5 pr-4 font-medium">{feat}</td>
-                      <td className="py-3.5 px-4">{f1}</td>
-                      <td className="py-3.5 px-4">{f2}</td>
-                      <td className="py-3.5 px-4 font-semibold text-[#16A34A]">{f3}</td>
-                      <td className="py-3.5 pl-4">{f4}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
         </div>
       </section>
     </>
