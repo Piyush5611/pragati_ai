@@ -1565,44 +1565,24 @@ export const HomePage: React.FC = () => {
                 <span>Step 03</span>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
-                  <div className="rounded-xl bg-white p-3.5 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
-                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
-                      <div>
-                        <div className="text-[11px] font-bold text-[#0F172A]">Festive Offer - Noida</div>
-                        <div className="text-[8px] text-[#64748B]">Template: festive_offer_2026</div>
-                      </div>
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#25D366] animate-ping" />
-                        Live
-                      </span>
-                    </div>
-
-                    <div className="grid grid-cols-2 gap-2">
-                      <div className="rounded-lg bg-[#F8FAFC] p-2 border border-[#F1F5F9]">
-                        <div className="text-[8px] text-[#64748B]">Recipients</div>
-                        <div className="text-xs font-extrabold text-[#0F172A]">7,430</div>
-                      </div>
-                      <div className="rounded-lg bg-[#F0FDF4] p-2 border border-[#DCFCE7]">
-                        <div className="text-[8px] text-[#15803D]">Delivered</div>
-                        <div className="text-xs font-extrabold text-[#16A34A]">94.2%</div>
-                      </div>
-                    </div>
-
-                    <div className="space-y-1.5">
-                      <div className="flex items-center justify-between text-[9px] font-semibold text-[#475569]">
-                        <span>Broadcast Progress</span>
-                        <span className="text-[#16A34A]">7,000 / 7,430</span>
-                      </div>
-                      <div className="h-2 w-full rounded-full bg-[#F1F5F9] overflow-hidden">
-                        <div className="h-full w-[94%] rounded-full bg-gradient-to-r from-[#25D366] to-[#16A34A]" />
-                      </div>
-                    </div>
-
-                    <div className="flex items-center justify-center gap-1.5 rounded-lg bg-[#25D366] py-1.5 text-[10px] font-bold text-white shadow-2xs">
-                      <Send className="h-3 w-3" />
-                      <span>Campaign Launched ✓</span>
-                    </div>
+                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-4 h-60 flex flex-col items-center justify-center text-center border border-[#DCFCE7]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#25D366] text-white shadow-md shadow-[#25D366]/30">
+                    <Send className="h-5 w-5" />
+                  </div>
+                  <div className="mt-3 text-xs font-extrabold text-[#0F172A]">
+                    Campaign Launched!
+                  </div>
+                  <p className="mt-1 text-[10px] text-[#64748B] max-w-[200px]">
+                    <span className="font-semibold text-[#16A34A]">Festive Offer - Noida</span> is
+                    now delivering to 7,430 contacts.
+                  </p>
+                  <div className="mt-4 flex items-center gap-2">
+                    <span className="rounded-full bg-white px-3 py-1 text-[9px] font-bold text-[#0F172A] border border-[#E2E8F0] shadow-2xs">
+                      Sent: 7,430
+                    </span>
+                    <span className="rounded-full bg-[#DCFCE7] px-3 py-1 text-[9px] font-bold text-[#15803D]">
+                      ✓ 94.2% Delivered
+                    </span>
                   </div>
                 </div>
                 <div className="mt-4 px-1">
