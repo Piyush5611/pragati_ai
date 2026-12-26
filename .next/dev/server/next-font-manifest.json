@@ -1,47 +1,16 @@
 {
   "app": {
-    "[project]/src/app/about/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2",
-      "static/media/d5fc21a2fb978199-s.p.3_912nkn_qqk4.woff2"
-    ],
     "[project]/src/app/contact/page": [
       "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
       "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2",
       "static/media/d5fc21a2fb978199-s.p.3_912nkn_qqk4.woff2"
     ],
-    "[project]/src/app/features/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"
-    ],
-    "[project]/src/app/integrations/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"
-    ],
     "[project]/src/app/page": [
       "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
       "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2",
       "static/media/d5fc21a2fb978199-s.p.3_912nkn_qqk4.woff2"
-    ],
-    "[project]/src/app/pricing/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"
-    ],
-    "[project]/src/app/privacy-policy/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"
-    ],
-    "[project]/src/app/terms-and-conditions/page": [
-      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"
     ]
   },
   "appUsingSizeAdjust": true,
