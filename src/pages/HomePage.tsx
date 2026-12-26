@@ -946,15 +946,7 @@ export const HomePage: React.FC = () => {
                 const mockupMap: Record<FeatureTabKey, React.ReactNode> = {
                   campaigns: <CampaignMockup />,
                   chatbot: <ChatbotMockup />,
-                  automation: (
-                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-lg sm:-mx-2 lg:-mx-4">
-                      <img
-                        src="/images/ai-agent-dashboard.jpg"
-                        alt="Automate Business Tasks with AI Agents"
-                        className="w-full h-auto min-h-[260px] sm:min-h-[320px] object-cover object-top"
-                      />
-                    </div>
-                  ),
+                  automation: <WorkflowMockup />,
                   contacts: <ContactsMockup />,
                   scheduler: <SchedulerMockup />,
                   analytics: <AnalyticsMockup />,
