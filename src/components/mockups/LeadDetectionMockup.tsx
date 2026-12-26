@@ -83,8 +83,8 @@ export const LeadDetectionMockup: React.FC = () => {
       {/* Table Header */}
       <div className="mt-2.5 grid grid-cols-12 gap-2 px-2 py-1.5 text-[9px] font-semibold uppercase tracking-wider text-[#64748B]">
         <div className="col-span-4">Lead Name</div>
-        <div className="col-span-3">Keyword</div>
-        <div className="col-span-2">Status</div>
+        <div className="col-span-2">Keyword</div>
+        <div className="col-span-3">Status</div>
         <div className="col-span-3 text-right">Assigned To</div>
       </div>
 
@@ -106,14 +106,14 @@ export const LeadDetectionMockup: React.FC = () => {
                 <div className="text-[9px] text-[#64748B] truncate">{lead.phone}</div>
               </div>
             </div>
-            <div className="col-span-3">
+            <div className="col-span-2">
               <span className="inline-block rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[9px] font-medium text-[#334155]">
                 {lead.keyword}
               </span>
             </div>
-            <div className="col-span-2">
+            <div className="col-span-3">
               <span
-                className={`inline-block rounded-full px-2 py-0.5 text-[9px] font-semibold ${lead.statusBg}`}
+                className={`inline-block whitespace-nowrap rounded-full px-2 py-0.5 text-[9px] font-semibold ${lead.statusBg}`}
               >
                 {lead.status}
               </span>
