@@ -291,17 +291,6 @@ export const LeadDetectionMockup: React.FC = () => {
         </div>
       )}
 
-      {/* 20s Video Timeline Indicator */}
-      <div className="mt-3 pt-2 border-t border-[#F1F5F9] flex items-center justify-between text-[9px] font-semibold text-[#64748B]">
-        <span>
-          {scene === 1
-            ? '01. Detecting Leads'
-            : scene === 2
-            ? '02. Campaign & Template'
-            : '03. Lead Details'}
-        </span>
-        <span>00:{String(second).padStart(2, '0')} / 00:20</span>
-      </div>
     </div>
   );
 };
