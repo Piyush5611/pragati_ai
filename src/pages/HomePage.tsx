@@ -947,12 +947,113 @@ export const HomePage: React.FC = () => {
                   campaigns: <CampaignMockup />,
                   chatbot: <ChatbotMockup />,
                   automation: (
-                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
-                      <img
-                        src="/images/ai-campaigns-table.jpg"
-                        alt="Automate Business Tasks with AI Agents"
-                        className="w-full h-auto object-contain"
-                      />
+                    <div className="relative rounded-2xl border border-[#E2E8F0] bg-white p-4 sm:p-5 shadow-sm">
+                      {/* Header */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F1F5F9]">
+                        <div className="font-display text-sm font-extrabold text-[#0B1226]">
+                          All Campaigns (5)
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 text-[10px] text-[#94A3B8]">
+                            🔍 Search campaigns...
+                          </div>
+                          <div className="rounded-lg border border-[#E2E8F0] bg-white px-2.5 py-1 text-[10px] font-semibold text-[#334155]">
+                            All Status ▾
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Table */}
+                      <div className="mt-3 overflow-x-auto">
+                        <table className="w-full text-left text-[10px] sm:text-[11px]">
+                          <thead>
+                            <tr className="border-b border-[#F1F5F9] text-[9px] font-bold uppercase tracking-wider text-[#64748B]">
+                              <th className="pb-2 pr-2">Campaign Name</th>
+                              <th className="pb-2 px-2">Template</th>
+                              <th className="pb-2 px-2">Status</th>
+                              <th className="pb-2 px-2 text-right">Recipients</th>
+                              <th className="pb-2 pl-2 text-right">Delivered</th>
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-[#F8FAFC]">
+                            {[
+                              {
+                                name: 'Godrej Golf Reserve',
+                                sub: 'Project Update & Site Visit',
+                                tpl: 'Project Launch',
+                                status: 'Completed',
+                                statusCls: 'bg-[#DCFCE7] text-[#16A34A]',
+                                rec: '12,000',
+                                del: '11,280 (94%)',
+                              },
+                              {
+                                name: 'Aarya Heights - Site Visit',
+                                sub: 'Book Your Site Visit',
+                                tpl: 'Site Visit Invite',
+                                status: 'Completed',
+                                statusCls: 'bg-[#DCFCE7] text-[#16A34A]',
+                                rec: '10,000',
+                                del: '9,420 (94.2%)',
+                              },
+                              {
+                                name: 'Festive Offer - Noida',
+                                sub: 'Limited Period Offer',
+                                tpl: 'Festive Offer',
+                                status: 'Running',
+                                statusCls: 'bg-[#DBEAFE] text-[#1D4ED8]',
+                                rec: '15,000',
+                                del: '13,860 (92.4%)',
+                              },
+                              {
+                                name: 'Commercial Spaces - GN',
+                                sub: 'Invest in Prime Location',
+                                tpl: 'Commercial Invite',
+                                status: 'Paused',
+                                statusCls: 'bg-[#FEF3C7] text-[#D97706]',
+                                rec: '7,500',
+                                del: '6,870 (91.6%)',
+                              },
+                              {
+                                name: 'NCR Pre-Launch Update',
+                                sub: 'New Project Coming Soon',
+                                tpl: 'Pre-Launch Alert',
+                                status: 'Completed',
+                                statusCls: 'bg-[#DCFCE7] text-[#16A34A]',
+                                rec: '4,250',
+                                del: '3,780 (88.9%)',
+                              },
+                            ].map((row) => (
+                              <tr key={row.name} className="hover:bg-[#F8FAFC]">
+                                <td className="py-2 pr-2">
+                                  <div className="font-bold text-[#0B1226]">{row.name}</div>
+                                  <div className="text-[9px] text-[#64748B]">{row.sub}</div>
+                                </td>
+                                <td className="py-2 px-2">
+                                  <span className="inline-block rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[9px] font-medium text-[#334155]">
+                                    {row.tpl}
+                                  </span>
+                                </td>
+                                <td className="py-2 px-2">
+                                  <span className={`inline-block rounded-full px-2 py-0.5 text-[9px] font-bold ${row.statusCls}`}>
+                                    ● {row.status}
+                                  </span>
+                                </td>
+                                <td className="py-2 px-2 text-right font-semibold text-[#0B1226]">
+                                  {row.rec}
+                                </td>
+                                <td className="py-2 pl-2 text-right font-semibold text-[#16A34A]">
+                                  {row.del}
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+
+                      {/* Floating AI Bot Badge */}
+                      <div className="absolute -bottom-3 -right-3 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#25D366] to-[#16A34A] text-white shadow-lg ring-4 ring-white">
+                        <Bot className="h-5 w-5" />
+                      </div>
                     </div>
                   ),
                   contacts: <ContactsMockup />,
