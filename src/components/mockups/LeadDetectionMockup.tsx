@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Search, Filter, ChevronDown } from 'lucide-react';
 
 const detectedLeads = [
@@ -62,11 +62,26 @@ const detectedLeads = [
 ];
 
 export const LeadDetectionMockup: React.FC = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % detectedLeads.length);
+    }, 2200);
+    return () => clearInterval(timer);
+  }, []);
+
   return (
     <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F1F5F9]">
-        <div className="text-xs font-bold text-[#0F172A]">Detected Leads (5)</div>
+        <div className="flex items-center gap-2">
+          <div className="text-xs font-bold text-[#0F172A]">Detected Leads (5)</div>
+          <span className="inline-flex items-center gap-1 rounded-full bg-[#F0FDF4] px-2 py-0.5 text-[9px] font-semibold text-[#16A34A]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#25D366] animate-ping" />
+            Live
+          </span>
+        </div>
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-1.5 rounded-lg border border-[#E2E8F0] bg-white px-2.5 py-1 text-[10px] text-[#94A3B8]">
             <Search className="h-3 w-3" />
@@ -91,8 +106,15 @@ export const LeadDetectionMockup: React.FC = () => {
             </tr>
           </thead>
           <tbody className="divide-y divide-[#F1F5F9]">
-            {detectedLeads.map((lead) => (
-              <tr key={lead.name} className="text-[11px] hover:bg-[#F8FAFC] transition-colors">
+            {detectedLeads.map((lead, idx) => {
+              const isHighlighted = idx === activeIndex;
+              return (
+              <tr
+                key={lead.name}
+                className={`text-[11px] transition-all duration-500 ${
+                  isHighlighted ? 'bg-[#F0FDF4]/80' : 'hover:bg-[#F8FAFC]'
+                }`}
+              >
                 <td className="py-2.5 pr-2">
                   <div className="flex items-center gap-2">
                     <span
@@ -129,7 +151,8 @@ export const LeadDetectionMockup: React.FC = () => {
                   <div className="text-[9px] text-[#64748B] whitespace-nowrap">{lead.date}</div>
                 </td>
               </tr>
-            ))}
+              );
+            })}
           </tbody>
         </table>
       </div>
