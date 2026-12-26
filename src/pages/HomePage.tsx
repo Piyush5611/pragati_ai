@@ -34,6 +34,7 @@ import { CampaignMockup } from '../components/mockups/CampaignMockup';
 import { ChatbotMockup } from '../components/mockups/ChatbotMockup';
 import { WorkflowMockup } from '../components/mockups/WorkflowMockup';
 import { ContactsMockup } from '../components/mockups/ContactsMockup';
+import { LeadDetectionMockup } from '../components/mockups/LeadDetectionMockup';
 import { SchedulerMockup } from '../components/mockups/SchedulerMockup';
 import { AnalyticsMockup } from '../components/mockups/AnalyticsMockup';
 
@@ -947,7 +948,7 @@ export const HomePage: React.FC = () => {
                   campaigns: <CampaignMockup />,
                   chatbot: <ChatbotMockup />,
                   automation: <WorkflowMockup />,
-                  contacts: <ContactsMockup />,
+                  contacts: <LeadDetectionMockup />,
                   scheduler: <SchedulerMockup />,
                   analytics: <AnalyticsMockup />,
                 };
