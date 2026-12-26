@@ -945,7 +945,15 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-8 space-y-8">
               {featureTabs.map((tab) => {
                 const mockupMap: Record<FeatureTabKey, React.ReactNode> = {
-                  campaigns: <CampaignMockup />,
+                  campaigns: (
+                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+                      <img
+                        src="/images/broadcast-campaigns.jpg"
+                        alt="Launch Marketing Campaigns"
+                        className="w-full h-auto object-contain"
+                      />
+                    </div>
+                  ),
                   chatbot: <ChatbotMockup />,
                   automation: <WorkflowMockup />,
                   contacts: (
