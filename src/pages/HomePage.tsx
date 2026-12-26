@@ -1440,7 +1440,16 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3 h-60 overflow-hidden border border-[#DCFCE7]">
+                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
+                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
+                      <div className="flex items-center gap-2">
+                        <img
+                          src="/images/pragati-icon.jpg"
+                          alt="Pragati AI"
+                          className="h-5 w-5 rounded-full object-contain"
+                        />
+                        <span className="text-[11px] font-bold text-[#0F172A]">Create Template</span>
                       </div>
                       <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
                         Marketing
@@ -1485,11 +1494,16 @@ export const HomePage: React.FC = () => {
                   </p>
                 </div>
               </div>
+            </div>
 
             {/* Step 2 */}
             <div className="relative">
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3 h-60 overflow-hidden border border-[#DCFCE7]">
+                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
+                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
+                      <div>
+                        <div className="text-[11px] font-bold text-[#0F172A]">Select Audience</div>
                         <div className="text-[8px] text-[#64748B]">Choose segments or CSV groups</div>
                       </div>
                       <span className="rounded-full bg-[#F0FDF4] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
@@ -1529,6 +1543,7 @@ export const HomePage: React.FC = () => {
                       <span className="text-[10px] font-bold text-[#4ADE80]">7,430 Ready ✓</span>
                     </div>
                   </div>
+                </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
                     Choose Your Audience
