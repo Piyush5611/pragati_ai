@@ -948,7 +948,15 @@ export const HomePage: React.FC = () => {
                   campaigns: <CampaignMockup />,
                   chatbot: <ChatbotMockup />,
                   automation: <WorkflowMockup />,
-                  contacts: <LeadDetectionMockup />,
+                  contacts: (
+                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+                      <img
+                        src="/images/lead-manager.jpg"
+                        alt="Smart Lead Detection - Lead Manager"
+                        className="w-full h-auto object-contain"
+                      />
+                    </div>
+                  ),
                   scheduler: <SchedulerMockup />,
                   analytics: <AnalyticsMockup />,
                 };
