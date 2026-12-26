@@ -1529,7 +1529,6 @@ export const HomePage: React.FC = () => {
                       <span className="text-[10px] font-bold text-[#4ADE80]">7,430 Ready ✓</span>
                     </div>
                   </div>
-                </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
                     Choose Your Audience
