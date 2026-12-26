@@ -1440,45 +1440,43 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-[#ECE5DD] h-60 flex flex-col overflow-hidden border border-[#E2E8F0] shadow-inner">
-                  {/* Realistic WhatsApp Header */}
-                  <div className="flex items-center justify-between bg-[#075E54] px-3 py-2 text-white">
-                    <div className="flex items-center gap-2">
-                      <img
-                        src="/images/pragati-icon.jpg"
-                        alt="Pragati AI"
-                        className="h-6 w-6 rounded-full bg-white p-0.5 object-contain"
-                      />
-                      <div>
-                        <div className="flex items-center gap-1 text-[10px] font-bold leading-none">
-                          <span>Pragati AI</span>
-                          <CheckCircle2 className="h-2.5 w-2.5 text-[#38BDF8] fill-[#38BDF8] stroke-[#075E54]" />
-                        </div>
-                        <div className="text-[8px] text-white/80">Official Business Account</div>
+                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
+                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
+                      <div className="flex items-center gap-2">
+                        <img
+                          src="/images/pragati-icon.jpg"
+                          alt="Pragati AI"
+                          className="h-5 w-5 rounded-full object-contain"
+                        />
+                        <span className="text-[11px] font-bold text-[#0F172A]">Create Template</span>
                       </div>
+                      <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
+                        Marketing
+                      </span>
                     </div>
-                    <span className="rounded-full bg-white/15 px-2 py-0.5 text-[8px] font-semibold">
-                      Template
-                    </span>
-                  </div>
 
-                  {/* Chat Body */}
-                  <div className="flex-1 p-3 flex flex-col justify-center gap-2">
-                    <div className="mx-auto rounded-md bg-white/80 px-2 py-0.5 text-[8px] font-semibold text-[#64748B] shadow-2xs">
-                      TODAY
+                    <div className="space-y-2">
+                      <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1.5 flex items-center justify-between">
+                        <span className="text-[9px] text-[#64748B]">Name:</span>
+                        <span className="text-[10px] font-bold text-[#0F172A]">festive_offer_2026</span>
+                      </div>
+                      <div className="rounded-lg border border-[#BBF7D0] bg-[#F0FDF4]/60 p-2">
+                        <div className="flex items-center justify-between text-[8px] font-semibold text-[#15803D] mb-1">
+                          <span>Message Body</span>
+                          <span className="rounded bg-white px-1.5 py-0.5 border border-[#DCFCE7]">
+                            + {'{{1}}'} Variable
+                          </span>
+                        </div>
+                        <p className="text-[10px] text-[#1E293B] leading-snug">
+                          Hello <span className="font-bold text-[#16A34A]">{'{{1}}'}</span>, unlock 20% OFF on your order today!
+                        </p>
+                      </div>
                     </div>
-                    <div className="w-[88%] rounded-xl rounded-tl-xs bg-white p-2.5 shadow-sm">
-                      <p className="text-[10px] text-[#111827] leading-relaxed">
-                        Hello <span className="rounded bg-[#DCFCE7] px-1 font-bold text-[#15803D]">Rahul</span>, unlock{' '}
-                        <span className="font-bold">20% OFF</span> on your festive order today! 🎉
-                      </p>
-                      <div className="mt-1 flex items-center justify-end gap-1 text-[8px] text-[#64748B]">
-                        <span>12:45 PM</span>
-                        <span className="text-[#38BDF8] font-bold">✓✓</span>
-                      </div>
-                      <div className="mt-2 border-t border-[#F1F5F9] pt-1.5 text-center text-[10px] font-semibold text-[#0284C7]">
-                        ↗ Shop Now
-                      </div>
+
+                    <div className="flex items-center justify-between rounded-lg bg-[#25D366] px-3 py-1.5 text-[10px] font-bold text-white">
+                      <span>Submit for Approval</span>
+                      <span>→</span>
                     </div>
                   </div>
                 </div>
