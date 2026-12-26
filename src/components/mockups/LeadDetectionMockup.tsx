@@ -107,43 +107,8 @@ export const LeadDetectionMockup: React.FC = () => {
   const activeRow = second % detectedLeads.length;
   const selectedLead = detectedLeads[0];
 
-  const cursorPositions = [
-    'top-[98px] left-[45%]',
-    'top-[144px] left-[62%]',
-    'top-[190px] left-[38%]',
-    'top-[236px] left-[58%]',
-    'top-[282px] left-[48%]',
-  ];
-
-  const sceneCursor =
-    scene === 1
-      ? cursorPositions[activeRow]
-      : scene === 2
-      ? 'top-[135px] left-[55%]'
-      : 'top-[175px] left-[68%]';
-
   return (
     <div className="relative rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs overflow-hidden">
-      {/* Animated Mouse Cursor */}
-      <div
-        aria-hidden="true"
-        className={`pointer-events-none absolute z-20 transition-all duration-700 ease-in-out ${sceneCursor}`}
-      >
-        <svg
-          className="h-6 w-6 drop-shadow-md"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M4 2L20 12.5L12.5 14.5L9.5 21.5L4 2Z"
-            fill="#0F172A"
-            stroke="#FFFFFF"
-            strokeWidth="2"
-            strokeLinejoin="round"
-          />
-        </svg>
-      </div>
 
       {/* Scene 1: 0s - 7s Detected Leads Table */}
       {scene === 1 && (
