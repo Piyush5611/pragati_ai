@@ -1506,37 +1506,29 @@ export const HomePage: React.FC = () => {
                       </span>
                     </div>
 
-                    <div className="space-y-1.5">
+                    <div className="space-y-2">
                       {[
-                        { name: 'VIP Repeat Buyers', count: '4,250 contacts', checked: true },
-                        { name: 'Noida Festive Leads', count: '3,180 contacts', checked: true },
-                        { name: 'Recent Inquiries', count: '1,420 contacts', checked: false },
+                        { name: 'VIP Repeat Buyers', count: '4,250 contacts', tag: 'Tag: VIP', checked: true },
+                        { name: 'Noida Festive Leads', count: '3,180 contacts', tag: 'CSV List', checked: true },
                       ].map((seg) => (
                         <div
                           key={seg.name}
-                          className={`flex items-center justify-between rounded-lg border px-2.5 py-1.5 ${
-                            seg.checked
-                              ? 'border-[#BBF7D0] bg-[#F0FDF4]/70'
-                              : 'border-[#E2E8F0] bg-[#F8FAFC]'
-                          }`}
+                          className="flex items-center justify-between rounded-xl border border-[#BBF7D0] bg-[#F0FDF4]/60 px-3 py-2"
                         >
-                          <div className="flex items-center gap-2">
-                            <span
-                              className={`flex h-4 w-4 items-center justify-center rounded text-[9px] font-bold ${
-                                seg.checked
-                                  ? 'bg-[#25D366] text-white'
-                                  : 'border border-[#CBD5E1] bg-white'
-                              }`}
-                            >
-                              {seg.checked ? '✓' : ''}
+                          <div className="flex items-center gap-2.5">
+                            <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded bg-[#25D366] text-[9px] font-bold text-white">
+                              ✓
                             </span>
                             <div>
                               <div className="text-[10px] font-bold text-[#0F172A] leading-none">
                                 {seg.name}
                               </div>
-                              <div className="text-[8px] text-[#64748B] mt-0.5">{seg.count}</div>
+                              <div className="text-[8px] text-[#64748B] mt-1">{seg.count}</div>
                             </div>
                           </div>
+                          <span className="rounded-md bg-white px-2 py-0.5 text-[8px] font-semibold text-[#15803D] border border-[#DCFCE7]">
+                            {seg.tag}
+                          </span>
                         </div>
                       ))}
                     </div>
