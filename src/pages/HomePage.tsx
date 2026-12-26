@@ -1440,39 +1440,44 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="relative rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3.5 h-60 flex flex-col justify-between overflow-hidden">
-                  {/* Top Mini Toolbar */}
-                  <div className="flex items-center justify-between rounded-lg bg-white px-2.5 py-1.5 shadow-2xs border border-[#E2E8F0]">
-                    <div className="flex items-center gap-1.5">
-                      <span className="h-2 w-2 rounded-full bg-[#25D366]" />
-                      <span className="text-[10px] font-bold text-[#0F172A]">festive_offer_2026</span>
-                    </div>
-                    <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
-                      Marketing
-                    </span>
-                  </div>
-
-                  {/* Live WhatsApp Message Bubble */}
-                  <div className="rounded-xl bg-white p-3 shadow-sm border border-[#E2E8F0]">
-                    <div className="text-[9px] font-semibold text-[#64748B] mb-1">Message Body</div>
-                    <p className="text-[10px] text-[#1E293B] leading-relaxed">
-                      Hello <span className="rounded bg-[#DCFCE7] px-1 font-bold text-[#15803D]">{'{{1}}'}</span>, unlock{' '}
-                      <span className="font-bold text-[#0F172A]">20% OFF</span> on your order today!
-                    </p>
-                    <div className="mt-2 pt-1.5 border-t border-[#F1F5F9] flex items-center justify-between">
-                      <span className="rounded-md bg-[#F0FDF4] px-2 py-0.5 text-[9px] font-bold text-[#16A34A]">
-                        Shop Now →
+                <div className="rounded-xl bg-[#ECE5DD] h-60 flex flex-col overflow-hidden border border-[#E2E8F0] shadow-inner">
+                  {/* Realistic WhatsApp Header */}
+                  <div className="flex items-center justify-between bg-[#075E54] px-3 py-2 text-white">
+                    <div className="flex items-center gap-2">
+                      <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#25D366] text-[10px] font-extrabold">
+                        P
                       </span>
-                      <span className="text-[8px] text-[#94A3B8]">12:45 PM ✓✓</span>
+                      <div>
+                        <div className="flex items-center gap-1 text-[10px] font-bold leading-none">
+                          <span>Pragati AI</span>
+                          <CheckCircle2 className="h-2.5 w-2.5 text-[#38BDF8] fill-[#38BDF8] stroke-[#075E54]" />
+                        </div>
+                        <div className="text-[8px] text-white/80">Official Business Account</div>
+                      </div>
                     </div>
+                    <span className="rounded-full bg-white/15 px-2 py-0.5 text-[8px] font-semibold">
+                      Template
+                    </span>
                   </div>
 
-                  {/* Bottom Status Pill */}
-                  <div className="flex items-center justify-between rounded-lg bg-white/90 px-2.5 py-1.5 border border-[#DCFCE7]">
-                    <span className="text-[9px] font-semibold text-[#475569]">Meta Cloud API</span>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-[#25D366] px-2 py-0.5 text-[8px] font-bold text-white">
-                      ✓ Approved
-                    </span>
+                  {/* Chat Body */}
+                  <div className="flex-1 p-3 flex flex-col justify-center gap-2">
+                    <div className="mx-auto rounded-md bg-white/80 px-2 py-0.5 text-[8px] font-semibold text-[#64748B] shadow-2xs">
+                      TODAY
+                    </div>
+                    <div className="w-[88%] rounded-xl rounded-tl-xs bg-white p-2.5 shadow-sm">
+                      <p className="text-[10px] text-[#111827] leading-relaxed">
+                        Hello <span className="rounded bg-[#DCFCE7] px-1 font-bold text-[#15803D]">Rahul</span>, unlock{' '}
+                        <span className="font-bold">20% OFF</span> on your festive order today! 🎉
+                      </p>
+                      <div className="mt-1 flex items-center justify-end gap-1 text-[8px] text-[#64748B]">
+                        <span>12:45 PM</span>
+                        <span className="text-[#38BDF8] font-bold">✓✓</span>
+                      </div>
+                      <div className="mt-2 border-t border-[#F1F5F9] pt-1.5 text-center text-[10px] font-semibold text-[#0284C7]">
+                        ↗ Shop Now
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="mt-4 px-1">
