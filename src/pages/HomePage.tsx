@@ -1493,40 +1493,57 @@ export const HomePage: React.FC = () => {
 
             {/* Step 2 */}
             <div className="relative">
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
+              <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
                 <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
-                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between">
-                    <div>
-                      <div className="flex items-center gap-1.5 text-[11px] font-semibold text-[#0F172A]">
-                        <Sparkles className="h-3.5 w-3.5 text-[#25D366]" />
-                        <span>Searching workflows...</span>
+                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
+                      <div>
+                        <div className="text-[11px] font-bold text-[#0F172A]">Select Audience</div>
+                        <div className="text-[8px] text-[#64748B]">Choose segments or CSV groups</div>
                       </div>
-                      <div className="mt-0.5 text-[9px] text-[#64748B]">
-                        16+ ready WhatsApp flows found
-                      </div>
+                      <span className="rounded-full bg-[#F0FDF4] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
+                        12,480 Total
+                      </span>
                     </div>
+
                     <div className="space-y-1.5">
                       {[
-                        { name: 'Broadcast Sale', sub: 'Bulk Campaigns', tag: 'Sales' },
-                        { name: 'AI Support Bot', sub: '24×7 Replies', tag: 'Support' },
-                        { name: 'Cart Recovery', sub: 'Auto Follow-up', tag: 'Cart' },
-                        { name: 'Order Alerts', sub: 'Instant Updates', tag: 'Alerts' },
-                      ].map((item) => (
-                        <div key={item.name} className="flex items-center justify-between rounded-lg bg-[#F8FAFC] px-2.5 py-1.5">
+                        { name: 'VIP Repeat Buyers', count: '4,250 contacts', checked: true },
+                        { name: 'Noida Festive Leads', count: '3,180 contacts', checked: true },
+                        { name: 'Recent Inquiries', count: '1,420 contacts', checked: false },
+                      ].map((seg) => (
+                        <div
+                          key={seg.name}
+                          className={`flex items-center justify-between rounded-lg border px-2.5 py-1.5 ${
+                            seg.checked
+                              ? 'border-[#BBF7D0] bg-[#F0FDF4]/70'
+                              : 'border-[#E2E8F0] bg-[#F8FAFC]'
+                          }`}
+                        >
                           <div className="flex items-center gap-2">
-                            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#F0FDF4] text-[10px] font-bold text-[#25D366]">
-                              {item.name[0]}
+                            <span
+                              className={`flex h-4 w-4 items-center justify-center rounded text-[9px] font-bold ${
+                                seg.checked
+                                  ? 'bg-[#25D366] text-white'
+                                  : 'border border-[#CBD5E1] bg-white'
+                              }`}
+                            >
+                              {seg.checked ? '✓' : ''}
                             </span>
                             <div>
-                              <div className="text-[10px] font-bold text-[#0F172A] leading-none">{item.name}</div>
-                              <div className="text-[8px] text-[#64748B] mt-0.5">{item.sub}</div>
+                              <div className="text-[10px] font-bold text-[#0F172A] leading-none">
+                                {seg.name}
+                              </div>
+                              <div className="text-[8px] text-[#64748B] mt-0.5">{seg.count}</div>
                             </div>
                           </div>
-                          <span className="rounded-md bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-semibold text-[#16A34A]">
-                            {item.tag}
-                          </span>
                         </div>
                       ))}
+                    </div>
+
+                    <div className="flex items-center justify-between rounded-lg bg-[#0F172A] px-2.5 py-1.5 text-white">
+                      <span className="text-[9px] font-medium text-slate-300">Selected Recipients</span>
+                      <span className="text-[10px] font-bold text-[#4ADE80]">7,430 Ready ✓</span>
                     </div>
                   </div>
                 </div>
