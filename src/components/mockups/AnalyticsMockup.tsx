@@ -1,115 +1,87 @@
 'use client';
 
 import React from 'react';
-import {
-  ResponsiveContainer,
-  AreaChart,
-  Area,
-  XAxis,
-  YAxis,
-  Tooltip,
-  CartesianGrid,
-} from 'recharts';
+import { TrendingUp, Send, CheckCheck, Eye, MessageSquare } from 'lucide-react';
 
-const sampleChartData = [
-  { day: 'Mon', delivered: 820, read: 610, replies: 190 },
-  { day: 'Tue', delivered: 940, read: 720, replies: 245 },
-  { day: 'Wed', delivered: 890, read: 680, replies: 220 },
-  { day: 'Thu', delivered: 1120, read: 890, replies: 310 },
-  { day: 'Fri', delivered: 1280, read: 980, replies: 365 },
-  { day: 'Sat', delivered: 1050, read: 810, replies: 280 },
+const metrics = [
+  { label: 'Messages Sent', value: '48,750', change: '+18%', icon: Send },
+  { label: 'Delivered', value: '94.2%', change: '+2.4%', icon: CheckCheck },
+  { label: 'Read Rate', value: '78.4%', change: '+6.1%', icon: Eye },
+  { label: 'Replies', value: '3,840', change: '+14%', icon: MessageSquare },
+];
+
+const dailyBars = [
+  { day: 'Dec 20', sentH: 'h-14', readH: 'h-10' },
+  { day: 'Dec 21', sentH: 'h-18', readH: 'h-14' },
+  { day: 'Dec 22', sentH: 'h-16', readH: 'h-12' },
+  { day: 'Dec 23', sentH: 'h-22', readH: 'h-16' },
+  { day: 'Dec 24', sentH: 'h-20', readH: 'h-15' },
+  { day: 'Dec 25', sentH: 'h-24', readH: 'h-20' },
+  { day: 'Dec 26', sentH: 'h-20', readH: 'h-16' },
 ];
 
 export const AnalyticsMockup: React.FC = () => {
   return (
-    <div className="rounded-2xl border border-[#E5EAF2] bg-white p-5 sm:p-6 shadow-lg shadow-[#101B35]/5 space-y-5">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E5EAF2] pb-4">
+    <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
+      {/* Header */}
+      <div className="flex items-center justify-between pb-3 border-b border-[#F1F5F9]">
         <div>
-          <h3 className="text-sm font-bold text-[#101B35]">
-            Campaign Performance & Engagement
-          </h3>
-          <p className="text-xs text-[#64748B]">
-            Illustrative sample dashboard data
-          </p>
+          <div className="text-xs font-bold text-[#0F172A]">Campaign Performance &amp; Insights</div>
+          <div className="text-[10px] text-[#64748B]">Last 7 days • WhatsApp Broadcasts</div>
         </div>
-        <span className="inline-flex w-fit items-center rounded-full border border-[#E5EAF2] bg-[#F0FDF4] px-3 py-1 text-[11px] font-semibold text-[#16A34A]">
-          Sample Metrics
+        <span className="inline-flex items-center gap-1 rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[10px] font-bold text-[#15803D]">
+          <TrendingUp className="h-3 w-3" />
+          +18.4% Growth
         </span>
       </div>
 
-      {/* KPI Row */}
-      <div className="grid grid-cols-3 gap-3">
-        {[
-          { label: 'Delivery Rate', value: '98.2%', sub: 'Illustrative' },
-          { label: 'Read Rate', value: '76.4%', sub: 'Illustrative' },
-          { label: 'Response Rate', value: '28.5%', sub: 'Illustrative' },
-        ].map((kpi) => (
-          <div
-            key={kpi.label}
-            className="rounded-xl border border-[#E5EAF2] bg-[#FAFBFD] p-3.5"
-          >
-            <div className="text-[11px] text-[#64748B]">{kpi.label}</div>
-            <div className="mt-1 text-lg sm:text-xl font-bold text-[#101B35]">
-              {kpi.value}
+      {/* 4 KPI Cards */}
+      <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2">
+        {metrics.map((m) => {
+          const Icon = m.icon;
+          return (
+            <div
+              key={m.label}
+              className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-2.5"
+            >
+              <div className="flex items-center justify-between">
+                <Icon className="h-3.5 w-3.5 text-[#16A34A]" />
+                <span className="text-[9px] font-bold text-[#16A34A]">{m.change}</span>
+              </div>
+              <div className="mt-1.5 text-sm font-extrabold text-[#0F172A]">{m.value}</div>
+              <div className="text-[9px] font-medium text-[#64748B]">{m.label}</div>
             </div>
-            <div className="text-[10px] text-[#16A34A] font-medium">
-              {kpi.sub}
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
 
-      {/* Recharts Area Chart */}
-      <div className="h-56 w-full">
-        <ResponsiveContainer width="100%" height="100%">
-          <AreaChart
-            data={sampleChartData}
-            margin={{ top: 8, right: 8, left: -20, bottom: 0 }}
-          >
-            <defs>
-              <linearGradient id="colorDelivered" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="5%" stopColor="#16A34A" stopOpacity={0.22} />
-                <stop offset="95%" stopColor="#16A34A" stopOpacity={0} />
-              </linearGradient>
-            </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="#E5EAF2" vertical={false} />
-            <XAxis
-              dataKey="day"
-              tick={{ fontSize: 11, fill: '#64748B' }}
-              axisLine={false}
-              tickLine={false}
-            />
-            <YAxis
-              tick={{ fontSize: 11, fill: '#64748B' }}
-              axisLine={false}
-              tickLine={false}
-            />
-            <Tooltip
-              contentStyle={{
-                borderRadius: '12px',
-                border: '1px solid #E5EAF2',
-                fontSize: '12px',
-              }}
-            />
-            <Area
-              type="monotone"
-              dataKey="delivered"
-              name="Delivered"
-              stroke="#16A34A"
-              strokeWidth={2.5}
-              fillOpacity={1}
-              fill="url(#colorDelivered)"
-            />
-            <Area
-              type="monotone"
-              dataKey="read"
-              name="Read"
-              stroke="#101B35"
-              strokeWidth={2}
-              fillOpacity={0}
-            />
-          </AreaChart>
-        </ResponsiveContainer>
+      {/* 7-Day Bar Chart */}
+      <div className="mt-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
+        <div className="flex items-center justify-between text-[10px] mb-2">
+          <span className="font-bold text-[#0F172A]">Delivery vs Read Trend</span>
+          <div className="flex items-center gap-3 text-[9px] font-medium text-[#64748B]">
+            <span className="inline-flex items-center gap-1">
+              <span className="h-2 w-2 rounded-full bg-[#BBF7D0]" />
+              Sent
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="h-2 w-2 rounded-full bg-[#25D366]" />
+              Read
+            </span>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-7 gap-2 items-end h-28 pt-2">
+          {dailyBars.map((b) => (
+            <div key={b.day} className="flex flex-col items-center gap-1">
+              <div className="flex items-end gap-1 h-24">
+                <span className={`w-2.5 rounded-t-sm bg-[#BBF7D0] ${b.sentH}`} />
+                <span className={`w-2.5 rounded-t-sm bg-[#25D366] ${b.readH}`} />
+              </div>
+              <span className="text-[8px] font-medium text-[#64748B]">{b.day}</span>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );
