@@ -947,11 +947,11 @@ export const HomePage: React.FC = () => {
                   campaigns: <CampaignMockup />,
                   chatbot: <ChatbotMockup />,
                   automation: (
-                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-lg sm:-mx-2 lg:-mx-4">
                       <img
                         src="/images/ai-agent-dashboard.jpg"
                         alt="Automate Business Tasks with AI Agents"
-                        className="w-full h-auto object-contain"
+                        className="w-full h-auto min-h-[260px] sm:min-h-[320px] object-cover object-top"
                       />
                     </div>
                   ),
