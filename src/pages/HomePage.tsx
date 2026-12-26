@@ -967,7 +967,15 @@ export const HomePage: React.FC = () => {
                     </div>
                   ),
                   scheduler: <MultiAccountMockup />,
-                  analytics: <AnalyticsMockup />,
+                  analytics: (
+                    <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+                      <img
+                        src="/images/analytics-dashboard.png"
+                        alt="Campaign Performance & Insights"
+                        className="w-full h-auto object-contain"
+                      />
+                    </div>
+                  ),
                 };
                 const isActiveCard = activeFeature === tab.key;
                 return (
