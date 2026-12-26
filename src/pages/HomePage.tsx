@@ -1440,12 +1440,25 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-[#F8FAFC] overflow-hidden border border-[#E5E7EB] p-2">
-                  <img
-                    src="/images/step-1-template.png"
-                    alt="Create Your Template"
-                    className="w-full h-auto rounded-lg object-contain transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
+                <div className="rounded-xl bg-[#F3F4F6] p-4 h-60 flex flex-col justify-between">
+                  <div className="rounded-xl bg-white p-3 shadow-2xs border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between">
+                      <span className="text-[10px] font-bold text-[#0F172A]">festive_offer_2026</span>
+                      <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[9px] font-bold text-[#16A34A]">
+                        Marketing
+                      </span>
+                    </div>
+                    <p className="mt-2 text-[10px] text-[#475569] leading-relaxed">
+                      Hello <span className="rounded bg-[#DCFCE7] px-1 font-bold text-[#15803D]">{'{{1}}'}</span>, unlock 20% OFF on your next order today!
+                    </p>
+                  </div>
+
+                  <div className="flex items-center justify-between rounded-xl bg-white px-3 py-2 shadow-2xs border border-[#E2E8F0]">
+                    <span className="text-[10px] font-medium text-[#64748B]">Meta Approval</span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[9px] font-bold text-[#16A34A]">
+                      ✓ Approved
+                    </span>
+                  </div>
                 </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
