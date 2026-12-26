@@ -35,6 +35,7 @@ import { ChatbotMockup } from '../components/mockups/ChatbotMockup';
 import { WorkflowMockup } from '../components/mockups/WorkflowMockup';
 import { ContactsMockup } from '../components/mockups/ContactsMockup';
 import { LeadDetectionMockup } from '../components/mockups/LeadDetectionMockup';
+import { MultiAccountMockup } from '../components/mockups/MultiAccountMockup';
 import { SchedulerMockup } from '../components/mockups/SchedulerMockup';
 import { AnalyticsMockup } from '../components/mockups/AnalyticsMockup';
 
@@ -965,7 +966,7 @@ export const HomePage: React.FC = () => {
                       />
                     </div>
                   ),
-                  scheduler: <SchedulerMockup />,
+                  scheduler: <MultiAccountMockup />,
                   analytics: <AnalyticsMockup />,
                 };
                 const isActiveCard = activeFeature === tab.key;
