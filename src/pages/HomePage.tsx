@@ -1444,9 +1444,11 @@ export const HomePage: React.FC = () => {
                   {/* Realistic WhatsApp Header */}
                   <div className="flex items-center justify-between bg-[#075E54] px-3 py-2 text-white">
                     <div className="flex items-center gap-2">
-                      <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#25D366] text-[10px] font-extrabold">
-                        P
-                      </span>
+                      <img
+                        src="/images/pragati-icon.jpg"
+                        alt="Pragati AI"
+                        className="h-6 w-6 rounded-full bg-white p-0.5 object-contain"
+                      />
                       <div>
                         <div className="flex items-center gap-1 text-[10px] font-bold leading-none">
                           <span>Pragati AI</span>
