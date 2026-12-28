@@ -1,58 +1,60 @@
+'use client';
+
 import React from 'react';
-import { Bot, UserCheck, Sparkles } from 'lucide-react';
+import { Bot, CheckCircle2, UserCheck } from 'lucide-react';
 
 export const ChatbotMockup: React.FC = () => {
   return (
-    <div className="rounded-2xl border border-[#E5EAF2] bg-white shadow-lg shadow-[#101B35]/5 overflow-hidden">
-      {/* Chat Header */}
-      <div className="flex items-center justify-between bg-[#101B35] px-5 py-3.5 text-white">
-        <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#16A34A]">
-            <Bot className="h-5 w-5 text-white" />
-          </div>
+    <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
+      {/* WhatsApp Bot Header */}
+      <div className="flex items-center justify-between rounded-xl bg-[#075E54] px-3.5 py-2.5 text-white">
+        <div className="flex items-center gap-2.5">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#25D366] text-white">
+            <Bot className="h-4 w-4" />
+          </span>
           <div>
-            <div className="text-sm font-bold">Pragati AI Assistant</div>
-            <div className="text-[11px] text-slate-300 flex items-center gap-1">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Automated Support Active
+            <div className="flex items-center gap-1 text-xs font-bold leading-none">
+              <span>Pragati AI Bot</span>
+              <CheckCircle2 className="h-3 w-3 text-[#38BDF8] fill-[#38BDF8] stroke-[#075E54]" />
             </div>
+            <div className="text-[9px] text-white/80 mt-0.5">24×7 Instant Auto-Replies</div>
           </div>
         </div>
-        <span className="inline-flex items-center gap-1 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-medium">
-          <Sparkles className="h-3 w-3" />
-          24/7 AI
+        <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[9px] font-semibold">
+          Online
         </span>
       </div>
 
-      {/* Chat Messages */}
-      <div className="bg-[#F0FDF4]/60 p-5 space-y-3 text-xs">
-        <div className="max-w-[82%] rounded-2xl rounded-tl-none border border-[#E5EAF2] bg-white p-3.5 text-[#111827] shadow-2xs">
-          Hi! What are your business hours and do you support team onboarding?
-        </div>
-
-        <div className="ml-auto max-w-[85%] rounded-2xl rounded-tr-none bg-[#16A34A] p-3.5 text-white shadow-xs">
-          <div className="text-[10px] font-semibold text-blue-100 mb-1">
-            AI FAQ Response
+      {/* Chat Body */}
+      <div className="mt-3 rounded-xl bg-[#ECE5DD] p-3.5 space-y-2.5">
+        <div className="flex justify-end">
+          <div className="max-w-[80%] rounded-xl rounded-tr-xs bg-[#DCF8C6] px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
+            Hi, what is the pricing for Pro Automation plan?
+            <div className="mt-1 text-right text-[8px] text-[#64748B]">12:44 PM ✓✓</div>
           </div>
-          Our platform is available 24/7, and our onboarding specialists are
-          available Monday to Saturday. Would you like me to connect you with a
-          team member?
         </div>
 
-        <div className="max-w-[75%] rounded-2xl rounded-tl-none border border-[#E5EAF2] bg-white p-3.5 text-[#111827] shadow-2xs">
-          Yes, please connect me with someone for a quick walkthrough.
-        </div>
-
-        {/* Human Handoff Banner */}
-        <div className="flex items-center justify-between rounded-xl border border-[#16A34A]/20 bg-white px-3.5 py-2.5">
-          <div className="flex items-center gap-2 text-[#101B35] font-medium">
-            <UserCheck className="h-4 w-4 text-[#16A34A]" />
-            <span>Seamless Human Handoff</span>
+        <div className="flex justify-start">
+          <div className="max-w-[85%] rounded-xl rounded-tl-xs bg-white px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
+            <div className="mb-1 inline-flex items-center gap-1 rounded bg-[#DCFCE7] px-1.5 py-0.5 text-[8px] font-bold text-[#15803D]">
+              AI Reply
+            </div>
+            <p className="leading-relaxed">
+              Pro Automation is <span className="font-bold">₹2,999/month</span> with 1 Owner + 7
+              Agents, Campaign Scheduler &amp; Custom Rules!
+            </p>
+            <div className="mt-1 text-right text-[8px] text-[#64748B]">12:44 PM ✓✓</div>
           </div>
-          <span className="text-[11px] font-semibold text-[#16A34A]">
-            Assigned to Agent
-          </span>
         </div>
+      </div>
+
+      {/* Bottom Handoff Bar */}
+      <div className="mt-3 flex items-center justify-between text-[10px] text-[#64748B]">
+        <span className="inline-flex items-center gap-1.5 font-semibold text-[#0F172A]">
+          <UserCheck className="h-3.5 w-3.5 text-[#16A34A]" />
+          <span>Smart Human Handoff Ready</span>
+        </span>
+        <span className="font-bold text-[#16A34A]">0.8s avg reply</span>
       </div>
     </div>
   );
