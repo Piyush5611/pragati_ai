@@ -8,6 +8,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;
   size?: ButtonSize;
   to?: string;
+  href?: string;
   children: React.ReactNode;
 }
 
@@ -34,11 +35,20 @@ export const Button: React.FC<ButtonProps> = ({
   variant = 'primary',
   size = 'md',
   to,
+  href,
   className = '',
   children,
   ...props
 }) => {
   const classes = `inline-flex items-center justify-center gap-2 font-semibold transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] disabled:opacity-50 disabled:cursor-not-allowed ${variantClasses[variant]} ${sizeClasses[size]} ${className}`;
+
+  if (href) {
+    return (
+      <a href={href} className={classes}>
+        {children}
+      </a>
+    );
+  }
 
   if (to) {
     return (
