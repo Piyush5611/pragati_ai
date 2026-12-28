@@ -858,14 +858,36 @@ export const HomePage: React.FC = () => {
           </p>
         </div>
         <div className="relative flex overflow-hidden">
-          <div className="animate-marquee-rtl flex items-center gap-12 px-6">
+          <div className="animate-marquee-rtl flex items-center gap-10 px-6">
             {[
-              'StyleMart', 'UrbanKart', 'FreshBasket', 'EduSpark', 'HealthPlus', 'TravelNest', 'FitPulse', 'TechNova',
-              'StyleMart', 'UrbanKart', 'FreshBasket', 'EduSpark', 'HealthPlus', 'TravelNest', 'FitPulse', 'TechNova',
-            ].map((brand, idx) => (
-              <div key={`${brand}-${idx}`} className="flex items-center gap-2 text-slate-400 hover:text-[#16A34A] transition-colors select-none shrink-0">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#F0FDF4] text-xs font-extrabold text-[#16A34A]">{brand[0]}</span>
-                <span className="font-display text-base font-bold tracking-tight">{brand}</span>
+              '/images/clients/client-1.webp',
+              '/images/clients/client-2.png',
+              '/images/clients/client-3.png',
+              '/images/clients/client-4.webp',
+              '/images/clients/client-5.png',
+              '/images/clients/client-6.webp',
+              '/images/clients/client-7.jpg',
+              '/images/clients/client-8.png',
+              '/images/clients/client-9.webp',
+              '/images/clients/client-1.webp',
+              '/images/clients/client-2.png',
+              '/images/clients/client-3.png',
+              '/images/clients/client-4.webp',
+              '/images/clients/client-5.png',
+              '/images/clients/client-6.webp',
+              '/images/clients/client-7.jpg',
+              '/images/clients/client-8.png',
+              '/images/clients/client-9.webp',
+            ].map((logoSrc, idx) => (
+              <div
+                key={`${logoSrc}-${idx}`}
+                className="flex h-12 w-28 shrink-0 items-center justify-center px-2 select-none"
+              >
+                <img
+                  src={logoSrc}
+                  alt={`Client ${(idx % 9) + 1}`}
+                  className="max-h-10 w-auto object-contain transition-transform duration-300 hover:scale-105"
+                />
               </div>
             ))}
           </div>
