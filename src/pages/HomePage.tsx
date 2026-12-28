@@ -1580,7 +1580,7 @@ export const HomePage: React.FC = () => {
                 <img
                   src="/images/ai-team-1.jpg"
                   alt="Automation Messages"
-                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1604,7 +1604,7 @@ export const HomePage: React.FC = () => {
                 <img
                   src="/images/ai-team-2.jpg"
                   alt="AI Chatbot"
-                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1628,7 +1628,7 @@ export const HomePage: React.FC = () => {
                 <img
                   src="/images/ai-team-3.jpg"
                   alt="AI Agent"
-                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1652,7 +1652,7 @@ export const HomePage: React.FC = () => {
                 <img
                   src="/images/ai-team-4.jpg"
                   alt="AI Copywriter"
-                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
