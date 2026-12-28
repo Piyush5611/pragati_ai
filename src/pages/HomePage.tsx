@@ -1440,8 +1440,8 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
-                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3 h-60 overflow-hidden border border-[#DCFCE7]">
+                  <div className="rounded-xl bg-white p-3 shadow-sm h-full flex flex-col justify-between border border-[#E2E8F0]">
                     <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
                       <div className="flex items-center gap-2">
                         <img
@@ -1449,36 +1449,38 @@ export const HomePage: React.FC = () => {
                           alt="Pragati AI"
                           className="h-5 w-5 rounded-full object-contain"
                         />
-                        <span className="text-[11px] font-bold text-[#0F172A]">Create Template</span>
+                        <span className="text-[11px] font-bold text-[#0F172A]">Template Builder</span>
                       </div>
                       <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
-                        Marketing
+                        ✓ Meta Approved
                       </span>
                     </div>
 
-                    <div className="space-y-2">
-                      <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1.5 flex items-center justify-between">
-                        <span className="text-[9px] font-medium text-[#64748B]">Template:</span>
-                        <div className="flex items-center gap-1.5">
-                          <span className="text-[10px] font-bold text-[#0F172A]">festive_offer_2026</span>
-                          <span className="text-[9px] font-bold text-[#16A34A]">✓</span>
-                        </div>
-                      </div>
-                      <div className="rounded-lg border border-[#BBF7D0] bg-[#F0FDF4]/60 p-2">
-                        <div className="flex items-center justify-between text-[8px] font-semibold text-[#15803D] mb-1">
-                          <span>Message Body</span>
-                          <span className="rounded bg-white px-1.5 py-0.5 border border-[#DCFCE7]">
-                            + {'{{1}}'} Variable
+                    <div className="grid grid-cols-12 gap-2 items-stretch flex-1 py-2">
+                      {/* Left: Editor */}
+                      <div className="col-span-7 flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-2">
+                        <div className="flex items-center justify-between">
+                          <span className="text-[8px] font-bold text-[#0F172A]">festive_offer</span>
+                          <span className="rounded bg-[#DCFCE7] px-1.5 py-0.5 text-[7px] font-bold text-[#15803D]">
+                            + {'{{1}}'}
                           </span>
                         </div>
-                        <p className="text-[10px] text-[#1E293B] leading-snug">
-                          Hello <span className="font-bold text-[#16A34A]">{'{{1}}'}</span>, unlock 20% OFF on your order today!
+                        <p className="text-[9px] text-[#475569] leading-snug">
+                          Hi <span className="font-bold text-[#16A34A]">{'{{1}}'}</span>, get 20% OFF today!
                         </p>
+                      </div>
+
+                      {/* Right: Mini WhatsApp Preview */}
+                      <div className="col-span-5 rounded-lg bg-[#075E54] p-2 flex flex-col justify-between text-white">
+                        <div className="text-[7px] font-semibold text-white/80">Live Preview</div>
+                        <div className="rounded bg-white p-1.5 text-[8px] text-[#0F172A] leading-tight shadow-2xs">
+                          Hi <span className="font-bold text-[#16A34A]">Rahul</span>, get 20% OFF! 🎉
+                        </div>
                       </div>
                     </div>
 
-                    <div className="flex items-center justify-between rounded-lg bg-[#25D366] px-3 py-1.5 text-[10px] font-bold text-white">
-                      <span>Submit for Approval</span>
+                    <div className="flex items-center justify-between rounded-lg bg-[#25D366] px-3 py-1.5 text-[10px] font-bold text-white shadow-2xs">
+                      <span>Save &amp; Submit Template</span>
                       <span>→</span>
                     </div>
                   </div>
