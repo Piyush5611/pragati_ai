@@ -1576,12 +1576,45 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Simple Campaign Management */}
             <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
-                <img
-                  src="/images/ai-team-1.jpg"
-                  alt="Automation Messages"
-                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
-                />
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl flex flex-col justify-center gap-2.5 px-2">
+                {[
+                  {
+                    step: 'Step 01',
+                    title: 'Welcome Greeting',
+                    desc: 'Instant hello when a new customer messages',
+                    badge: 'Auto-Sent ✓',
+                  },
+                  {
+                    step: 'Step 02',
+                    title: 'Order Update',
+                    desc: 'Real-time shipping & payment confirmation',
+                    badge: 'Triggered ✓',
+                  },
+                  {
+                    step: 'Step 03',
+                    title: 'Scheduled Follow-up',
+                    desc: 'Smart reminder sent after 24 hours',
+                    badge: 'Scheduled',
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.step}
+                    className="flex items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-3.5 shadow-xs"
+                  >
+                    <div className="flex items-center gap-3 min-w-0">
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#DCFCE7] text-[10px] font-extrabold text-[#16A34A]">
+                        {item.step.replace('Step ', '')}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="text-xs font-bold text-[#0F172A] truncate">{item.title}</div>
+                        <div className="text-[10px] text-[#64748B] truncate">{item.desc}</div>
+                      </div>
+                    </div>
+                    <span className="shrink-0 rounded-full bg-[#F0FDF4] px-2.5 py-0.5 text-[9px] font-bold text-[#16A34A] border border-[#DCFCE7]">
+                      {item.badge}
+                    </span>
+                  </div>
+                ))}
               </div>
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
