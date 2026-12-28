@@ -73,8 +73,9 @@ export const Footer: React.FC = () => {
             </p>
             <div className="site-footer-socials">
               <a
-                href="#social-placeholder"
-                onClick={(e) => e.preventDefault()}
+                href="https://www.instagram.com/pragati.ai1"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="site-footer-social-link"
               >
@@ -83,8 +84,9 @@ export const Footer: React.FC = () => {
                 </svg>
               </a>
               <a
-                href="#social-placeholder"
-                onClick={(e) => e.preventDefault()}
+                href="https://www.linkedin.com/company/pragati-ai1/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="LinkedIn"
                 className="site-footer-social-link"
               >
@@ -93,8 +95,9 @@ export const Footer: React.FC = () => {
                 </svg>
               </a>
               <a
-                href="#social-placeholder"
-                onClick={(e) => e.preventDefault()}
+                href="https://www.facebook.com/people/Pragati-AI/61598116862565/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="site-footer-social-link"
               >
