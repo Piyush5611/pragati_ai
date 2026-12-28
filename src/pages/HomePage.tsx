@@ -37,6 +37,7 @@ import { ContactsMockup } from '../components/mockups/ContactsMockup';
 import { LeadDetectionMockup } from '../components/mockups/LeadDetectionMockup';
 import { MultiAccountMockup } from '../components/mockups/MultiAccountMockup';
 import { TemplateCreatorMockup } from '../components/mockups/TemplateCreatorMockup';
+import { AutomationStackMockup } from '../components/mockups/AutomationStackMockup';
 import { SchedulerMockup } from '../components/mockups/SchedulerMockup';
 import { AnalyticsMockup } from '../components/mockups/AnalyticsMockup';
 
@@ -1576,36 +1577,7 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Simple Campaign Management */}
             <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 flex flex-col items-center justify-center">
-                <div className="w-[78%] rounded-2xl bg-white/85 p-3 shadow-xs border border-white flex items-center justify-between opacity-75 -mb-2.5">
-                  <div className="flex items-center gap-2 text-[11px] text-[#64748B] font-medium">
-                    <span className="h-4 w-4 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center text-[9px] font-bold">✓</span>
-                    <span>01. Welcome Greeting</span>
-                  </div>
-                  <span className="rounded-md bg-[#F0FDF4] px-2 py-0.5 text-[9px] font-semibold text-[#16A34A]">Auto-Sent</span>
-                </div>
-                <div className="z-10 w-[92%] rounded-2xl bg-white p-4 shadow-md border border-[#BBF7D0]">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-xs font-bold text-[#0B1226]">
-                      <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#25D366] text-white text-[10px]">✓</span>
-                      <span>02. Order &amp; Payment Update</span>
-                    </div>
-                    <span className="rounded-md bg-[#DCFCE7] px-2 py-0.5 text-[9px] font-bold text-[#16A34A]">Live</span>
-                  </div>
-                  <div className="mt-1.5 text-[11px] text-[#64748B]">Instant WhatsApp confirmation</div>
-                  <div className="mt-2.5 inline-flex items-center gap-1.5 rounded-md bg-[#F0FDF4] px-2 py-0.5 text-[10px] font-semibold text-[#16A34A]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#25D366]" />
-                    Triggered Automatically
-                  </div>
-                </div>
-                <div className="w-[82%] rounded-2xl bg-white/85 p-2.5 shadow-xs border border-white flex items-center justify-between opacity-80 -mt-2">
-                  <span className="text-[10px] text-[#475569] font-medium">03. Scheduled Follow-up</span>
-                  <span className="text-[9px] font-semibold text-[#64748B]">After 24h</span>
-                </div>
-                <div className="w-[72%] rounded-2xl bg-white/75 p-2 shadow-2xs border border-white flex items-center justify-center opacity-65 -mt-1.5">
-                  <span className="text-[9px] text-[#64748B] font-medium">04. Feedback &amp; Review</span>
-                </div>
-              </div>
+              <AutomationStackMockup />
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
                   <h3 className="font-display text-base sm:text-lg font-extrabold text-[#0B1226]">
