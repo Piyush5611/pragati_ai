@@ -1617,12 +1617,10 @@ export const HomePage: React.FC = () => {
 
             {/* Card 3: Seamless Collaboration */}
             <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
-                <img
-                  src="/images/ai-team-3.jpg"
-                  alt="AI Agent"
-                  className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
-                />
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl flex items-center justify-center">
+                <div className="w-full scale-[0.94] origin-center">
+                  <WorkflowMockup />
+                </div>
               </div>
               <div className="mt-6 text-left">
                 <div className="flex items-center gap-2.5">
