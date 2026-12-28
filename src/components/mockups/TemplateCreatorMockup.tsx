@@ -42,7 +42,7 @@ export const TemplateCreatorMockup: React.FC = () => {
 
         {/* Status Bar */}
         <div className="flex items-center justify-between rounded-xl bg-[#25D366] px-3 py-1.5 text-[10px] font-bold text-white">
-          <span>Template Ready to Send</span>
+          <span>Submit Template</span>
           <CheckCircle2 className="h-3.5 w-3.5 text-white" />
         </div>
       </div>
