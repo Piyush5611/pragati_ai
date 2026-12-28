@@ -36,6 +36,7 @@ import { WorkflowMockup } from '../components/mockups/WorkflowMockup';
 import { ContactsMockup } from '../components/mockups/ContactsMockup';
 import { LeadDetectionMockup } from '../components/mockups/LeadDetectionMockup';
 import { MultiAccountMockup } from '../components/mockups/MultiAccountMockup';
+import { TemplateCreatorMockup } from '../components/mockups/TemplateCreatorMockup';
 import { SchedulerMockup } from '../components/mockups/SchedulerMockup';
 import { AnalyticsMockup } from '../components/mockups/AnalyticsMockup';
 
@@ -1440,33 +1441,7 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-[#F3F4F6] p-4 h-60 flex flex-col justify-center">
-                  <div className="rounded-2xl bg-white p-4 shadow-md border border-[#E2E8F0] space-y-3">
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-2">
-                        <img
-                          src="/images/pragati-icon.jpg"
-                          alt="Pragati AI"
-                          className="h-5 w-5 rounded-full object-contain"
-                        />
-                        <span className="text-xs font-bold text-[#0F172A]">festive_offer_2026</span>
-                      </div>
-                      <span className="rounded-full bg-[#DCFCE7] px-2.5 py-0.5 text-[9px] font-bold text-[#16A34A]">
-                        Marketing
-                      </span>
-                    </div>
-
-                    <p className="text-[11px] text-[#475569] leading-relaxed">
-                      Hello <span className="rounded bg-[#DCFCE7] px-1.5 py-0.5 font-bold text-[#15803D]">{'{{1}}'}</span>,
-                      unlock <span className="font-semibold text-[#0F172A]">20% OFF</span> on your next order today!
-                    </p>
-
-                    <div className="pt-2 border-t border-[#F1F5F9] flex items-center justify-between text-[10px]">
-                      <span className="font-medium text-[#64748B]">Meta Cloud API</span>
-                      <span className="font-bold text-[#16A34A]">✓ Approved</span>
-                    </div>
-                  </div>
-                </div>
+                <TemplateCreatorMockup />
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
                     Create Your Template
