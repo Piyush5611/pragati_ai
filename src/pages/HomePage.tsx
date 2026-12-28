@@ -1440,48 +1440,43 @@ export const HomePage: React.FC = () => {
                 </svg>
               </div>
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3 h-60 overflow-hidden border border-[#DCFCE7]">
-                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
-                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
-                      <div className="flex items-center gap-2">
-                        <img
-                          src="/images/pragati-icon.jpg"
-                          alt="Pragati AI"
-                          className="h-5 w-5 rounded-full object-contain"
-                        />
-                        <span className="text-[11px] font-bold text-[#0F172A]">Create Template</span>
-                      </div>
-                      <span className="rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
-                        Marketing
+                <div className="rounded-xl bg-[#ECE5DD] h-60 flex flex-col overflow-hidden border border-[#E2E8F0] shadow-inner">
+                  {/* Realistic WhatsApp Header */}
+                  <div className="flex items-center justify-between bg-[#075E54] px-3 py-2 text-white">
+                    <div className="flex items-center gap-2">
+                      <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#25D366] text-[10px] font-extrabold">
+                        P
                       </span>
-                    </div>
-
-                    <div className="space-y-2">
                       <div>
-                        <div className="text-[8px] font-semibold uppercase tracking-wider text-[#64748B] mb-1">
-                          Template Name
+                        <div className="flex items-center gap-1 text-[10px] font-bold leading-none">
+                          <span>Pragati AI</span>
+                          <CheckCircle2 className="h-2.5 w-2.5 text-[#38BDF8] fill-[#38BDF8] stroke-[#075E54]" />
                         </div>
-                        <div className="rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 flex items-center justify-between shadow-2xs">
-                          <span className="text-[10px] font-semibold text-[#0F172A]">festive_offer_2026</span>
-                          <span className="text-[9px] font-bold text-[#16A34A]">✓</span>
-                        </div>
-                      </div>
-                      <div className="rounded-lg border border-[#BBF7D0] bg-[#F0FDF4]/60 p-2">
-                        <div className="flex items-center justify-between text-[8px] font-semibold text-[#15803D] mb-1">
-                          <span>Message Body</span>
-                          <span className="rounded bg-white px-1.5 py-0.5 border border-[#DCFCE7]">
-                            + {'{{1}}'} Variable
-                          </span>
-                        </div>
-                        <p className="text-[10px] text-[#1E293B] leading-snug">
-                          Hello <span className="font-bold text-[#16A34A]">{'{{1}}'}</span>, unlock 20% OFF on your order today!
-                        </p>
+                        <div className="text-[8px] text-white/80">Official Business Account</div>
                       </div>
                     </div>
+                    <span className="rounded-full bg-white/15 px-2 py-0.5 text-[8px] font-semibold">
+                      Template
+                    </span>
+                  </div>
 
-                    <div className="flex items-center justify-between rounded-lg bg-[#25D366] px-3 py-1.5 text-[10px] font-bold text-white">
-                      <span>Submit for Approval</span>
-                      <span>→</span>
+                  {/* Chat Body */}
+                  <div className="flex-1 p-3 flex flex-col justify-center gap-2">
+                    <div className="mx-auto rounded-md bg-white/80 px-2 py-0.5 text-[8px] font-semibold text-[#64748B] shadow-2xs">
+                      TODAY
+                    </div>
+                    <div className="w-[88%] rounded-xl rounded-tl-xs bg-white p-2.5 shadow-sm">
+                      <p className="text-[10px] text-[#111827] leading-relaxed">
+                        Hello <span className="rounded bg-[#DCFCE7] px-1 font-bold text-[#15803D]">Rahul</span>, unlock{' '}
+                        <span className="font-bold">20% OFF</span> on your festive order today! 🎉
+                      </p>
+                      <div className="mt-1 flex items-center justify-end gap-1 text-[8px] text-[#64748B]">
+                        <span>12:45 PM</span>
+                        <span className="text-[#38BDF8] font-bold">✓✓</span>
+                      </div>
+                      <div className="mt-2 border-t border-[#F1F5F9] pt-1.5 text-center text-[10px] font-semibold text-[#0284C7]">
+                        ↗ Shop Now
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -1494,11 +1489,16 @@ export const HomePage: React.FC = () => {
                   </p>
                 </div>
               </div>
+            </div>
 
             {/* Step 2 */}
             <div className="relative">
               <div className="group rounded-2xl border border-[#E5E7EB] bg-white p-4 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:border-[#86EFAC] hover:shadow-lg">
-                <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3 h-60 overflow-hidden border border-[#DCFCE7]">
+                <div className="rounded-xl bg-[#F3F4F6] p-3 h-60 overflow-hidden">
+                  <div className="rounded-xl bg-white p-3 shadow-2xs h-full flex flex-col justify-between border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2">
+                      <div>
+                        <div className="text-[11px] font-bold text-[#0F172A]">Select Audience</div>
                         <div className="text-[8px] text-[#64748B]">Choose segments or CSV groups</div>
                       </div>
                       <span className="rounded-full bg-[#F0FDF4] px-2 py-0.5 text-[8px] font-bold text-[#16A34A]">
@@ -1538,6 +1538,7 @@ export const HomePage: React.FC = () => {
                       <span className="text-[10px] font-bold text-[#4ADE80]">7,430 Ready ✓</span>
                     </div>
                   </div>
+                </div>
                 <div className="mt-4 px-1">
                   <h3 className="font-display text-base font-bold text-[#0F172A]">
                     Choose Your Audience
@@ -1546,12 +1547,14 @@ export const HomePage: React.FC = () => {
                     Select contacts or customer segments for your campaign.
                   </p>
                 </div>
+              </div>
               <div className="hidden md:flex items-center justify-center gap-1.5 mt-3 text-xs font-medium text-[#64748B]">
                 <span>Step 02</span>
                 <svg className="h-5 w-5 text-[#94A3B8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                   <path d="M4 18c6 0 10-4 10-12m0 0l-3 3m3-3l3 3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
+            </div>
 
             {/* Step 3 */}
             <div className="relative">
@@ -1593,7 +1596,6 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
           </div>
-        </div>
         </div>
       </section>
 
