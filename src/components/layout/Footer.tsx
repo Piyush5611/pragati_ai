@@ -2,10 +2,10 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Fredoka } from 'next/font/google';
+import { Plus_Jakarta_Sans } from 'next/font/google';
 import { Logo } from '../ui/Logo';
 
-const fredoka = Fredoka({ subsets: ['latin'], weight: ['600'] });
+const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['800'] });
 
 const footerSections = [
   {
@@ -137,7 +137,7 @@ export const Footer: React.FC = () => {
 
       {/* Giant Watermark Wordmark */}
       <div className="site-footer-watermark-wrap">
-        <div className={`${fredoka.className} site-footer-watermark`}>
+        <div className={`${jakarta.className} site-footer-watermark`}>
           pragati ai
         </div>
       </div>

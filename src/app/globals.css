@@ -434,8 +434,8 @@ html {
 
 .site-footer-watermark {
   padding-bottom: 0.5rem;
-  font-weight: 600;
-  letter-spacing: normal;
+  font-weight: 800;
+  letter-spacing: -0.03em;
   text-align: center;
   text-transform: lowercase;
   line-height: 1.2;
