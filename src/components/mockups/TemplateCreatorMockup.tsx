@@ -16,7 +16,9 @@ export const TemplateCreatorMockup: React.FC = () => {
   }, []);
 
   const isDone = charCount >= fullMessage.length;
+  const isAddingVar = charCount >= 5 && charCount <= 12;
   const typedText = fullMessage.slice(0, Math.min(charCount, fullMessage.length));
+  const varParts = typedText.split('{{1}}');
 
   return (
     <div className="rounded-xl bg-gradient-to-br from-[#F0FDF4] via-[#F8FAFC] to-[#ECFDF5] p-3.5 h-60 flex flex-col justify-center border border-[#DCFCE7]">
@@ -41,10 +43,28 @@ export const TemplateCreatorMockup: React.FC = () => {
         <div className="rounded-xl border border-[#BBF7D0] bg-[#F8FAFC] p-2.5 min-h-[68px]">
           <div className="flex items-center justify-between text-[8px] font-semibold text-[#64748B] mb-1">
             <span>Message Body</span>
-            <span className="text-[#16A34A] font-bold">+ {'{{1}}'} Name</span>
+            <span
+              className={`rounded px-1.5 py-0.5 font-bold transition-all duration-200 ${
+                isAddingVar
+                  ? 'bg-[#25D366] text-white scale-105 shadow-xs'
+                  : 'bg-[#DCFCE7] text-[#16A34A]'
+              }`}
+            >
+              + {'{{1}}'} Name
+            </span>
           </div>
           <p className="text-[10px] text-[#0F172A] leading-relaxed font-medium">
-            {typedText}
+            {varParts.length > 1 ? (
+              <>
+                {varParts[0]}
+                <span className="rounded bg-[#DCFCE7] px-1 py-0.5 font-bold text-[#15803D]">
+                  {'{{1}}'}
+                </span>
+                {varParts[1]}
+              </>
+            ) : (
+              typedText
+            )}
             {!isDone && (
               <span className="inline-block w-0.5 h-3 bg-[#25D366] ml-0.5 align-middle animate-pulse" />
             )}
