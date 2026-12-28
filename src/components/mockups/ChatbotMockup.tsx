@@ -1,9 +1,47 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Bot, CheckCircle2, UserCheck } from 'lucide-react';
 
+const conversations = [
+  {
+    keyword: 'PRICE',
+    customer: 'Hi, what is the pricing for Pro Automation plan?',
+    reply: 'Pro Automation is ₹2,999/month with 1 Owner + 7 Agents, Campaign Scheduler & Custom Rules!',
+    time: '12:44 PM',
+  },
+  {
+    keyword: 'OFFER',
+    customer: 'OFFER — Any discount on annual billing?',
+    reply: 'Yes! Save 10% on Yearly plans + get 1,000 FREE Service messages every month.',
+    time: '12:46 PM',
+  },
+  {
+    keyword: 'MENU',
+    customer: 'MENU — Share today’s specials & combos please.',
+    reply: 'Here is our Digital Menu! Reply 1 for Family Combo (₹499) or 2 for Chef Special.',
+    time: '12:48 PM',
+  },
+  {
+    keyword: 'DEMO',
+    customer: 'Can I book a live demo for my real estate team?',
+    reply: 'Sure! Pick a slot at pragatiai.kalaakchar.in or reply with your preferred time today.',
+    time: '12:50 PM',
+  },
+];
+
 export const ChatbotMockup: React.FC = () => {
+  const [idx, setIdx] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setIdx((prev) => (prev + 1) % conversations.length);
+    }, 3000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const current = conversations[idx];
+
   return (
     <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
       {/* WhatsApp Bot Header */}
@@ -21,29 +59,26 @@ export const ChatbotMockup: React.FC = () => {
           </div>
         </div>
         <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[9px] font-semibold">
-          Online
+          {current.keyword}
         </span>
       </div>
 
       {/* Chat Body */}
-      <div className="mt-3 rounded-xl bg-[#ECE5DD] p-3.5 space-y-2.5">
+      <div className="mt-3 rounded-xl bg-[#ECE5DD] p-3.5 space-y-2.5 min-h-[146px] flex flex-col justify-center">
         <div className="flex justify-end">
-          <div className="max-w-[80%] rounded-xl rounded-tr-xs bg-[#DCF8C6] px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
-            Hi, what is the pricing for Pro Automation plan?
-            <div className="mt-1 text-right text-[8px] text-[#64748B]">12:44 PM ✓✓</div>
+          <div className="max-w-[82%] rounded-xl rounded-tr-xs bg-[#DCF8C6] px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
+            {current.customer}
+            <div className="mt-1 text-right text-[8px] text-[#64748B]">{current.time} ✓✓</div>
           </div>
         </div>
 
         <div className="flex justify-start">
-          <div className="max-w-[85%] rounded-xl rounded-tl-xs bg-white px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
+          <div className="max-w-[86%] rounded-xl rounded-tl-xs bg-white px-3 py-2 text-[11px] text-[#111827] shadow-2xs">
             <div className="mb-1 inline-flex items-center gap-1 rounded bg-[#DCFCE7] px-1.5 py-0.5 text-[8px] font-bold text-[#15803D]">
               AI Reply
             </div>
-            <p className="leading-relaxed">
-              Pro Automation is <span className="font-bold">₹2,999/month</span> with 1 Owner + 7
-              Agents, Campaign Scheduler &amp; Custom Rules!
-            </p>
-            <div className="mt-1 text-right text-[8px] text-[#64748B]">12:44 PM ✓✓</div>
+            <p className="leading-relaxed">{current.reply}</p>
+            <div className="mt-1 text-right text-[8px] text-[#64748B]">{current.time} ✓✓</div>
           </div>
         </div>
       </div>
@@ -54,7 +89,16 @@ export const ChatbotMockup: React.FC = () => {
           <UserCheck className="h-3.5 w-3.5 text-[#16A34A]" />
           <span>Smart Human Handoff Ready</span>
         </span>
-        <span className="font-bold text-[#16A34A]">0.8s avg reply</span>
+        <div className="flex items-center gap-1">
+          {conversations.map((c, i) => (
+            <span
+              key={c.keyword}
+              className={`h-1.5 rounded-full transition-all ${
+                i === idx ? 'w-4 bg-[#25D366]' : 'w-1.5 bg-[#CBD5E1]'
+              }`}
+            />
+          ))}
+        </div>
       </div>
     </div>
   );
