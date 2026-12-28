@@ -1575,12 +1575,12 @@ export const HomePage: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Simple Campaign Management */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-[#F8FAFC] flex items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
                 <img
                   src="/images/ai-team-1.jpg"
                   alt="Automation Messages"
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1599,12 +1599,12 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 2: Smart Scheduling */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-[#F8FAFC] flex items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
                 <img
                   src="/images/ai-team-2.jpg"
                   alt="AI Chatbot"
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1623,12 +1623,12 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 3: Seamless Collaboration */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-[#F8FAFC] flex items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
                 <img
                   src="/images/ai-team-3.jpg"
                   alt="AI Agent"
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
@@ -1647,12 +1647,12 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 4: Real-Time Notifications */}
-            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
-              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-[#F8FAFC] flex items-center justify-center">
+            <div className="group rounded-3xl border border-[#E5EAF2]/80 bg-gradient-to-b from-[#F0FDF4] to-white p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#86EFAC] hover:shadow-[0_20px_50px_-15px_rgba(37,211,102,0.16)]">
+              <div className="relative h-80 shrink-0 overflow-hidden rounded-2xl bg-transparent flex items-center justify-center">
                 <img
                   src="/images/ai-team-4.jpg"
                   alt="AI Copywriter"
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-6 text-left">
