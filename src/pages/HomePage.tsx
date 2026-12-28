@@ -1594,6 +1594,7 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* Powerful Features 2x2 Bento Grid (Below 3 Simple Steps) */}
