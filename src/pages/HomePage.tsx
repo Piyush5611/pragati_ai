@@ -1457,12 +1457,10 @@ export const HomePage: React.FC = () => {
                     </div>
 
                     <div className="space-y-2">
-                      <div>
-                        <div className="text-[8px] font-semibold uppercase tracking-wider text-[#64748B] mb-1">
-                          Template Name
-                        </div>
-                        <div className="rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 flex items-center justify-between shadow-2xs">
-                          <span className="text-[10px] font-semibold text-[#0F172A]">festive_offer_2026</span>
+                      <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1.5 flex items-center justify-between">
+                        <span className="text-[9px] font-medium text-[#64748B]">Template:</span>
+                        <div className="flex items-center gap-1.5">
+                          <span className="text-[10px] font-bold text-[#0F172A]">festive_offer_2026</span>
                           <span className="text-[9px] font-bold text-[#16A34A]">✓</span>
                         </div>
                       </div>
