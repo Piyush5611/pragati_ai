@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/images/Pragati-icon.png",
-    apple: "/images/Pragati-icon.png",
+    icon: "/images/pragati-icon.jpg",
+    apple: "/images/pragati-icon.jpg",
   },
   openGraph: {
     title: "Pragati AI — AI-Powered WhatsApp Marketing & Automation Platform",
